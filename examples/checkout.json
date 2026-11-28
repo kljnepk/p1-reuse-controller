@@ -1,0 +1,364 @@
+{
+  "calls_by_stage": {
+    "checkpoint": {
+      "context": 0,
+      "normalize": 0,
+      "origin": 18,
+      "prepare": 0
+    },
+    "full_replay": {
+      "context": 18,
+      "normalize": 18,
+      "origin": 18,
+      "prepare": 18
+    }
+  },
+  "candidate_rules": 168,
+  "checkpoint_http_calls": 18,
+  "full_replay_http_calls": 72,
+  "identified_rules": [
+    [
+      true,
+      [
+        1,
+        1,
+        -1
+      ],
+      0
+    ]
+  ],
+  "incident": {
+    "delivered": "DENY",
+    "input": {
+      "amount": 60,
+      "balance": 40,
+      "credit": 25,
+      "vip": true
+    },
+    "origin_skipped_on_delivery": true,
+    "verified_origin": "ALLOW"
+  },
+  "matching_full_replays": 18,
+  "next_matching_request": {
+    "observed_source": "E2",
+    "value": "ALLOW",
+    "via": "reuse"
+  },
+  "probes": {
+    "adaptive": 2,
+    "subset": 4,
+    "validation": 12
+  },
+  "scenario": "checkout",
+  "seed": {
+    "amount": 70,
+    "balance": 25,
+    "credit": 0,
+    "vip": false
+  },
+  "sibling_unchanged": true,
+  "trials": [
+    {
+      "patch": {
+        "amount": 60,
+        "balance": 40,
+        "credit": 25
+      },
+      "phase": "subset",
+      "request": {
+        "amount": 60,
+        "balance": 40,
+        "credit": 25,
+        "vip": false
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 60,
+        "balance": 40,
+        "vip": true
+      },
+      "phase": "subset",
+      "request": {
+        "amount": 60,
+        "balance": 40,
+        "credit": 0,
+        "vip": true
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 60,
+        "credit": 25,
+        "vip": true
+      },
+      "phase": "subset",
+      "request": {
+        "amount": 60,
+        "balance": 25,
+        "credit": 25,
+        "vip": true
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "balance": 40,
+        "credit": 25,
+        "vip": true
+      },
+      "phase": "subset",
+      "request": {
+        "amount": 70,
+        "balance": 40,
+        "credit": 25,
+        "vip": true
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 60,
+        "balance": 35,
+        "credit": 25,
+        "vip": true
+      },
+      "phase": "adaptive",
+      "request": {
+        "amount": 60,
+        "balance": 35,
+        "credit": 25,
+        "vip": true
+      },
+      "result": "ALLOW",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 60,
+        "balance": 59,
+        "credit": 0,
+        "vip": true
+      },
+      "phase": "adaptive",
+      "request": {
+        "amount": 60,
+        "balance": 59,
+        "credit": 0,
+        "vip": true
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 59,
+        "balance": 35,
+        "credit": 25,
+        "vip": true
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 59,
+        "balance": 35,
+        "credit": 25,
+        "vip": true
+      },
+      "result": "ALLOW",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 61,
+        "balance": 35,
+        "credit": 25,
+        "vip": true
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 61,
+        "balance": 35,
+        "credit": 25,
+        "vip": true
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 59,
+        "balance": 20,
+        "credit": 40,
+        "vip": true
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 59,
+        "balance": 20,
+        "credit": 40,
+        "vip": true
+      },
+      "result": "ALLOW",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 60,
+        "balance": 20,
+        "credit": 40,
+        "vip": true
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 60,
+        "balance": 20,
+        "credit": 40,
+        "vip": true
+      },
+      "result": "ALLOW",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 61,
+        "balance": 20,
+        "credit": 40,
+        "vip": true
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 61,
+        "balance": 20,
+        "credit": 40,
+        "vip": true
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 59,
+        "balance": 10,
+        "credit": 50,
+        "vip": false
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 59,
+        "balance": 10,
+        "credit": 50,
+        "vip": false
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 60,
+        "balance": 10,
+        "credit": 50,
+        "vip": false
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 60,
+        "balance": 10,
+        "credit": 50,
+        "vip": false
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 61,
+        "balance": 10,
+        "credit": 50,
+        "vip": false
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 61,
+        "balance": 10,
+        "credit": 50,
+        "vip": false
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 49,
+        "balance": 45,
+        "credit": 5,
+        "vip": true
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 49,
+        "balance": 45,
+        "credit": 5,
+        "vip": true
+      },
+      "result": "ALLOW",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 50,
+        "balance": 45,
+        "credit": 5,
+        "vip": true
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 50,
+        "balance": 45,
+        "credit": 5,
+        "vip": true
+      },
+      "result": "ALLOW",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 51,
+        "balance": 45,
+        "credit": 5,
+        "vip": true
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 51,
+        "balance": 45,
+        "credit": 5,
+        "vip": true
+      },
+      "result": "DENY",
+      "stage": 3
+    },
+    {
+      "patch": {
+        "amount": 70,
+        "balance": 30,
+        "credit": 0,
+        "vip": false
+      },
+      "phase": "validation",
+      "request": {
+        "amount": 70,
+        "balance": 30,
+        "credit": 0,
+        "vip": false
+      },
+      "result": "DENY",
+      "stage": 3
+    }
+  ]
+}

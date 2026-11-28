@@ -1,0 +1,42 @@
+{
+  "calibration_grid_size": 27,
+  "layouts": [
+    {
+      "baseline_frozen_rule_correct": 198,
+      "baseline_origin_calls_through_validation": 7,
+      "baseline_validation_calls_included": 4,
+      "held_out": 198,
+      "held_out_in_controller_scope": 18,
+      "outside_scope_example_route": "origin",
+      "p1_frozen_rule_correct": 198,
+      "p1_held_out_routes": {
+        "origin": 180,
+        "reuse": 18
+      },
+      "p1_origin_calls_through_activation": 10,
+      "p1_served_correct": 198,
+      "p1_validation_calls_included": 4,
+      "p1_wrong_initial_delivery": 1,
+      "right_terms_per_unit": 1
+    },
+    {
+      "baseline_frozen_rule_correct": 198,
+      "baseline_origin_calls_through_validation": 8,
+      "baseline_validation_calls_included": 4,
+      "held_out": 198,
+      "held_out_in_controller_scope": 18,
+      "outside_scope_example_route": "origin",
+      "p1_frozen_rule_correct": 198,
+      "p1_held_out_routes": {
+        "origin": 180,
+        "reuse": 18
+      },
+      "p1_origin_calls_through_activation": 11,
+      "p1_served_correct": 198,
+      "p1_validation_calls_included": 4,
+      "p1_wrong_initial_delivery": 1,
+      "right_terms_per_unit": 2
+    }
+  ],
+  "scenario": "sql"
+}

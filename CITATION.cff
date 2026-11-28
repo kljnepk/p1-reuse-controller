@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this reference implementation in your research, please cite the software."
+title: "P1 Reuse Controller"
+type: software
+authors:
+  - family-names: "Wyszyński"
+    given-names: "Piotr"
+version: "0.1.0"
+repository-code: "https://github.com/kljnepk/p1-reuse-controller"
+keywords:
+  - cache validation
+  - partial replay
+  - hypothesis testing
+  - software testing

@@ -1,0 +1,52 @@
+{
+  "active_rules": 0,
+  "after_drift_until_detection": [
+    {
+      "audit": "not-sampled",
+      "delivered": "ALLOW",
+      "id": "watch-001",
+      "route": "reuse"
+    },
+    {
+      "audit": "not-sampled",
+      "delivered": "ALLOW",
+      "id": "watch-002",
+      "route": "reuse"
+    },
+    {
+      "audit": "mismatch",
+      "delivered": "ALLOW",
+      "id": "watch-003",
+      "route": "reuse"
+    }
+  ],
+  "ambiguous_request_route": "origin",
+  "audit_percent": 10,
+  "before_drift": {
+    "delivered": "ALLOW",
+    "verified": true
+  },
+  "next_request": {
+    "value": "DENY",
+    "via": "origin"
+  },
+  "remaining_thresholds": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3
+  ],
+  "scenario": "watch",
+  "sibling_unchanged": true,
+  "status_after_detection": "quarantined",
+  "witness": {
+    "amount": 25,
+    "balance": 20,
+    "credit": 10,
+    "vip": true
+  },
+  "wrong_deliveries_including_detecting_request": 3
+}
