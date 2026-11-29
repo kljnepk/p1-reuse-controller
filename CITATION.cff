@@ -7,6 +7,7 @@ authors:
     given-names: "Piotr"
     orcid: "https://orcid.org/0009-0002-5311-5488"
 version: "0.1.0"
+license: "PolyForm-Noncommercial-1.0.0"
 repository-code: "https://github.com/kljnepk/p1-reuse-controller"
 keywords:
   - cache validation
