@@ -66,5 +66,13 @@ if __name__=='__main__':
             temp=folder/'receipt.tmp'
             temp.write_text(json.dumps(info,sort_keys=True,indent=2)+'\n')
             temp.replace(folder/'receipt.json')
+    if {'sql','policy'} <= set(names) and all(info['results'][n]['exit']==0 for n in ('sql','policy')):
+        with (folder/'r018-joint.log').open('wb') as log:
+            check=subprocess.run([sys.executable,'-I','-B','-S',str(HERE/'r018_check.py'),
+                                  str(folder/'sql'),str(folder/'policy')],stdout=log,stderr=subprocess.STDOUT)
+        info['results']['r018-joint']={'exit':check.returncode}
+        temp=folder/'receipt.tmp'
+        temp.write_text(json.dumps(info,sort_keys=True,indent=2)+'\n')
+        temp.replace(folder/'receipt.json')
     sys.exit(int(any(row['exit']!=0 for row in info['results'].values())))
 

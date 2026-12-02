@@ -1006,9 +1006,10 @@
     "reproduction/r018/raport.py": "0d0ad7dce7f11889be7d4b1fe40649c50c1f1869cedc09b6772b6e3daeb29af4",
     "reproduction/r018/sql_node.py": "6a374badf58c914959465d915e803c823142bb7157fe4398adfad8b5cb8c6ad5",
     "reproduction/r018/sql_trial.py": "9bb3d8e2813e1f57344787f0e3e018e2bddd39a38e332ace922185e09dda7c7b",
+    "reproduction/r018_check.py": "d3b113669061124f37d6fc9594ed2490e88b35f117b36aa59a857ef4ba2959fb",
     "reproduction/reference/r016/__main__.py": "b2886432adb15b21e5d4f450553c17ffdb2344194f1c3c33c266e0ed20ff2e0e",
     "reproduction/science.py": "57251dcddca416413e0a055199d6e11c8b8cf87e47e2b4a771050d7d539776da",
-    "reproduction/suite.py": "cb6f0d3615b134ee98b6cc549ab3e42df4ab4e622726d3ad4d45e33d90a99d40",
+    "reproduction/suite.py": "9a10908abf6e941d88ad974c390bfd3030afabfadee8c68200b5ddab9353886e",
     "reproduction/verify.py": "172f69f4f36929e63d9ec12000430672b5532c4a5df4c28e7247807111e6c362",
     "tests/r016/test_publication.py": "1a9ffca0bf618d815546183e13891f2cc245e5d1ab3c86c2ac55f9701807daed",
     "tests/test_controller.py": "7d667145126d9c49b434c5698aa315bb662dc0cbf02d45c74578ecbfaa3d2acd"
