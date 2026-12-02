@@ -32,4 +32,3 @@ if __name__=='__main__':
         Path(t.name).replace(path)
     else:
         sys.stdout.write(data)
-

@@ -93,4 +93,3 @@ def verify_profile(work):
                     clients_per_arm=len(rows),arms=list(arms),checks=controls,
                     false_releases=0,stages_skipped_in_control=len(counter['confirmed_imac_r001_stream']['skipped']),
                     changed_ref=counter['other_git_history']['changed_ref'])
-

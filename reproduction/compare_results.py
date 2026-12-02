@@ -29,4 +29,3 @@ if __name__=='__main__':
     args=parser.parse_args()
     published=Path(__file__).resolve().parents[1]/'evidence/validation'
     print(f'{compare(args.work,published)} fresh portable summaries match the publication.')
-

@@ -75,4 +75,3 @@ if __name__=='__main__':
         temp.write_text(json.dumps(info,sort_keys=True,indent=2)+'\n')
         temp.replace(folder/'receipt.json')
     sys.exit(int(any(row['exit']!=0 for row in info['results'].values())))
-

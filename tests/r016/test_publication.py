@@ -98,4 +98,3 @@ class PublicationTests(unittest.TestCase):
             (top/verify.MANIFEST).write_text(json.dumps({'files':{'input':'0'*64}}))
             with self.assertRaisesRegex(ValueError,'SHA-256 mismatch'):
                 verify.verify(top)
-

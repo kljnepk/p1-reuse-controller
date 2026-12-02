@@ -47,4 +47,3 @@ The suite saves one log per profile, the full locally observed traces for scient
 | `git` | Rebuilds the technical R003 controller and a public Git history, compares three controller configurations with actual Git and exercises restart, cache invalidation and the counterfactual monitoring control. |
 
 The original `r016/CZYTAJ_MNIE.md` documents the author's historical package. Some installer commands there default to a project under the user's home directory. The commands in this guide keep new state under explicit work directories. The historical developer bundles contain formal audits tied to their exact ZIP bytes and filing documents. The offline public acceptance uses the same scientific functions and separate public provenance. [Architecture guide](architecture.md) · [Validation record](validation.md)
-

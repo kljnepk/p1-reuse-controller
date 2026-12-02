@@ -31,4 +31,3 @@ if __name__=='__main__':
         raise SystemExit('Rebuilt audit fixture differs')
     else:
         print('Reproducible single-module audit fixture.')
-

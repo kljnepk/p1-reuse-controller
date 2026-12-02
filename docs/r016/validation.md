@@ -47,4 +47,3 @@ python3 -I -B -S reproduction/suite.py --suite all --jobs 2 --work ../p1-validat
 ## Release preparation
 
 Review the controlled public fixture and third-party notices, retain the original license and authorship, and inspect the CI results for the proposed commit. The candidate version is `0.2.0-rc.1`; the original `v0.1.0` remains the demonstrator release. At an approved release, record the tag, commit, public manifest SHA-256 and exact archived files. Configure Zenodo for the existing repository only when publication is approved. Add the DOI to citation metadata after an identifier is actually issued. [GitHub guidance on archiving and citing software](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
-

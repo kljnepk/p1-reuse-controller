@@ -25,4 +25,3 @@ jobs:
         run: python -I -B -S reproduction/suite.py --suite ${{ matrix.suite }} --jobs 2 --work "$RUNNER_TEMP/p1-results"
       - name: Compare fresh outputs with published portable results
         run: python -I -B -S reproduction/compare_results.py "$RUNNER_TEMP/p1-results"
-

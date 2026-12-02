@@ -7,4 +7,3 @@ Adds the hash-preserving R016 C81 implementation, the three local services, the 
 ## 0.1.0 · Demonstrator
 
 The original public Python package, three example reports and their test suite are available from the historical tag. [Release v0.1.0](https://github.com/kljnepk/p1-reuse-controller/releases/tag/v0.1.0)
-

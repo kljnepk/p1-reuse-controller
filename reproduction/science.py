@@ -200,4 +200,3 @@ if __name__ == '__main__':
         result={'r016':r016,'r017':r017,'parser':parser,'gtfs':gtfs}[name](work)
     (work/'summary.json').write_text(json.dumps(result,sort_keys=True,indent=2,ensure_ascii=False)+'\n')
     print(f'PASS {name}: {work / "summary.json"}',flush=True)
-

@@ -105,4 +105,3 @@ if __name__ == '__main__':
         if args.dest is None:
             parser.error('--dest is required for materialization')
         print(f'Reconstructed {materialize(args.materialize,args.dest)} technical files.')
-

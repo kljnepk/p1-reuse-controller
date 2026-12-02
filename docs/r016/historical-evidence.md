@@ -34,4 +34,3 @@ python3 -I -B -S reproduction/verify.py --materialize KOD_GIT_R003 --dest ../p1-
 ```
 
 The embedded C4B/C4C hooks load an old external bridge from `P1_C4_BRIDGE_MODULES`. Their standalone experiments refer to `CORE_R070C4A`, `RUN_R070C3A`, `HSPACE_R070C4B`, `HSPACE_R070C4C` and `EMPTY_H_R070C4E`. Historical `RUN_M3B.run()` also launches `SERVICE_M3B.py`. Multiple locally archived revisions exist. Independent acceptance here covers the R016 runtime and the documented profiles. Releasing those older standalone experiments would need a separate versioned provenance and acceptance run.
-

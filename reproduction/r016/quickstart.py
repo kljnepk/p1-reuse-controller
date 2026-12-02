@@ -47,4 +47,3 @@ if __name__ == '__main__':
     p.add_argument('--id', default='first-public-client')
     args = p.parse_args()
     print(json.dumps(example(args.work.resolve(), args.id, args.coord), ensure_ascii=False, indent=2))
-

@@ -26,4 +26,3 @@ For a new diagnostic integration, declare the source and schema in a separate ex
 ## Limits of the measurements
 
 On the changed-parser stream a fresh check before delivery improved final accuracy but increased the number of source calls. The initial result had already been delivered in two cases under both P1 policies. The direct parser was cheaper in this stream. On held-out SQL inputs the P1 and classical rules both fitted the designed family. Unknown causes may lie outside its language. A temporary outage can prevent P1 from serving a value when the comparison cache would answer. These experiments establish the observed behaviour for these contracts. They do not measure unrestricted correctness, multi-host failover or general economic advantage. [Expected R018 measurements](../../evidence/reference/r018.json)
-
