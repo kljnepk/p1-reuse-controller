@@ -37,7 +37,7 @@ The suite saves one log per profile, the full locally observed traces for scient
 
 | Profile | Observable behaviour and independent check |
 | --- | --- |
-| `unit`, `demo` | R016 relation synthesis, calibration and source checks, then the separate demonstrator's 14 tests and three reference reports. |
+| `unit`, `demo` | R016 relation synthesis, calibration, source checks and three tests for the demonstrator's HTTP transport. The separate demonstrator suite runs its original 14 tests and checks three reference reports. |
 | `quickstart`, `classes`, `values`, `files` | Actual local client and three services, independent parser, two isolated classes during interruption, application errors and physical file reads. |
 | `r016` | Five parser worlds and policies followed by restart, changed source version, an R015 to R016 migration, the next client, errors and two classes. All ten phase results are checked against the native reference. |
 | `r017` | Six technical phases from the original audit. Re-evaluates receipts, class ownership, checkpoint probes and effects from fresh outputs. |

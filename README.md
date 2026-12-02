@@ -5,7 +5,7 @@ This repository contains the original `p1` demonstrator and the full R016 contro
 | Implementation | Entry point | Start here |
 | --- | --- | --- |
 | Full R016 research implementation | `r016/KOD/CONTROLLER_C81.py` | [Install, submit a request and reproduce the experiments](docs/r016/guide.md) |
-| Compact demonstrator v0.1.0 | `python3 -m p1 checkout` | [Demonstrator method and reference experiments](docs/method.md) |
+| Compact demonstrator from v0.1.0 | `python3 -m p1 checkout` | [Demonstrator method and reference experiments](docs/method.md) · [Transport update](CHANGELOG.md) |
 
 From a clean checkout, the full implementation can be verified and run with CPython 3.10 or later on Linux or macOS. Use a new work directory outside the checkout for each run.
 

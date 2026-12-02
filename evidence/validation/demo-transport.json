@@ -1,0 +1,214 @@
+{
+  "additional_corrected_runs_macos_x86_64": [
+    {
+      "python": "3.10.11",
+      "runs": [
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        }
+      ]
+    },
+    {
+      "python": "3.12.10",
+      "runs": [
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        }
+      ]
+    },
+    {
+      "python": "3.12.14",
+      "runs": [
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        },
+        {
+          "matches_sql_reference": true,
+          "tcp_connections": 8
+        }
+      ]
+    }
+  ],
+  "diagnostic_before": {
+    "connect_timeouts": 3,
+    "matches": 5,
+    "successful_connections_over_eight_runs": 8167
+  },
+  "original_revision": "0dc6003647d559ff0d4a154cee253cd7ad5c0aff",
+  "same_protocol_after": {
+    "python": "3.12.10",
+    "runs": [
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 8
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 8
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 8
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 8
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 8
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 8
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 8
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 8
+      }
+    ],
+    "system": "Darwin"
+  },
+  "same_protocol_before": {
+    "python": "3.12.10",
+    "runs": [
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 1595
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 1595
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 1595
+      },
+      {
+        "connect_timeouts": 1,
+        "matches_reference": false,
+        "successful_connections": 192
+      },
+      {
+        "connect_timeouts": 1,
+        "matches_reference": false,
+        "successful_connections": 6
+      },
+      {
+        "connect_timeouts": 1,
+        "matches_reference": false,
+        "successful_connections": 0
+      },
+      {
+        "connect_timeouts": 1,
+        "matches_reference": false,
+        "successful_connections": 1
+      },
+      {
+        "connect_timeouts": 0,
+        "matches_reference": true,
+        "successful_connections": 1595
+      }
+    ],
+    "system": "Darwin"
+  },
+  "scope": "TCP handshakes within the compact SQL example. Every stage call still transmits its own POST. The unchanged JSON contains its own request and source-call counts."
+}
