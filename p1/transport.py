@@ -85,13 +85,18 @@ class Workflow:
         self._locks = {stage: Lock() for stage in ports}
 
     def close(self):
-        for stage, client in self._clients.items():
-            with self._locks[stage]:
-                client.close()
+        for stage, lock in self._locks.items():
+            with lock:
+                self._clients[stage].close()
 
     def call(self, stage, frame):
         with self._locks[stage]:
+            port = self.ports[stage]
             client = self._clients[stage]
+            if client.port != port:
+                client.close()
+                client = HTTPConnection("127.0.0.1", port, timeout=5)
+                self._clients[stage] = client
             try:
                 client.request("POST", "/run", json.dumps(frame), {"Content-Type": "application/json"})
                 response = client.getresponse()

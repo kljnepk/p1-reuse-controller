@@ -6,6 +6,8 @@ Adds the hash-preserving R016 C81 implementation, the three local services, the 
 
 The compact demonstrator now keeps one local HTTP connection open per stage and client. Each call still sends a separate POST and reads its response. A lost response propagates to the caller. The transport closes the affected connection and leaves the decision to resubmit with the caller. The original demonstration programs, algorithms and expected JSON reports retain their previous behavior.
 
+Changing an existing `Workflow.ports` entry takes effect on the next call to that stage. The client closes its old connection before sending to the new port. Stage callbacks run serially and may run on different server threads for different connections.
+
 ## 0.1.0 · Demonstrator
 
 The original public Python package, three example reports and their test suite are available from the historical tag. [Release v0.1.0](https://github.com/kljnepk/p1-reuse-controller/releases/tag/v0.1.0)

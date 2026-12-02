@@ -37,6 +37,33 @@ class DemoTransportTests(unittest.TestCase):
             self.assertEqual(second.call('normalize', frame), frame)
             self.assertEqual(first.call('normalize', frame), frame)
 
+    def assert_origin_routes(self, route):
+        deliveries = []
+
+        def target(name, payload):
+            deliveries.append((name, payload['id']))
+            return name
+
+        with local_workflow(lambda payload: target('A', payload)) as flow_a, \
+             local_workflow(lambda payload: target('B', payload)) as flow_b:
+            ports = {'A': flow_a.ports['origin'], 'B': flow_b.ports['origin']}
+            expected = []
+            for number, name in enumerate(route):
+                with self.subTest(request=number, destination=name):
+                    flow_a.ports['origin'] = ports[name]
+                    payload = {'id': number}
+                    frame = {'request': payload, 'payload': payload,
+                             'context': 'route', 'prepared_for': 'route'}
+                    expected.append((name, number))
+                    self.assertEqual(flow_a.evaluate(frame), name)
+                    self.assertEqual(deliveries, expected)
+
+    def test_changing_origin_routes_the_next_request_only_to_the_new_service(self):
+        self.assert_origin_routes(('A', 'B'))
+
+    def test_origin_can_return_to_a_previous_port_and_switch_again(self):
+        self.assert_origin_routes(('A', 'B', 'B', 'A', 'A', 'B'))
+
     def test_lost_response_does_not_repeat_an_applied_post(self):
         delivered = []
         frame = {'request': {'n': 1}, 'payload': {'n': 1}, 'context': 'test', 'prepared_for': 'test'}
