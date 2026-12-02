@@ -1,0 +1,28 @@
+{
+  "developer_handoff_sha256": "d42d05c431ed348e74b8a23bb9d728721296bd7bb5dfd224a932b9c513b8fa55",
+  "disk_and_archive_equal": 2327,
+  "distinct_source_contents": 1024,
+  "evidence_archives": {
+    "P1_R017_AUDYT_WYNIK_20261126T184225Z_67052cd497.zip": {
+      "sha256": "6d3d717f886eb7cd0e391800ba095b2f28448f4d8832c2f9e3a14b4bea862406",
+      "verified_entries": 14
+    },
+    "P1_R018_NATYWNY_Darwin_20261126T215014Z_02996320.zip": {
+      "sha256": "677597be10afbcdba1ffa2c8dcc9a303e315e9a6757a2dc038bd04ba6621174f",
+      "verified_entries": 13
+    }
+  },
+  "manifest_rows": 2327,
+  "source_archive_sha256": "49f4083d855186d46a9bcf41736dd37e2dea0816cb1a5615ccb699c3588b1dd0",
+  "source_dispositions": {
+    "alias": 1240,
+    "code-only-archive": 1,
+    "public-fixture": 1,
+    "reference-only": 95,
+    "shipped": 949,
+    "technical-summary": 41
+  },
+  "source_manifest_sha256": "b5cf5fecaa47166a779abef695ecea61b86020e3adbe84423eeeeed2cd396f83",
+  "unaltered_active_python_modules": 500,
+  "verified_outer_entries": 7
+}

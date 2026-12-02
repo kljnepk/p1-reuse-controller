@@ -14,6 +14,17 @@ The complete R016 source registry records an origin, digest and disposition for 
 
 The per-path field `previous` records the Stage 2 classification. `shipped` identifies exact original bytes. Small technical reference inputs are in the checkout to support offline use. `alias` references the canonical source with the same digest. `technical-summary` points to this technical guide and the associated tests. `reference-only` archives exact identity or historical context, including formal filing documents. `public-fixture` replaces the Git bundle. `code-only-archive` identifies the new single-member ZIP containing the original verifier. These last two entries have different public identities from their private sources. [Scientific protocols and commands](guide.md) · [Measured references](../../evidence/reference/)
 
+| Stage 2 selection | Decision implemented in this candidate |
+| --- | --- |
+| 823 paths proposed for Git | All 823 retain their source bytes. Historical harness programs are identified by their source directory and profile. |
+| 124 external reproduction artefacts | All 124 ship in Git. Together they occupy 7,167,653 uncompressed bytes. Offline clean runs can reach the expected fixtures and comparison inputs directly. |
+| 18 conditional artefacts | Two ship unchanged. The ZTM feed has confirmed upstream bytes and reuse terms. The R005 ZIP contains a receipt and result and is a pinned input to the GTFS run. One Git bundle is replaced by a newly generated public fixture. The remaining 15 archives stay in the historical references. |
+| 1240 former path aliases | Their source hash resolves to a canonical public file. The R003 and C81 technical views materialize them when a profile needs the old layout. |
+| 41 proposed extracts | The table above organizes technical requirements and results by original version. Their individual paths and source hashes remain in the registry. |
+| 81 internal originals | 80 retain source-identity records only. One archive supplies a critical module. Its public replacement contains the original `odtworz.py` and omits the separate filing text, HTML report and historical raw output. The public ZIP can be rebuilt with `python3 -I -B -S reproduction/audit_fixture.py --output NEW_FILE`. |
+
+This gives 949 directly shipped original paths, 1240 aliases, 41 technical-summary entries, 95 historical reference-only entries, one public Git fixture and one code-only audit archive. [Source integrity report](../../provenance/r016/source-verification.json)
+
 The code for the archived R006 and R012 profiles is reconstructed into a temporary directory from pinned sources. Across these profiles, two R006 source files had to be supplied from its earlier release in addition to the available R016 contents. That distinction affects actual measurements. Using later versions with the R006 controller changes the all-stops P1 trace and its history digest. [R006 source mapping](../../provenance/r006-profile.json) · [R012 source mapping](../../provenance/r012-profile.json)
 
 To inspect the historical R003 or C81 technical trees, materialize them outside the checkout. The command verifies original content hashes before copying. The native formal verifier of R016 and R017 separately requires the complete historical archive and its administrative evidence.

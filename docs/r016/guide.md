@@ -29,6 +29,7 @@ The native entry point is `r016/KOD/CONTROLLER_C81.py`. A deployment supplies a 
 ```sh
 ../p1-venv/bin/python -I -B -S reproduction/suite.py --suite fast --work ../p1-fast
 ../p1-venv/bin/python -I -B -S reproduction/suite.py --suite all --jobs 2 --work ../p1-full
+../p1-venv/bin/python -I -B -S reproduction/compare_results.py ../p1-full
 ../p1-venv/bin/python -I -B -S reproduction/science.py sql --work ../p1-sql
 ```
 
@@ -45,5 +46,5 @@ The suite saves one log per profile, the full locally observed traces for scient
 | `gtfs` | Recreates the R006 environment, builds an index from nine real GTFS tables, runs two questions and four pairs per question, then checks the original semantic acceptance record. |
 | `git` | Rebuilds the technical R003 controller and a public Git history, compares three controller configurations with actual Git and exercises restart, cache invalidation and the counterfactual monitoring control. |
 
-The historical developer bundles also contain formal audits tied to their exact ZIP bytes and filing documents. The offline public acceptance uses the same scientific functions and separate public provenance. Source and historical profiles can be inspected with the [architecture guide](architecture.md) and [validation record](validation.md).
+The original `r016/CZYTAJ_MNIE.md` documents the author's historical package. Some installer commands there default to a project under the user's home directory. The commands in this guide keep new state under explicit work directories. The historical developer bundles contain formal audits tied to their exact ZIP bytes and filing documents. The offline public acceptance uses the same scientific functions and separate public provenance. [Architecture guide](architecture.md) · [Validation record](validation.md)
 

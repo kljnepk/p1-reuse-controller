@@ -1,0 +1,33 @@
+{
+  "darwin_native_R016_R017": {
+    "R016_fresh_matches_reference": true,
+    "R017_phases": [
+      "odpowiedz",
+      "ordinary",
+      "pliki",
+      "proby",
+      "punkty",
+      "sciezka"
+    ],
+    "formal_identity": {
+      "claims_sha256": "283db905751748974ea6e13bf8546972fe2d0ce9b34fc51fa11ef8a7c76b8e5e",
+      "core_files": 671,
+      "manifest_files": 2327,
+      "manifest_sha256": "b5cf5fecaa47166a779abef695ecea61b86020e3adbe84423eeeeed2cd396f83",
+      "package_sha256": "49f4083d855186d46a9bcf41736dd37e2dea0816cb1a5615ccb699c3588b1dd0"
+    }
+  },
+  "linux_original_starters": {
+    "r017": {
+      "mode": "--zapisz",
+      "portable_output_matches_reference": true,
+      "verified_output_entries": 14
+    },
+    "r018": {
+      "mode": "--powtorz",
+      "portable_output_matches_reference": true,
+      "verified_output_entries": 13
+    }
+  },
+  "private_reference_only": true
+}

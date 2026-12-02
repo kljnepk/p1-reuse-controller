@@ -9,7 +9,7 @@ jobs:
       matrix:
         include:
           - {os: ubuntu-24.04, python: "3.10.21", suite: all}
-          - {os: macos-15, python: "3.12.16", suite: all}
+          - {os: macos-15, python: "3.12.10", suite: all}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 100
     steps:
@@ -23,4 +23,6 @@ jobs:
         run: python -I -B -S reproduction/verify.py
       - name: Exercise all public experiments
         run: python -I -B -S reproduction/suite.py --suite ${{ matrix.suite }} --jobs 2 --work "$RUNNER_TEMP/p1-results"
+      - name: Compare fresh outputs with published portable results
+        run: python -I -B -S reproduction/compare_results.py "$RUNNER_TEMP/p1-results"
 
