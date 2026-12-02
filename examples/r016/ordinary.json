@@ -1,0 +1,5 @@
+{
+  "cli": {"alias": 0, "separate": 0},
+  "client": {"enabled": 1},
+  "number": {"exponent": 0, "magnitude": 40, "negative": 0, "zeros": 2}
+}

@@ -1,0 +1,30 @@
+{
+  "P1_INTEGRATED_R060C.py": {
+    "bytes": 40232,
+    "sha256": "66d50a6f489cb7cf1a53dde5801fc36cf40220003d50c27feb43fd2eaac9573b"
+  },
+  "FLOW_ADAPTER_R060C.py": {
+    "bytes": 9271,
+    "sha256": "3877bf69713cf2dbc5e32f610ff0b8e41a437ea02aaae00975f2427e722d664b"
+  },
+  "FLOW_SOLVER_R060A.py": {
+    "bytes": 2165,
+    "sha256": "426bddd6713a0a50400e90155eadf59a26a2f07b6f0682cf5753a4537d0a0734"
+  },
+  "LANGUAGE_R060B.py": {
+    "bytes": 4779,
+    "sha256": "ccef1dde8de6360391560322e98351595afcc6210b30afa1c3d550ebb953cdf8"
+  },
+  "src/r059_base_preserved.py": {
+    "bytes": 89936,
+    "sha256": "8a2f3c284d5ee8fa7cfd86077e3b67304b1b1fff7b6637765f1137c8731e6715"
+  },
+  "src/bqc_unanimous_bridge_r002.py": {
+    "bytes": 23342,
+    "sha256": "bace1180f7fe8bf8a746d4494f995067ed76f614ddeb891498c496df50122fd5"
+  },
+  "src/GUARDS_R052A.py": {
+    "bytes": 9547,
+    "sha256": "4cff7867f9c68b6e5582a08ecec095509214c4c1233255f6dda726aeb0aac251"
+  }
+}

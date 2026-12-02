@@ -1,0 +1,586 @@
+{
+  "host": "Linux",
+  "parent": "P1_RDZEN_R007B",
+  "profiles": {
+    "all_stops": {
+      "match_and_outside": {
+        "early_after_training": 0,
+        "final_mode": "READY",
+        "first": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONFIRMED",
+          "events": {
+            "branch_revoked": null,
+            "comparison": 29,
+            "initial_used": 26,
+            "outcome": 30,
+            "reference": 28
+          },
+          "final_label": "DENY",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "DECLINED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "DENY",
+          "reference_rows": 2,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "source_label": "DENY",
+          "stage": "MATCHED",
+          "target_publication_id": "training/R006_FINAL",
+          "used": "DENY"
+        },
+        "origins": {
+          "A": 36,
+          "B": 36,
+          "TARGET": 46
+        },
+        "outside_g1_status": "PHYSICAL_RESULT",
+        "repairs": [
+          {
+            "reason": null,
+            "remaining_models": 1,
+            "stage": "DONE"
+          }
+        ],
+        "restart_same_results_no_new_http": true,
+        "second": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONTRADICTED",
+          "events": {
+            "branch_revoked": 37,
+            "comparison": 36,
+            "initial_used": 33,
+            "outcome": 139,
+            "reference": 35
+          },
+          "final_label": "ALLOW",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "DECLINED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "ALLOW",
+          "reference_rows": 3,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 0,
+              "size": 14
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "source_label": "DENY",
+          "stage": "REPAIR_STARTED",
+          "target_publication_id": "second/R006_FINAL",
+          "used": "DENY"
+        },
+        "verified": 3,
+        "wrong_effects": [
+          [
+            "second",
+            "INITIAL_Y1",
+            "DENY",
+            "ALLOW"
+          ]
+        ]
+      },
+      "negative_source": {
+        "early_after_training": 54,
+        "final_mode": "READY",
+        "first": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONTRADICTED",
+          "events": {
+            "branch_revoked": 30,
+            "comparison": 29,
+            "initial_used": 26,
+            "outcome": 132,
+            "reference": 28
+          },
+          "final_label": "ALLOW",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "DECLINED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "ALLOW",
+          "reference_rows": 3,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 0,
+              "size": 14
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "source_label": "DENY",
+          "stage": "REPAIR_STARTED",
+          "target_publication_id": "training/R006_FINAL",
+          "used": "DENY"
+        },
+        "origins": {
+          "A": 142,
+          "B": 142,
+          "TARGET": 152
+        },
+        "repairs": [
+          {
+            "reason": null,
+            "remaining_models": 1,
+            "stage": "DONE"
+          }
+        ],
+        "restart_same_results_no_new_http": true,
+        "verified": 55,
+        "wrong_effects": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "DENY",
+            "ALLOW"
+          ]
+        ]
+      },
+      "positive_regression": {
+        "early_after_training": 54,
+        "final_mode": "READY",
+        "first": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONTRADICTED",
+          "events": {
+            "branch_revoked": 30,
+            "comparison": 29,
+            "initial_used": 26,
+            "outcome": 132,
+            "reference": 28
+          },
+          "final_label": "DENY",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "ACCEPTED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "DENY",
+          "reference_rows": 2,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 0,
+              "size": 14
+            }
+          },
+          "source_label": "ALLOW",
+          "stage": "REPAIR_STARTED",
+          "target_publication_id": "training/R006_FINAL",
+          "used": "ALLOW"
+        },
+        "origins": {
+          "A": 142,
+          "B": 142,
+          "TARGET": 152
+        },
+        "repairs": [
+          {
+            "reason": null,
+            "remaining_models": 1,
+            "stage": "DONE"
+          }
+        ],
+        "restart_same_results_no_new_http": true,
+        "same_whole_trace_as_imac_R006": true,
+        "verified": 55,
+        "wrong_effects": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "ALLOW",
+            "DENY"
+          ]
+        ]
+      }
+    },
+    "pickup": {
+      "match_and_outside": {
+        "early_after_training": 0,
+        "final_mode": "SAFE_FALLBACK",
+        "first": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONFIRMED",
+          "events": {
+            "branch_revoked": null,
+            "comparison": 29,
+            "initial_used": 26,
+            "outcome": 30,
+            "reference": 28
+          },
+          "final_label": "DENY",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "DECLINED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "DENY",
+          "reference_rows": 0,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "source_label": "DENY",
+          "stage": "MATCHED",
+          "target_publication_id": "training/R006_FINAL",
+          "used": "DENY"
+        },
+        "origins": {
+          "A": 8,
+          "B": 8,
+          "TARGET": 16
+        },
+        "outside_g1_status": "PHYSICAL_RESULT",
+        "repairs": [
+          {
+            "reason": "EMPTY_SURVIVING_H_DURING_VALIDATION",
+            "remaining_models": 0,
+            "stage": "OFF_FINAL"
+          }
+        ],
+        "restart_same_results_no_new_http": true,
+        "second": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONTRADICTED",
+          "events": {
+            "branch_revoked": 37,
+            "comparison": 36,
+            "initial_used": 33,
+            "outcome": 68,
+            "reference": 35
+          },
+          "final_label": "ALLOW",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "DECLINED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "ALLOW",
+          "reference_rows": 3,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 0,
+              "size": 14
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "source_label": "DENY",
+          "stage": "REPAIR_STARTED",
+          "target_publication_id": "second/R006_FINAL",
+          "used": "DENY"
+        },
+        "verified": 3,
+        "wrong_effects": [
+          [
+            "second",
+            "INITIAL_Y1",
+            "DENY",
+            "ALLOW"
+          ]
+        ]
+      },
+      "negative_source": {
+        "early_after_training": 0,
+        "final_mode": "SAFE_FALLBACK",
+        "first": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONTRADICTED",
+          "events": {
+            "branch_revoked": 30,
+            "comparison": 29,
+            "initial_used": 26,
+            "outcome": 61,
+            "reference": 28
+          },
+          "final_label": "ALLOW",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "DECLINED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "ALLOW",
+          "reference_rows": 3,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 0,
+              "size": 14
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "source_label": "DENY",
+          "stage": "REPAIR_STARTED",
+          "target_publication_id": "training/R006_FINAL",
+          "used": "DENY"
+        },
+        "origins": {
+          "A": 60,
+          "B": 60,
+          "TARGET": 68
+        },
+        "repairs": [
+          {
+            "reason": "EMPTY_SURVIVING_H_DURING_VALIDATION",
+            "remaining_models": 0,
+            "stage": "OFF_FINAL"
+          }
+        ],
+        "restart_same_results_no_new_http": true,
+        "verified": 55,
+        "wrong_effects": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "DENY",
+            "ALLOW"
+          ]
+        ]
+      },
+      "positive_regression": {
+        "early_after_training": 0,
+        "final_mode": "SAFE_FALLBACK",
+        "first": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONTRADICTED",
+          "events": {
+            "branch_revoked": 30,
+            "comparison": 29,
+            "initial_used": 26,
+            "outcome": 61,
+            "reference": 28
+          },
+          "final_label": "DENY",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "ACCEPTED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "DENY",
+          "reference_rows": 0,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 0,
+              "size": 14
+            }
+          },
+          "source_label": "ALLOW",
+          "stage": "REPAIR_STARTED",
+          "target_publication_id": "training/R006_FINAL",
+          "used": "ALLOW"
+        },
+        "origins": {
+          "A": 60,
+          "B": 60,
+          "TARGET": 68
+        },
+        "repairs": [
+          {
+            "reason": "EMPTY_SURVIVING_H_DURING_VALIDATION",
+            "remaining_models": 0,
+            "stage": "OFF_FINAL"
+          }
+        ],
+        "restart_same_results_no_new_http": true,
+        "same_whole_trace_as_imac_R006": true,
+        "verified": 55,
+        "wrong_effects": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "ALLOW",
+            "DENY"
+          ]
+        ]
+      }
+    }
+  },
+  "python": "3.12.14",
+  "scope": "TWO_BINARY_LABELS_FRESH_DATABASES_AND_RESTART",
+  "sources": {
+    "CONTROLLER_SCHEMA_C70.py": {
+      "candidate": "58270e9907d6894260e66adb73e7ca6f2362117d406233aded8856ef147a2164",
+      "previous": "e6ff7724aafad41eeccac040b5daa67d6aed18820b3fd6cdcd1b3ca498e56560"
+    },
+    "SCHEMA_C70.py": {
+      "candidate": "df9de96ec2762dbd45b84fdcb9291fbdf720dce6502c3223844ea674b31c0bbc",
+      "previous": "8bec448c10f03aabd308b6f7cd89dd7f3b5e7ce253099c749241878ea4f05286"
+    },
+    "UPGRADE_E1_R008.py": {
+      "candidate": "af83355ecdbf714d5d00c12c6529a8d643d03996dc371ede32e027f2af166386",
+      "previous": null
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "checked_regions": [
+    "single_box",
+    "unanimous_cells_v1"
+  ],
+  "correlated_fields": 2,
+  "descendant_scope": 1,
+  "tested_joint_slices": 2
+}

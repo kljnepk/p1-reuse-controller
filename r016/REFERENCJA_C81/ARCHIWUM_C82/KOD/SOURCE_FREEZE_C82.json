@@ -1,0 +1,26 @@
+{
+  "files": {
+    "C81_CHECKPOINT_SELECTION.py": "31b8f6d5384a9d25a17987aca36111757cb5d52ca3f5e572934272e2ae0002f7",
+    "CHECK_PROTOCOL_C82.py": "c1e6ff391e5d9ede0cc410377c242cfd02804efe09cf4cb09606c427d026d0d9",
+    "EXPERIMENT_C82.py": "91afff2f47c28f1ac44fef4dfe80f05fb63a616204fdb61bf1cb1830ae1fbea3",
+    "FIXTURE_C82.json": "b6173c4db174c3c76c8e6fbc160d10ad6e0ce363d1d3e468720120b5dd808e95",
+    "KERNEL_C6D.py": "0ac7b010612c1fd4da3e67162db743712d0e94b9c67510193e60439590f37682",
+    "PLAN_C82.json": "56e5d997bd55cb2315ee2a9d3c7debfe159da4b57a3739ad63e428611643dcbc",
+    "RELATIONS_C6Z.py": "36c2e735f28973d7ef846fea57bf577abc7f9944c920c628520ea9c482f52225",
+    "SCHEMA_C70.py": "245f13e2641ced02b23329562d278ae2c6e9cfd0158103709f5d211b5c5296e8"
+  },
+  "frozen_before_measured_run": true,
+  "parent_archive_sha256": "749ac3fea318d2174b01eeab4254ade9c80ef9385b6392a14d1c9b5b367b3641",
+  "pilot_excluded": true,
+  "provenance_files": {
+    "MACHINE.sqlite": "44367e4635cdff4ee997a78c62297a5b93645e3e8129647d23e57bdb3ad0ec13",
+    "PRIVATE/TARGET.json": "e4cf2fae643ca599bea6301f57186773e06789058076aab77fa390a2f152f9f3",
+    "PUBLIC_CONTRACT.json": "3d7d1155b24d1002c995776ec4edccdb941c04b57a218779c5dc5dd419aa2688"
+  },
+  "unchanged_c81_checkpoint_function_sha256": "1bd860c663247fb847cbacc6ee75c577e4e84009f162c39b910dc4b5671eb825",
+  "unchanged_c81_modules": {
+    "KERNEL_C6D.py": "0ac7b010612c1fd4da3e67162db743712d0e94b9c67510193e60439590f37682",
+    "RELATIONS_C6Z.py": "36c2e735f28973d7ef846fea57bf577abc7f9944c920c628520ea9c482f52225",
+    "SCHEMA_C70.py": "245f13e2641ced02b23329562d278ae2c6e9cfd0158103709f5d211b5c5296e8"
+  }
+}

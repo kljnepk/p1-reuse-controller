@@ -1,0 +1,15 @@
+{
+  "continued_verified_label": "DENY",
+  "preexisting_event_prefix_preserved": true,
+  "rehashed_other_change_refused": true,
+  "rollback_after_sigkill": true,
+  "unaffected_records_preserved": true,
+  "uncommitted_invisible": true,
+  "upgrade_events": 1,
+  "upgraded_binding_tables": [
+    "c70_binding",
+    "c71_binding",
+    "c77_binding"
+  ],
+  "worker_calls_for_upgrade": 0
+}

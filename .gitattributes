@@ -1,0 +1,8 @@
+# Source archives are authenticated by the SHA-256 of their original bytes.
+r016/** -text
+reproduction/history/** -text
+reproduction/r017/*.py -text
+reproduction/r018/*.py -text
+provenance/r016/source-manifest.json -text
+*.zip binary
+

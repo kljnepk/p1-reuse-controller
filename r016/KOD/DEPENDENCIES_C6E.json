@@ -1,0 +1,9 @@
+{
+ "parent": "P1_R070C6E_C6D_SHARED_CAUSAL_KERNEL_R001_20261101",
+ "parent_sha256": "2094f276acb330b3af064dc6d024315817a0553f4d1c35dcd7c844382c1b6b18",
+ "parent_result_manifest_expected": 241,
+ "parent_source_files_expected": 217,
+ "original_kernel_sha256": "0ac7b010612c1fd4da3e67162db743712d0e94b9c67510193e60439590f37682",
+ "trust": "Trusted local graph, SQL and join processes; no remote attestation",
+ "same_kernel": "KERNEL_C6D.py unmodified, JointKernel adds scoped dependency fencing"
+}

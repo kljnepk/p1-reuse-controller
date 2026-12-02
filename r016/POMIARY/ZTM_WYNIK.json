@@ -1,0 +1,1238 @@
+{
+  "arms": {
+    "base_ACTIVE": {
+      "before_first_certificate_by_gap": {
+        "2": 26,
+        "4": 1
+      },
+      "certificates": [
+        {
+          "already_paid_before_first_certificate": 4,
+          "box": {
+            "access.minutes": [
+              0,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              -4,
+              -4
+            ],
+            "transfer.minutes": [
+              2,
+              8
+            ]
+          },
+          "label": "ALLOW",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 2,
+          "size": 9,
+          "wrong_points": [
+            {
+              "access": {
+                "minutes": 0
+              },
+              "journey": {
+                "changes": 1
+              },
+              "passenger": {
+                "ready": -4
+              },
+              "transfer": {
+                "minutes": 8
+              }
+            },
+            {
+              "access": {
+                "minutes": 2
+              },
+              "journey": {
+                "changes": 1
+              },
+              "passenger": {
+                "ready": -4
+              },
+              "transfer": {
+                "minutes": 8
+              }
+            },
+            {
+              "access": {
+                "minutes": 4
+              },
+              "journey": {
+                "changes": 1
+              },
+              "passenger": {
+                "ready": -4
+              },
+              "transfer": {
+                "minutes": 8
+              }
+            }
+          ]
+        },
+        {
+          "already_paid_before_first_certificate": 1,
+          "box": {
+            "access.minutes": [
+              4,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              0,
+              0
+            ],
+            "transfer.minutes": [
+              2,
+              8
+            ]
+          },
+          "label": "DENY",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 2,
+          "size": 3,
+          "wrong_points": []
+        }
+      ],
+      "checkpoint_trials": [
+        {
+          "id": "REPAIR:1/SUBSET/0",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "access.minutes": 4
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/SUBSET/1",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "passenger.ready": 0
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/SUBSET/2",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "access.minutes": 4,
+            "passenger.ready": 0
+          },
+          "result": "DENY",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/ACTIVE/0",
+          "mode": "ACTIVE_CHECKPOINT",
+          "patch": {
+            "passenger.ready": 2
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/ACTIVE/1",
+          "mode": "ACTIVE_CHECKPOINT",
+          "patch": {
+            "passenger.ready": 4
+          },
+          "result": "DENY",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/ACTIVE/2",
+          "mode": "ACTIVE_CHECKPOINT",
+          "patch": {
+            "access.minutes": 4,
+            "passenger.ready": -2
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        }
+      ],
+      "context_fences": [],
+      "direct_fallback_requests": 96,
+      "executed_authority_modules": {
+        "RUNTIME_C74.py": "30aef0ace356f924bbe6fc3921428b826951d602f5d955708c4da8f861ea66ac",
+        "SCHEMA_C70.py": "245f13e2641ced02b23329562d278ae2c6e9cfd0158103709f5d211b5c5296e8"
+      },
+      "families": {
+        "1": {
+          "fields_in_terms": [],
+          "hypotheses": 1
+        },
+        "2": {
+          "fields_in_terms": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "hypotheses": 10
+        }
+      },
+      "grid_by_transfer_minutes": {
+        "2": 15
+      },
+      "http_total": 411,
+      "other_target_receipts": 30,
+      "parent_families": {
+        "PREP_A": "ACTIVE",
+        "PREP_B": "ACTIVE"
+      },
+      "physical_origins": {
+        "A": 123,
+        "B": 123,
+        "TARGET": 129
+      },
+      "physical_target_modes": {
+        "ACTIVE_CHECKPOINT": 3,
+        "AFTER_DURABLE_EFFECT": 2,
+        "DELTA_SUBSET": 3,
+        "GUARD_CANARY": 4,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 96,
+        "PROSPECTIVE_GRID_VALIDATION": 15,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 2
+      },
+      "repairs": [
+        {
+          "delta": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "id": "REPAIR:1",
+          "model_counts": [
+            68,
+            38,
+            18,
+            10
+          ],
+          "off_reason": null,
+          "probes": 3,
+          "stage": "DONE",
+          "trigger_request": "q1-002"
+        },
+        {
+          "delta": [
+            "access.minutes",
+            "transfer.minutes"
+          ],
+          "id": "REPAIR:2",
+          "model_counts": [
+            10,
+            0
+          ],
+          "off_reason": "EMPTY_SURVIVING_H_AFTER_LATE_OBSERVATION",
+          "probes": 0,
+          "stage": "OFF_FINAL",
+          "trigger_request": "q1-005"
+        }
+      ],
+      "results_by_generation": {
+        "1": {
+          "ORIGINAL_Y1_MATCHED": 1,
+          "PHYSICAL_FALLBACK": 49,
+          "YCHILD_REUSE": 2
+        },
+        "2": {
+          "PHYSICAL_FALLBACK": 47
+        }
+      },
+      "verified": 99,
+      "wrong_effects": [
+        {
+          "historical_label": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-002",
+          "verified": "DENY"
+        },
+        {
+          "historical_label": "ALLOW",
+          "kind": "YCHILD",
+          "request": "q1-005",
+          "verified": "DENY"
+        }
+      ],
+      "wrong_final_labels": 0
+    },
+    "base_CONSENSUS": {
+      "before_first_certificate_by_gap": {
+        "2": 17,
+        "4": 1
+      },
+      "certificates": [
+        {
+          "already_paid_before_first_certificate": 4,
+          "box": {
+            "access.minutes": [
+              0,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              -4,
+              -4
+            ],
+            "transfer.minutes": [
+              2,
+              8
+            ]
+          },
+          "label": "ALLOW",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 2,
+          "size": 9,
+          "wrong_points": [
+            {
+              "access": {
+                "minutes": 0
+              },
+              "journey": {
+                "changes": 1
+              },
+              "passenger": {
+                "ready": -4
+              },
+              "transfer": {
+                "minutes": 8
+              }
+            },
+            {
+              "access": {
+                "minutes": 2
+              },
+              "journey": {
+                "changes": 1
+              },
+              "passenger": {
+                "ready": -4
+              },
+              "transfer": {
+                "minutes": 8
+              }
+            },
+            {
+              "access": {
+                "minutes": 4
+              },
+              "journey": {
+                "changes": 1
+              },
+              "passenger": {
+                "ready": -4
+              },
+              "transfer": {
+                "minutes": 8
+              }
+            }
+          ]
+        },
+        {
+          "already_paid_before_first_certificate": 1,
+          "box": {
+            "access.minutes": [
+              4,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              0,
+              0
+            ],
+            "transfer.minutes": [
+              2,
+              8
+            ]
+          },
+          "label": "DENY",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 2,
+          "size": 3,
+          "wrong_points": []
+        }
+      ],
+      "checkpoint_trials": [
+        {
+          "id": "REPAIR:1/SUBSET/0",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "access.minutes": 4
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/SUBSET/1",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "passenger.ready": 0
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/SUBSET/2",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "access.minutes": 4,
+            "passenger.ready": 0
+          },
+          "result": "DENY",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        }
+      ],
+      "context_fences": [],
+      "direct_fallback_requests": 96,
+      "executed_authority_modules": {
+        "RUNTIME_C74.py": "30aef0ace356f924bbe6fc3921428b826951d602f5d955708c4da8f861ea66ac",
+        "SCHEMA_C70.py": "245f13e2641ced02b23329562d278ae2c6e9cfd0158103709f5d211b5c5296e8"
+      },
+      "families": {
+        "1": {
+          "fields_in_terms": [],
+          "hypotheses": 1
+        },
+        "2": {
+          "fields_in_terms": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "hypotheses": 68
+        }
+      },
+      "grid_by_transfer_minutes": {
+        "2": 9
+      },
+      "http_total": 378,
+      "other_target_receipts": 21,
+      "parent_families": {
+        "PREP_A": "ACTIVE",
+        "PREP_B": "ACTIVE"
+      },
+      "physical_origins": {
+        "A": 117,
+        "B": 117,
+        "TARGET": 120
+      },
+      "physical_target_modes": {
+        "AFTER_DURABLE_EFFECT": 2,
+        "DELTA_SUBSET": 3,
+        "GUARD_CANARY": 4,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 96,
+        "PROSPECTIVE_GRID_VALIDATION": 9,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 2
+      },
+      "repairs": [
+        {
+          "delta": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "id": "REPAIR:1",
+          "model_counts": [
+            68
+          ],
+          "off_reason": null,
+          "probes": 0,
+          "stage": "DONE",
+          "trigger_request": "q1-002"
+        },
+        {
+          "delta": [
+            "access.minutes",
+            "transfer.minutes"
+          ],
+          "id": "REPAIR:2",
+          "model_counts": [
+            68,
+            0
+          ],
+          "off_reason": "EMPTY_SURVIVING_H_AFTER_LATE_OBSERVATION",
+          "probes": 0,
+          "stage": "OFF_FINAL",
+          "trigger_request": "q1-005"
+        }
+      ],
+      "results_by_generation": {
+        "1": {
+          "ORIGINAL_Y1_MATCHED": 1,
+          "PHYSICAL_FALLBACK": 49,
+          "YCHILD_REUSE": 2
+        },
+        "2": {
+          "PHYSICAL_FALLBACK": 47
+        }
+      },
+      "verified": 99,
+      "wrong_effects": [
+        {
+          "historical_label": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-002",
+          "verified": "DENY"
+        },
+        {
+          "historical_label": "ALLOW",
+          "kind": "YCHILD",
+          "request": "q1-005",
+          "verified": "DENY"
+        }
+      ],
+      "wrong_final_labels": 0
+    },
+    "limited_ACTIVE": {
+      "before_first_certificate_by_gap": {
+        "2": 26,
+        "4": 1
+      },
+      "certificates": [
+        {
+          "already_paid_before_first_certificate": 3,
+          "box": {
+            "access.minutes": [
+              0,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              -4,
+              -4
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "ALLOW",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 2,
+          "size": 3,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": 1,
+          "box": {
+            "access.minutes": [
+              4,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              0,
+              0
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "DENY",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 2,
+          "size": 1,
+          "wrong_points": []
+        }
+      ],
+      "checkpoint_trials": [
+        {
+          "id": "REPAIR:1/SUBSET/0",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "access.minutes": 4
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/SUBSET/1",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "passenger.ready": 0
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/SUBSET/2",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "access.minutes": 4,
+            "passenger.ready": 0
+          },
+          "result": "DENY",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/ACTIVE/0",
+          "mode": "ACTIVE_CHECKPOINT",
+          "patch": {
+            "passenger.ready": 2
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/ACTIVE/1",
+          "mode": "ACTIVE_CHECKPOINT",
+          "patch": {
+            "passenger.ready": 4
+          },
+          "result": "DENY",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/ACTIVE/2",
+          "mode": "ACTIVE_CHECKPOINT",
+          "patch": {
+            "access.minutes": 4,
+            "passenger.ready": -2
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        }
+      ],
+      "context_fences": [
+        {
+          "new_phase": 2,
+          "old_phase": 1,
+          "request_id": "q2-005"
+        }
+      ],
+      "direct_fallback_requests": 98,
+      "executed_authority_modules": {
+        "RUNTIME_C74.py": "4d3a7909a7e77091404ed1cda35421ede8c4cae73fb3fa4f28a3871d9e2fb8b6",
+        "SCHEMA_C70.py": "308f8d8dd454a3a3075f4e09a6e9c5025077ded62af6bcdaea6a78b517e37cf4"
+      },
+      "families": {
+        "1": {
+          "fields_in_terms": [],
+          "hypotheses": 1
+        },
+        "2": {
+          "fields_in_terms": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "hypotheses": 10
+        }
+      },
+      "grid_by_transfer_minutes": {
+        "2": 15
+      },
+      "http_total": 565,
+      "other_target_receipts": 82,
+      "parent_families": {
+        "PREP_A": "ACTIVE",
+        "PREP_B": "ACTIVE"
+      },
+      "physical_origins": {
+        "A": 175,
+        "B": 175,
+        "TARGET": 181
+      },
+      "physical_target_modes": {
+        "ACTIVE_CHECKPOINT": 3,
+        "DELTA_SUBSET": 3,
+        "GUARD_CANARY": 56,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 98,
+        "PROSPECTIVE_GRID_VALIDATION": 15,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 2
+      },
+      "repairs": [
+        {
+          "delta": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "id": "REPAIR:1",
+          "model_counts": [
+            68,
+            38,
+            18,
+            10
+          ],
+          "off_reason": null,
+          "probes": 3,
+          "stage": "DONE",
+          "trigger_request": "q1-002"
+        }
+      ],
+      "results_by_generation": {
+        "1": {
+          "ORIGINAL_Y1_MATCHED": 1,
+          "PHYSICAL_FALLBACK": 51
+        },
+        "2": {
+          "PHYSICAL_FALLBACK": 47
+        }
+      },
+      "verified": 99,
+      "wrong_effects": [
+        {
+          "historical_label": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-002",
+          "verified": "DENY"
+        }
+      ],
+      "wrong_final_labels": 0
+    },
+    "limited_CONSENSUS": {
+      "before_first_certificate_by_gap": {
+        "2": 17,
+        "4": 1
+      },
+      "certificates": [
+        {
+          "already_paid_before_first_certificate": 3,
+          "box": {
+            "access.minutes": [
+              0,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              -4,
+              -4
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "ALLOW",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 2,
+          "size": 3,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": 1,
+          "box": {
+            "access.minutes": [
+              4,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              0,
+              0
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "DENY",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 2,
+          "size": 1,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": null,
+          "box": {
+            "access.minutes": [
+              0,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              -4,
+              -4
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "ALLOW",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 3,
+          "size": 3,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": null,
+          "box": {
+            "access.minutes": [
+              4,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              0,
+              0
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "DENY",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 3,
+          "size": 1,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": null,
+          "box": {
+            "access.minutes": [
+              0,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              -4,
+              -4
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "ALLOW",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 4,
+          "size": 3,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": null,
+          "box": {
+            "access.minutes": [
+              4,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              0,
+              0
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "DENY",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 4,
+          "size": 1,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": null,
+          "box": {
+            "access.minutes": [
+              0,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              -4,
+              -4
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "ALLOW",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 5,
+          "size": 3,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": null,
+          "box": {
+            "access.minutes": [
+              4,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              0,
+              0
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "DENY",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 5,
+          "size": 1,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": null,
+          "box": {
+            "access.minutes": [
+              0,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              -4,
+              -4
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "ALLOW",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 6,
+          "size": 3,
+          "wrong_points": []
+        },
+        {
+          "already_paid_before_first_certificate": null,
+          "box": {
+            "access.minutes": [
+              4,
+              4
+            ],
+            "journey.changes": [
+              1,
+              1
+            ],
+            "passenger.ready": [
+              0,
+              0
+            ],
+            "transfer.minutes": [
+              2,
+              2
+            ]
+          },
+          "label": "DENY",
+          "phase": 1,
+          "proven_universal": false,
+          "revision": 6,
+          "size": 1,
+          "wrong_points": []
+        }
+      ],
+      "checkpoint_trials": [
+        {
+          "id": "REPAIR:1/SUBSET/0",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "access.minutes": 4
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/SUBSET/1",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "passenger.ready": 0
+          },
+          "result": "ALLOW",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        },
+        {
+          "id": "REPAIR:1/SUBSET/2",
+          "mode": "DELTA_SUBSET",
+          "patch": {
+            "access.minutes": 4,
+            "passenger.ready": 0
+          },
+          "result": "DENY",
+          "stage": 2,
+          "upstream_origin_A": false,
+          "upstream_origin_B": false
+        }
+      ],
+      "context_fences": [
+        {
+          "new_phase": 2,
+          "old_phase": 1,
+          "request_id": "q2-005"
+        }
+      ],
+      "direct_fallback_requests": 98,
+      "executed_authority_modules": {
+        "RUNTIME_C74.py": "4d3a7909a7e77091404ed1cda35421ede8c4cae73fb3fa4f28a3871d9e2fb8b6",
+        "SCHEMA_C70.py": "308f8d8dd454a3a3075f4e09a6e9c5025077ded62af6bcdaea6a78b517e37cf4"
+      },
+      "families": {
+        "1": {
+          "fields_in_terms": [],
+          "hypotheses": 1
+        },
+        "2": {
+          "fields_in_terms": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "hypotheses": 68
+        },
+        "3": {
+          "fields_in_terms": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "hypotheses": 48
+        },
+        "4": {
+          "fields_in_terms": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "hypotheses": 24
+        },
+        "5": {
+          "fields_in_terms": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "hypotheses": 20
+        },
+        "6": {
+          "fields_in_terms": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "hypotheses": 10
+        }
+      },
+      "grid_by_transfer_minutes": {
+        "2": 15
+      },
+      "http_total": 610,
+      "other_target_receipts": 87,
+      "parent_families": {
+        "PREP_A": "ACTIVE",
+        "PREP_B": "ACTIVE"
+      },
+      "physical_origins": {
+        "A": 183,
+        "B": 183,
+        "TARGET": 186
+      },
+      "physical_target_modes": {
+        "DELTA_SUBSET": 3,
+        "GUARD_CANARY": 56,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 98,
+        "PROSPECTIVE_GRID_VALIDATION": 15,
+        "PROSPECTIVE_VALIDATION": 10,
+        "REFERENCE_E2_AFTER_Y1": 2
+      },
+      "repairs": [
+        {
+          "delta": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "id": "REPAIR:1",
+          "model_counts": [
+            68
+          ],
+          "off_reason": null,
+          "probes": 0,
+          "stage": "DONE",
+          "trigger_request": "q1-002"
+        },
+        {
+          "delta": [
+            "passenger.ready",
+            "transfer.minutes"
+          ],
+          "id": "REPAIR:2",
+          "model_counts": [
+            68,
+            48
+          ],
+          "off_reason": null,
+          "probes": 0,
+          "stage": "DONE",
+          "trigger_request": "q1-010"
+        },
+        {
+          "delta": [
+            "access.minutes",
+            "passenger.ready"
+          ],
+          "id": "REPAIR:3",
+          "model_counts": [
+            48,
+            24
+          ],
+          "off_reason": null,
+          "probes": 0,
+          "stage": "DONE",
+          "trigger_request": "q1-013"
+        },
+        {
+          "delta": [
+            "access.minutes",
+            "passenger.ready",
+            "transfer.minutes"
+          ],
+          "id": "REPAIR:4",
+          "model_counts": [
+            24,
+            20
+          ],
+          "off_reason": null,
+          "probes": 0,
+          "stage": "DONE",
+          "trigger_request": "q1-016"
+        },
+        {
+          "delta": [
+            "passenger.ready"
+          ],
+          "id": "REPAIR:5",
+          "model_counts": [
+            20,
+            10
+          ],
+          "off_reason": null,
+          "probes": 0,
+          "stage": "DONE",
+          "trigger_request": "q1-027"
+        }
+      ],
+      "results_by_generation": {
+        "1": {
+          "ORIGINAL_Y1_MATCHED": 1,
+          "PHYSICAL_FALLBACK": 51
+        },
+        "2": {
+          "PHYSICAL_FALLBACK": 47
+        }
+      },
+      "verified": 99,
+      "wrong_effects": [
+        {
+          "historical_label": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-002",
+          "verified": "DENY"
+        }
+      ],
+      "wrong_final_labels": 0
+    }
+  },
+  "host": "Linux",
+  "inputs_sha256": {
+    "CZASY.json": "0be8ad8602e48f4c2cf61018f594da5f39243b1c9ec1e59c43dcf8d870c6a53b",
+    "SNAPSHOT.json": "fbfa23187ecb4643f7bef082ea92ddd4676e67ff6b502e1513c3f50c3e0fda9a"
+  },
+  "package_sha256": "053f33cae1f53d98df5ee3e27df961cd0f0c7fbdafa7dbcdfc3f914c6e9d96f0"
+}

@@ -1,0 +1,618 @@
+{
+  "challenge_sha256": "e800a60c5ac19a1144347d57b14c14f6fbc17c1c545e4a7b5607925aaccd482b",
+  "parent_zip_sha256": "dab8246b900702729b9b0a72a542469ed0a14f42d72d6e36c9eaa0c4b71b3de5",
+  "worlds": {
+    "SEED_0/WORLD_0": {
+      "counts": {
+        "all_http_calls": 259,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 70,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 10,
+          "sha256": "e7dd7f4a3835c2a8f24b69c3ede9fd1e92fbc3f24e879031714febbb909136ce"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 7,
+          "sha256": "71dda0d70c9ce775f21bb2df78c365d08e738469a14078ed6cddfc2bade175d8"
+        },
+        "family": {
+          "count": 7,
+          "sha256": "ab422a961db0e5dc6208bee5fa24460595b5b4be6132e2332ab417a4e6705cdc"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "81228d1e8d4da54c833d85455704b5962b065b9bca8dfeab9f98a3ae6f8c58b2"
+        },
+        "l_subsets": {
+          "count": 3,
+          "sha256": "b928b842efa552612599d2992b4f12bde8ed4cf301add0a940b1acd646873efe"
+        },
+        "origins_A": {
+          "count": 67,
+          "sha256": "b940c71ae650efd52f5521e9f33f394dcd8329b07b6dbfec0c8bf1610e78204b"
+        },
+        "origins_B": {
+          "count": 67,
+          "sha256": "0b74c9f956d6ff885d4db56db34128eb46ab6e7c9f9f610724f19542cda0c883"
+        },
+        "origins_TARGET": {
+          "count": 70,
+          "sha256": "99faf3a31f33b0923490f970976250e3ad5b951f147a602a964065fb592c51a9"
+        }
+      }
+    },
+    "SEED_0/WORLD_1": {
+      "counts": {
+        "all_http_calls": 321,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 89,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 10,
+          "sha256": "0f23795448ada637176b8c263f4f5e6f4b57e03ae91f1b9d5c2926f6e53684cf"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 4,
+          "sha256": "3fbdc0b16bc373c529a20a1c3ac4d6b8d4c7748586f2b497c34a291351ee95fe"
+        },
+        "family": {
+          "count": 7,
+          "sha256": "420a62b1744b3beb9a8784d1770e005c08d5c80617dd8a1baf62595ef758bad4"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "1c6cbd6d3df4dd196762ce9abab6cd14853b305a9b16ad7f3427e36c2301b58e"
+        },
+        "l_subsets": {
+          "count": 7,
+          "sha256": "7638eabebfef11a77c15983bb319cbe2748de73888c579d744e6c778fdb0ea0f"
+        },
+        "origins_A": {
+          "count": 82,
+          "sha256": "8039193e7fc52437934b0d929a6600a60fa0cd332556791368168e4af9036538"
+        },
+        "origins_B": {
+          "count": 82,
+          "sha256": "648421238b9287f26ae7e32b3e84323d060cd858c98492c41746cb576370ab4f"
+        },
+        "origins_TARGET": {
+          "count": 89,
+          "sha256": "a12e26f3b257c2a1085f4ef1a1ddcd90ff19ff899e20a9623faebcfec248bb05"
+        }
+      }
+    },
+    "SEED_0/WORLD_2": {
+      "counts": {
+        "all_http_calls": 520,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 147,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 12,
+          "sha256": "f93b720a1e31aede570502c5f1655afae69d2e7a84fd6a7d6a6ee7b2c4c78085"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 4,
+          "sha256": "43de465ada09e17a845e8f1f958a8978092659b3addce8e530fe58944261a17e"
+        },
+        "family": {
+          "count": 8,
+          "sha256": "687e715fa600d2bbc7929fb6e3f1eb0443c8120de2de316fa6fe129dce455478"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "fb2f2730317374070eecb7d532b552fd797dd7b9a81e03fbaf610e420f39b811"
+        },
+        "l_subsets": {
+          "count": 15,
+          "sha256": "b5ba102e7c3a632877ed400f147699da3f8188f167c862693b5fedcb15449888"
+        },
+        "origins_A": {
+          "count": 132,
+          "sha256": "f7e3315ae06aacd848763b7c1dc81d42c9222793e51721146a21e753643ffa06"
+        },
+        "origins_B": {
+          "count": 132,
+          "sha256": "962b8ff992018eaf821056428d3df9795794019325cbcdbea09f6734b81adf20"
+        },
+        "origins_TARGET": {
+          "count": 147,
+          "sha256": "daf684e9b5581b1e5359f9caf091b1555a6a640ddc3eb87c7e363e668c6bd80d"
+        }
+      }
+    },
+    "SEED_0/WORLD_3": {
+      "counts": {
+        "all_http_calls": 456,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 1,
+        "target_origins": 129,
+        "wrong_returned_labels": 1
+      },
+      "projection": {
+        "certificates": {
+          "count": 10,
+          "sha256": "ea3aa87206829c1b79e28f01890728b65d9e144ac5585b992af3d355904b8881"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 3,
+          "sha256": "7f53e6f5e8767215023bf7824125b84ba78b85fd0c0911f12c17738582365117"
+        },
+        "family": {
+          "count": 7,
+          "sha256": "333f59a2f3149e9b3d57a76d27d46773c366036dc91becc6acdda1569bf8fb76"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "e03e7a1553fbfa9f9d9113141e3f949199575f3859e23414812003688424baf4"
+        },
+        "l_subsets": {
+          "count": 15,
+          "sha256": "5254c3584c4db4b8b82058d6bd6720632a590044e8fcfbcb32a1345c0477e75f"
+        },
+        "origins_A": {
+          "count": 114,
+          "sha256": "7f36c5352ff5fa3dd212ee6d84ff243a2fe02cd063d4c2d93f40a02bdd6f707a"
+        },
+        "origins_B": {
+          "count": 114,
+          "sha256": "00066aa0fcda3fbcbc33a9fc75983b68329c8b744000fe16bbfbd29552a57fcf"
+        },
+        "origins_TARGET": {
+          "count": 129,
+          "sha256": "195c65bffa5da31b5b6f4baf0184917f6a3c822f9d422053198cc06aab944b85"
+        }
+      }
+    },
+    "SEED_1/WORLD_0": {
+      "counts": {
+        "all_http_calls": 241,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 68,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 8,
+          "sha256": "91119a6381520206b5d8c0519525bcc8c8391457e39b33b525dea57e41f90e4a"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 4,
+          "sha256": "9e86316e8a9bf411399ef4634efd1a7b65cd5ac08ab7c2f9e23e43f665ce2d11"
+        },
+        "family": {
+          "count": 6,
+          "sha256": "9a32e3a7e9968487d27444d41b57c09d4acc13042bbb443a01d4cfecae5aad97"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "3425b8585cf9023135d4e60cd6462f4fe164842fbcf0f2407a1e305f1abcbde4"
+        },
+        "l_subsets": {
+          "count": 3,
+          "sha256": "fc586a3a0c86ef7661080641c023e4194423847e859e3f955559961a07f2fd69"
+        },
+        "origins_A": {
+          "count": 65,
+          "sha256": "56ec1c1f4ae0364fafe1188aee7357efa65b91b358394a6ee0e0c529549811b1"
+        },
+        "origins_B": {
+          "count": 65,
+          "sha256": "af99ec8e3393b684f6f0fca17c747858ec35eee63b3d44828c52aa2d168dc514"
+        },
+        "origins_TARGET": {
+          "count": 68,
+          "sha256": "b9c39d5f4f4ed7d74b37bfe2e7210d3c52653879f495ebfcfb71647450b38f57"
+        }
+      }
+    },
+    "SEED_1/WORLD_1": {
+      "counts": {
+        "all_http_calls": 312,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 90,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 8,
+          "sha256": "26b1c042d74fa421c7b70e412c11babf6041ee6b7fe0ed5c87155df8b75cdb82"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 1,
+          "sha256": "b039214a6f6c0b8cb319dd53ff45d1d6a2c06a630594ac4bda0913af3d82ae88"
+        },
+        "family": {
+          "count": 6,
+          "sha256": "334cf59b20eda478ba8f590eb5f49c5d6059beb0667f86d2ed19cd4ba25227a2"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "84a92027ed107bb1c7467c9ed7e65b5cc9756bc38ffac6b723e70a46055f3515"
+        },
+        "l_subsets": {
+          "count": 7,
+          "sha256": "27546b8d9355b80e612139b951b0bdba7be09593960f74db4d083fccc7e02221"
+        },
+        "origins_A": {
+          "count": 83,
+          "sha256": "5045271f79f6e08c38e3100e1ca1a4c3e6bab23d30c7de3a3595202dad4b5a1c"
+        },
+        "origins_B": {
+          "count": 83,
+          "sha256": "b85d1f2d35454efd52025e70f14629280079d430857c4fa36aa56c519a55c591"
+        },
+        "origins_TARGET": {
+          "count": 90,
+          "sha256": "ef45f466eccd27cf7275bb49e652796d16be10afa2aaa0543f49fc20be22e793"
+        }
+      }
+    },
+    "SEED_1/WORLD_2": {
+      "counts": {
+        "all_http_calls": 479,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 137,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 10,
+          "sha256": "4ab9bd4b71a768823f3ec03bad097d3f56271cd064b809335bf0195758ec4b85"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 2,
+          "sha256": "23ce3512b6e200c46b81b5b6a74a7cd40412762ef0f10d6b8f64b3a4cb1dfbd0"
+        },
+        "family": {
+          "count": 7,
+          "sha256": "8f01db86d807125e2b36c6f35ed55934d86253c77748c8a9a2e404e705b3cc5c"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "88f29ebc9522771143ba2ee3d3b46e3111d4596cb3f04912ea0bed6f7d52d7e4"
+        },
+        "l_subsets": {
+          "count": 15,
+          "sha256": "9f97d217cbaf683e6a184efb90b19f5ab356b19b049778998d62ca3c35a629ca"
+        },
+        "origins_A": {
+          "count": 122,
+          "sha256": "c6ec2e5b9b112cc4f7f3c9d3e44784fd1820131c516d474f727108b9f8fd172f"
+        },
+        "origins_B": {
+          "count": 122,
+          "sha256": "5648cf4d08ad099dce07db087e4c99832c1428596349196aba9de2a648f246f3"
+        },
+        "origins_TARGET": {
+          "count": 137,
+          "sha256": "3f67a60bb51881d0c2766dffed141925cc90fd99f15ba985df27c14f59b9d28c"
+        }
+      }
+    },
+    "SEED_1/WORLD_3": {
+      "counts": {
+        "all_http_calls": 441,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 1,
+        "target_origins": 127,
+        "wrong_returned_labels": 1
+      },
+      "projection": {
+        "certificates": {
+          "count": 8,
+          "sha256": "09fcfb89be52259909b8afcdc777c86292ced77ffeb98cb99703455bf79041b3"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 3,
+          "sha256": "5726a543bc69c1e7a38e5543316fdd496b5d36ba8f7cb8c00c40d7566b6b5cc3"
+        },
+        "family": {
+          "count": 6,
+          "sha256": "99dc70f7e110a5cd3cbc7181a5f8cadbeaabf38f11b461300073162a326592d5"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "4979cd95ebb9dc18c32be42336a0784f1865824b43ff9421b2dcfbaebe927ba7"
+        },
+        "l_subsets": {
+          "count": 15,
+          "sha256": "b61557c59c43956fed783e1132740eff504bfd7f55529a3c551f96aaa7f228ff"
+        },
+        "origins_A": {
+          "count": 112,
+          "sha256": "8b49eca7a5269004839c2cd8d44148914a38fb6430b6c910292ec55c8cc0fd06"
+        },
+        "origins_B": {
+          "count": 112,
+          "sha256": "bd4d0040d23bac64f6bce6064e954de7811e79f87c6acbd869f5064842d561d5"
+        },
+        "origins_TARGET": {
+          "count": 127,
+          "sha256": "d0d4d9dad35b3dd057ca86abb6e6d8d5bf2ba65293c4f908e282f7d6bd8d52ce"
+        }
+      }
+    },
+    "SEED_2/WORLD_0": {
+      "counts": {
+        "all_http_calls": 242,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 68,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 8,
+          "sha256": "a33a88ea598acf96125c5a8d88149fe118a0eae047faf9132698355190ae29a0"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 5,
+          "sha256": "a994bd089590517a6da564c3ea90600cb1af6f250ff4d8865c8a02f5ba846159"
+        },
+        "family": {
+          "count": 6,
+          "sha256": "d0a4d09093f09c0f8199eebd27ba3da189f97f348b73f763474002769dddd4e4"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "319848fecd569df15613f8e4df160591a25cf1cbdc914f0be3b5a9ccf0147cb5"
+        },
+        "l_subsets": {
+          "count": 3,
+          "sha256": "63f3d5541037f2858aa0efaeac00bde621f7d2628ac8ae743dc3ebff6e72800e"
+        },
+        "origins_A": {
+          "count": 65,
+          "sha256": "e337defca33677f26004d667e1a6a3bfa7de6ff829750ba0406acb7ede5bf88f"
+        },
+        "origins_B": {
+          "count": 65,
+          "sha256": "bb130aceb2537909694f8d4f9492cf84c476bbb4f05ef70e1df0afc31f12cc01"
+        },
+        "origins_TARGET": {
+          "count": 68,
+          "sha256": "38e94e348335654aa4b74da8a448472f9ec4f6680ae2e9fc029275ef44241fe5"
+        }
+      }
+    },
+    "SEED_2/WORLD_1": {
+      "counts": {
+        "all_http_calls": 326,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 90,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 10,
+          "sha256": "42cd9543e819bda3a5ccc8be2d86775310611e1ba0935db15e32ff0c1f8ead1a"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 6,
+          "sha256": "566185fe634e05c236cba83800ae9b09a3eab50baee4fe27c42734454287aa16"
+        },
+        "family": {
+          "count": 7,
+          "sha256": "708d6485c9560041422009c35ef6ebf93d767db8d91d5a2bf4fe78b7b2640816"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "953e4f1153696630838fe142ae6445809b17a0e2a454e1323f034a2d01a7dc90"
+        },
+        "l_subsets": {
+          "count": 7,
+          "sha256": "f8f1a35d101a6d15f083db98db5ad8637fb69a8839c59fb164ce7c353d1ade82"
+        },
+        "origins_A": {
+          "count": 83,
+          "sha256": "32e3ce0eb0dc7a1fd8ab943b97d9d38b2b189c8ac83069250713412424ecc8d4"
+        },
+        "origins_B": {
+          "count": 83,
+          "sha256": "c470baddabe8b19e856f9e17b95023d0f1d353aa6032a36df1f9e1ffff472861"
+        },
+        "origins_TARGET": {
+          "count": 90,
+          "sha256": "8baadf72d397cc753ff6777ce548d65204bb37f4a3beb2ec2c98db08bc6d3ab2"
+        }
+      }
+    },
+    "SEED_2/WORLD_2": {
+      "counts": {
+        "all_http_calls": 509,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 147,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 10,
+          "sha256": "12a4009cd7997e4d85020d73ee2de6b503192717559964e5aa682954e0a61a41"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 2,
+          "sha256": "fccce0d233428019199c8bbb7085b2f9ffb396874e6016179ef9c79ae3690123"
+        },
+        "family": {
+          "count": 7,
+          "sha256": "c2b8d9c97bd973620e8554f6b9da4a073c166396f6925f31c254c5218c05a350"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "35974c8d851297a789324d0d275b2d8caf68a7a9edb6012346aaba4059ec4249"
+        },
+        "l_subsets": {
+          "count": 15,
+          "sha256": "ca8355ee752bd8103a98c5797bba8bc426daf5635afaec9a7af69aa57385e481"
+        },
+        "origins_A": {
+          "count": 132,
+          "sha256": "b1a207dca727bd6206b90b88903118c4e9c9d07da7dd7faa438583dfc974a310"
+        },
+        "origins_B": {
+          "count": 132,
+          "sha256": "208292eea1688f81a47fae6393269c759c7d8a849ce64d37a4aecfed9d026839"
+        },
+        "origins_TARGET": {
+          "count": 147,
+          "sha256": "ddfb860842d782136dbc211e29af6f2ed6a8e6c4f0219339dc0cdbd745865844"
+        }
+      }
+    },
+    "SEED_2/WORLD_3": {
+      "counts": {
+        "all_http_calls": 489,
+        "initial_wrong_effects": 1,
+        "later_wrong_effects": 0,
+        "target_origins": 134,
+        "wrong_returned_labels": 0
+      },
+      "projection": {
+        "certificates": {
+          "count": 14,
+          "sha256": "72c45c59112c21c61b0c953a1656a0432bfd5f90b98c9e9b8459824556db7e40"
+        },
+        "effects_A": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_B": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "effects_TARGET": {
+          "count": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        },
+        "family": {
+          "count": 9,
+          "sha256": "1b2806513c2fb418d2438a3bac045d1a6e314f71bc304327c23da0ef89c3e812"
+        },
+        "l_inbox": {
+          "count": 24,
+          "sha256": "c33a9d461ce1ebbba2e24da7350bcb95ccb07aa6870440a189b68bafecbef2b2"
+        },
+        "l_subsets": {
+          "count": 15,
+          "sha256": "954685be5d4a5434f3498ad63a80451bead23a98e7d58f513a8e59ed9dfafad4"
+        },
+        "origins_A": {
+          "count": 119,
+          "sha256": "e678508dd95152781f0cc3447af859062490f61e24976273eea62d3cdeca1df2"
+        },
+        "origins_B": {
+          "count": 119,
+          "sha256": "2a98c9bc84eee480be535ed98f35f339a5b932db5a45aaeb17f5b0a7190e9422"
+        },
+        "origins_TARGET": {
+          "count": 134,
+          "sha256": "51d4034daa1c3ef786af273b06fb44be44e08c4a6fdc37846cd51d66c56a7145"
+        }
+      }
+    }
+  }
+}

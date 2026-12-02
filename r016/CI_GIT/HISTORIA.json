@@ -1,0 +1,15 @@
+{
+  "account": "Reconstructed Git history from the frozen developer release, not the upstream incident repository.",
+  "bundle_sha256": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+  "refs": {
+    "ci-1-0": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+    "ci-1-1": "68ebdac29323ce278597e31a9010005fab530425",
+    "ci-1-2": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+    "ci-1-3": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+    "ci-2-0": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+    "ci-2-1": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+    "ci-2-2": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+    "ci-2-3": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4"
+  },
+  "source_files": 649
+}

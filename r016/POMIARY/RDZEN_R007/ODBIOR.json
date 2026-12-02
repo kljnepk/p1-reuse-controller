@@ -1,0 +1,97 @@
+{
+  "bindings": {
+    "GTFS_R006.py": "b2802e94e78a0f2d729ba4c2f2c52a06ccc37d4bb68b7f8581ca9815fc87a630",
+    "RUNTIME_C71.py": "33c89342924e0a997b7409b2f1b3a7d218c53cab1336e7adc02a7694b8c20ac3",
+    "RUNTIME_C81.py": "2dc0f16bd7422bb77c42d7bdd5366c3f3754c87cdca0b86a662d29f905851b64",
+    "SERVICE_C71.py": "1c641f2ac6c3404cab52d7c07c4edd0624225bf0e9e65ac79baaa7dd9702ff7b",
+    "controller_R006": "08286d60ff76710d2e186533574ab7c629af90e82f5fb6d18f15904fc160287b",
+    "controller_R007": "e3b6da9bb6a9444e42b5a33194d1ae851875914cbe9a1bba9e98ff5b85cd6780",
+    "review": "7c334167d4ef66cb957ee881f4cccd6a4b70ef1833de023caf76077fdb7cbc70"
+  },
+  "checks_sha256": "1384b4a6f90d925da7a57697e449bfbaa8e5f9305cb77a9e1e8097b036d8ac84",
+  "parent": "00633cdc6f0cb109097bccb3e8e4dac8f17de4299f4081952ab1fe74c4e0732b",
+  "protocol": "6582afc463e4f68b9050fd85fb4a0ac51f3bb4b31b06efc9740f53bc8e858dbf",
+  "questions": {
+    "all_stops": {
+      "INDEX": {
+        "early": 0,
+        "semantics_sha256": "b41ed98c133aab536dd1370c3b5b1bca2d7fa94896e06f6d7ade868c61b086c6",
+        "target_origins": 57,
+        "trace_sha256": "f3c50793181ba3b98fc88900e9025ea315b32683e5d1ef3680550487a6846ca3",
+        "verified": 55,
+        "wrong": []
+      },
+      "R006": {
+        "early": 54,
+        "semantics_sha256": "2d60002313462b6e098bea3cf79a3cfe2023c3524ef6c330531469d8243c2b25",
+        "target_origins": 152,
+        "trace_sha256": "b181783d4e6368bb64de70708787f39cddc4a49d4758ac9250fccae61cd879c2",
+        "verified": 55,
+        "wrong": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "ALLOW",
+            "DENY"
+          ]
+        ]
+      },
+      "R007": {
+        "early": 54,
+        "semantics_sha256": "2d60002313462b6e098bea3cf79a3cfe2023c3524ef6c330531469d8243c2b25",
+        "target_origins": 152,
+        "trace_sha256": "b181783d4e6368bb64de70708787f39cddc4a49d4758ac9250fccae61cd879c2",
+        "verified": 55,
+        "wrong": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "ALLOW",
+            "DENY"
+          ]
+        ]
+      }
+    },
+    "pickup": {
+      "INDEX": {
+        "early": 0,
+        "semantics_sha256": "f1a600c1500987c25efd64dd00f711cc93dd15cb251433a88d01d5debd4a7bb1",
+        "target_origins": 57,
+        "trace_sha256": "1451587ab41f92b1d8d427eab418c052ef01721584282af2932aa62b5abd3d64",
+        "verified": 55,
+        "wrong": []
+      },
+      "R006": {
+        "early": 0,
+        "semantics_sha256": "a9fd9e8969184e936d98ddd816b596fcddaf211c22341043cedf80a2268df1fc",
+        "target_origins": 68,
+        "trace_sha256": "dbe7ee9471f0dedf9c879c09ee249e10a39a523d9f31d3b0db7db2233239315b",
+        "verified": 55,
+        "wrong": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "ALLOW",
+            "DENY"
+          ]
+        ]
+      },
+      "R007": {
+        "early": 0,
+        "semantics_sha256": "a9fd9e8969184e936d98ddd816b596fcddaf211c22341043cedf80a2268df1fc",
+        "target_origins": 68,
+        "trace_sha256": "dbe7ee9471f0dedf9c879c09ee249e10a39a523d9f31d3b0db7db2233239315b",
+        "verified": 55,
+        "wrong": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "ALLOW",
+            "DENY"
+          ]
+        ]
+      }
+    }
+  },
+  "regression_sha256": "6c6d2d90649900261daa16630a770439e7f0bc0e7c2e5c654c34d1eaa165880c"
+}

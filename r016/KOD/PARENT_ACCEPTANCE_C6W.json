@@ -1,0 +1,23 @@
+{
+  "accepted_on": "2026-11-13",
+  "all_three_reruns": {
+    "AUDIT_C6W": 0,
+    "NEGATIVES_C6W": 0,
+    "SELFTEST_C6W": 0
+  },
+  "crc": "PASS",
+  "exact_scope": true,
+  "host": "Darwin",
+  "input_sha256": "7cfdd19e1b0cca0c6ab3b0991a6aa6d8341e21c479fc90a8904d5864275a11d9",
+  "manifest": 770,
+  "offline_reaudit_host": "Linux",
+  "parent_sources_preserved": 415,
+  "release_sources_identical": 13,
+  "reports_identical": [
+    "AUDIT_SUITE_C6W.json",
+    "SELFTEST_RESULT_C6W.json",
+    "NEGATIVE_RESULT_C6W.json"
+  ],
+  "status": "ACCEPTED_NATIVE_C6W_BOUNDED_AFTER_OFFLINE_REAUDIT",
+  "total_sources": 428
+}

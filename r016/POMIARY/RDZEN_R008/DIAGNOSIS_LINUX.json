@@ -1,0 +1,511 @@
+{
+  "first_use_controls": {
+    "all_stops": {
+      "contradicting": {
+        "compensation": false,
+        "effect_status": "EFFECT_CONTRADICTED",
+        "events": {
+          "branch_revoked": 35,
+          "comparison": 34,
+          "initial_used": 31,
+          "outcome": 137,
+          "reference": 33
+        },
+        "final_label": "DENY",
+        "local_effect": {
+          "from": "MEMORIZED_Y1",
+          "status": "ACCEPTED",
+          "unverified_reference_at_consume": true
+        },
+        "reference_label": "DENY",
+        "reference_rows": 2,
+        "request": {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "same_context": true,
+        "source": {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "source_label": "ALLOW",
+        "stage": "REPAIR_STARTED",
+        "target_publication_id": "probe-second/R006_FINAL",
+        "used": "ALLOW"
+      },
+      "matching": {
+        "compensation": false,
+        "effect_status": "EFFECT_CONFIRMED",
+        "events": {
+          "branch_revoked": null,
+          "comparison": 29,
+          "initial_used": 26,
+          "outcome": 30,
+          "reference": 28
+        },
+        "final_label": "ALLOW",
+        "local_effect": {
+          "from": "MEMORIZED_Y1",
+          "status": "ACCEPTED",
+          "unverified_reference_at_consume": true
+        },
+        "reference_label": "ALLOW",
+        "reference_rows": 3,
+        "request": {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "same_context": true,
+        "source": {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "source_label": "ALLOW",
+        "stage": "MATCHED",
+        "target_publication_id": "training/R006_FINAL",
+        "used": "ALLOW"
+      },
+      "negative_source": {
+        "business_results": 0,
+        "code": "KERNEL_C6D_70_SOURCE_ALLOW_REQUIRED",
+        "label": "DENY",
+        "rows": 2,
+        "source_sealed": false
+      }
+    },
+    "pickup": {
+      "contradicting": {
+        "compensation": false,
+        "effect_status": "EFFECT_CONTRADICTED",
+        "events": {
+          "branch_revoked": 35,
+          "comparison": 34,
+          "initial_used": 31,
+          "outcome": 66,
+          "reference": 33
+        },
+        "final_label": "DENY",
+        "local_effect": {
+          "from": "MEMORIZED_Y1",
+          "status": "ACCEPTED",
+          "unverified_reference_at_consume": true
+        },
+        "reference_label": "DENY",
+        "reference_rows": 0,
+        "request": {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "same_context": true,
+        "source": {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "source_label": "ALLOW",
+        "stage": "REPAIR_STARTED",
+        "target_publication_id": "probe-second/R006_FINAL",
+        "used": "ALLOW"
+      },
+      "matching": {
+        "compensation": false,
+        "effect_status": "EFFECT_CONFIRMED",
+        "events": {
+          "branch_revoked": null,
+          "comparison": 29,
+          "initial_used": 26,
+          "outcome": 30,
+          "reference": 28
+        },
+        "final_label": "ALLOW",
+        "local_effect": {
+          "from": "MEMORIZED_Y1",
+          "status": "ACCEPTED",
+          "unverified_reference_at_consume": true
+        },
+        "reference_label": "ALLOW",
+        "reference_rows": 3,
+        "request": {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "same_context": true,
+        "source": {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "source_label": "ALLOW",
+        "stage": "MATCHED",
+        "target_publication_id": "training/R006_FINAL",
+        "used": "ALLOW"
+      },
+      "negative_source": {
+        "business_results": 0,
+        "code": "KERNEL_C6D_70_SOURCE_ALLOW_REQUIRED",
+        "label": "DENY",
+        "rows": 0,
+        "source_sealed": false
+      }
+    }
+  },
+  "full": {
+    "all_stops": {
+      "INDEX": {
+        "early_after_training": 0,
+        "final_mode": "READY",
+        "origins": {
+          "A": 2,
+          "B": 2,
+          "TARGET": 57
+        },
+        "remote_effects": 55,
+        "repairs": [],
+        "target_modes": {
+          "ACTIVE_CHECKPOINT": 55,
+          "INITIAL_NEGATIVE": 1,
+          "ORIGINAL_E1": 1
+        },
+        "verified": 55,
+        "wrong_effects": []
+      },
+      "P1": {
+        "early_after_training": 54,
+        "final_mode": "READY",
+        "initial": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONTRADICTED",
+          "events": {
+            "branch_revoked": 30,
+            "comparison": 29,
+            "initial_used": 26,
+            "outcome": 132,
+            "reference": 28
+          },
+          "final_label": "DENY",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "ACCEPTED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "DENY",
+          "reference_rows": 2,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 0,
+              "size": 14
+            }
+          },
+          "source_label": "ALLOW",
+          "stage": "REPAIR_STARTED",
+          "target_publication_id": "training/R006_FINAL",
+          "used": "ALLOW"
+        },
+        "origins": {
+          "A": 142,
+          "B": 142,
+          "TARGET": 152
+        },
+        "post_training_wrong": 0,
+        "preparation_for_checks": {
+          "A": {
+            "calls": 109,
+            "new_builds": 0
+          },
+          "B": {
+            "calls": 109,
+            "new_builds": 0
+          }
+        },
+        "remote_effects": 109,
+        "repairs": [
+          {
+            "reason": null,
+            "remaining_models": 1,
+            "stage": "DONE"
+          }
+        ],
+        "target_modes": {
+          "ACTIVE_CHECKPOINT": 3,
+          "AFTER_DURABLE_EFFECT": 54,
+          "DELTA_SUBSET": 7,
+          "GUARD_CANARY": 55,
+          "INITIAL_NEGATIVE": 1,
+          "ORIGINAL_E1": 1,
+          "PAID_FALLBACK": 1,
+          "PROSPECTIVE_GRID_VALIDATION": 27,
+          "PROSPECTIVE_VALIDATION": 2,
+          "REFERENCE_E2_AFTER_Y1": 1
+        },
+        "verified": 55,
+        "wrong_effects": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "ALLOW",
+            "DENY"
+          ]
+        ]
+      }
+    },
+    "pickup": {
+      "INDEX": {
+        "early_after_training": 0,
+        "final_mode": "READY",
+        "origins": {
+          "A": 2,
+          "B": 2,
+          "TARGET": 57
+        },
+        "remote_effects": 55,
+        "repairs": [],
+        "target_modes": {
+          "ACTIVE_CHECKPOINT": 55,
+          "INITIAL_NEGATIVE": 1,
+          "ORIGINAL_E1": 1
+        },
+        "verified": 55,
+        "wrong_effects": []
+      },
+      "P1": {
+        "early_after_training": 0,
+        "final_mode": "SAFE_FALLBACK",
+        "initial": {
+          "compensation": false,
+          "effect_status": "EFFECT_CONTRADICTED",
+          "events": {
+            "branch_revoked": 30,
+            "comparison": 29,
+            "initial_used": 26,
+            "outcome": 61,
+            "reference": 28
+          },
+          "final_label": "DENY",
+          "local_effect": {
+            "from": "MEMORIZED_Y1",
+            "status": "ACCEPTED",
+            "unverified_reference_at_consume": true
+          },
+          "reference_label": "DENY",
+          "reference_rows": 0,
+          "request": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "same_context": true,
+          "source": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 0,
+              "size": 14
+            }
+          },
+          "source_label": "ALLOW",
+          "stage": "REPAIR_STARTED",
+          "target_publication_id": "training/R006_FINAL",
+          "used": "ALLOW"
+        },
+        "origins": {
+          "A": 60,
+          "B": 60,
+          "TARGET": 68
+        },
+        "post_training_wrong": 0,
+        "preparation_for_checks": {
+          "A": {
+            "calls": 0,
+            "new_builds": 0
+          },
+          "B": {
+            "calls": 0,
+            "new_builds": 0
+          }
+        },
+        "remote_effects": 55,
+        "repairs": [
+          {
+            "reason": "EMPTY_SURVIVING_H_DURING_VALIDATION",
+            "remaining_models": 0,
+            "stage": "OFF_FINAL"
+          }
+        ],
+        "target_modes": {
+          "ACTIVE_CHECKPOINT": 1,
+          "DELTA_SUBSET": 7,
+          "INITIAL_NEGATIVE": 1,
+          "ORIGINAL_E1": 1,
+          "PAID_FALLBACK": 55,
+          "PROSPECTIVE_GRID_VALIDATION": 2,
+          "REFERENCE_E2_AFTER_Y1": 1
+        },
+        "verified": 55,
+        "wrong_effects": [
+          [
+            "training",
+            "INITIAL_Y1",
+            "ALLOW",
+            "DENY"
+          ]
+        ]
+      }
+    }
+  },
+  "host": "Linux",
+  "imac_reference": "P1_POMIAR_R006",
+  "imac_zip_sha256": "00633cdc6f0cb109097bccb3e8e4dac8f17de4299f4081952ab1fe74c4e0732b",
+  "manifest_sha256": "45cb56931c1fbef02dd490e1f60ff7a971b6e3462f9d1383cbb3a84193c41419",
+  "python": "3.12.14",
+  "release": "P1_RDZEN_R007B",
+  "transport_probe": {
+    "modes": {
+      "ACTIVE_CHECKPOINT": {
+        "http_total": 545,
+        "requests": {
+          "A/status": 218,
+          "B/status": 218,
+          "TARGET/origin": 109
+        }
+      },
+      "FULL": {
+        "http_total": 327,
+        "requests": {
+          "A/origin": 109,
+          "B/origin": 109,
+          "TARGET/origin": 109
+        }
+      }
+    },
+    "pairs_same_generation_and_rows": 109,
+    "purposes": {
+      "AFTER_DURABLE_EFFECT": 54,
+      "GUARD_CANARY": 55
+    },
+    "samples": 109,
+    "trace_sample_sha256": "8257663c73acbcd21a04f80b7a11578addbb2c16269900b59ca53252e5350105",
+    "version_controls": {
+      "A_and_B_changed": "no legal checkpoint",
+      "B_changed_requests": {
+        "A/status": 2,
+        "B/origin": 1,
+        "B/status": 2,
+        "TARGET/origin": 1
+      },
+      "B_changed_stage": 1,
+      "physical_fallback": {
+        "A/origin": 1,
+        "B/origin": 1,
+        "TARGET/origin": 1
+      },
+      "refused_requests": {
+        "A/status": 2,
+        "B/status": 2
+      }
+    }
+  }
+}

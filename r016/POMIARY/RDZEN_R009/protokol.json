@@ -1,0 +1,45 @@
+{
+  "release": "P1_RDZEN_R009",
+  "original_trip_ids": [
+    "5_5037231^+",
+    "1_4307515^Y+",
+    "1_3824889^X+",
+    "5_5039481^+",
+    "5_3923952^Y",
+    "4_5034001^+",
+    "7_5025137^N+",
+    "4_2557932^Y+",
+    "3_5013905^N+"
+  ],
+  "primary": "Count every target origin, actual pre-read uses and wrong committed effects. Wall clock excluded.",
+  "scope": "Two observed slices in one repair. Fresh E1/E2 replays, two physical labels, relational predicate, observations for issued slice. The third member gets physical lookup.",
+  "cases": [
+    "kurs14",
+    "kurs_szeroki",
+    "relacja",
+    "odwrotna",
+    "inne_kursy",
+    "stary_filtr",
+    "stare_postoje",
+    "limit7",
+    "kontrast",
+    "kontrast_nowy"
+  ],
+  "held": "Deterministic trips at ranks 4-6 of the original raw-row hash ranking; selected before examining results, in same GTFS snapshot.",
+  "primary_arms": [
+    "R008",
+    "R009",
+    "INDEX"
+  ],
+  "allowed_held_out_outcomes": [
+    "CONVERGENCE",
+    "REFUSAL",
+    "MATCHING_INITIAL_LABEL"
+  ],
+  "historical_files_sha256": {
+    "R007B": "8547a5c49bee3fd42d249fd52020d5c6e5a432d655d8f1cfe9c78391822154ea",
+    "R008": "badf0efb9e68651788c308115e566542cabbd05e34c0f5fb323c574702158917"
+  },
+  "budget": "Four varying coordinates require 15 nonempty subsets. Original R006 limit of 7 exposed R008 raising during its first repair before delivery. Preserve this as limit7, additionally compare both orientations at budget 15 on all arms; all 10 original requests retained.",
+  "contrast": "Two-coordinate pickup diagnostic chosen on known 14-stop trips. Offset 9, lengths 3/4/5. E1 member 2 length 3, E2 member 1 length 5. Then all 9 lengths/trips, member 0 last. Repeat unchanged on untouched ranks 7-9. Any outcomes are reported."
+}

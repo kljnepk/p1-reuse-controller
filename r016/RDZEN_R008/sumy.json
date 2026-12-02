@@ -1,0 +1,14 @@
+{
+  "CONTROLLER_SCHEMA_C70.py": {
+    "candidate": "58270e9907d6894260e66adb73e7ca6f2362117d406233aded8856ef147a2164",
+    "previous": "e6ff7724aafad41eeccac040b5daa67d6aed18820b3fd6cdcd1b3ca498e56560"
+  },
+  "SCHEMA_C70.py": {
+    "candidate": "df9de96ec2762dbd45b84fdcb9291fbdf720dce6502c3223844ea674b31c0bbc",
+    "previous": "8bec448c10f03aabd308b6f7cd89dd7f3b5e7ce253099c749241878ea4f05286"
+  },
+  "UPGRADE_E1_R008.py": {
+    "candidate": "af83355ecdbf714d5d00c12c6529a8d643d03996dc371ede32e027f2af166386",
+    "previous": null
+  }
+}

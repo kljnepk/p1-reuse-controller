@@ -1,0 +1,17 @@
+{
+  "changed_modules": [
+    "RUNTIME_C81.py",
+    "SERVICE_C71.py"
+  ],
+  "executed": {
+    "CONTROLLER_C81.py": "8fbf08221d5807200cad22d359b6d7a7b4f0ea4dcd872c7616dd4733bd8d9cd4",
+    "RUNTIME_C81.py": "a054312d5595f934448f2c407e3da23fe9d49b5cd2c278810a1cfae6112472a1",
+    "SERVICE_C71.py": "e6549b96fef2b6648a892f892aa9f81bff501f2970cd7446dfb8bf5c45ca1953"
+  },
+  "identical_commit_and_handler_ast": true,
+  "parent": {
+    "CONTROLLER_C81.py": "8fbf08221d5807200cad22d359b6d7a7b4f0ea4dcd872c7616dd4733bd8d9cd4",
+    "RUNTIME_C81.py": "bca79b6c5abef60b1e1e200e61489a1d054e2ac7e71680da9b09c00cf31707d1",
+    "SERVICE_C71.py": "3e25bb67115eda82f6db1fb6ded179069c9123e799175c83b33096e457104f90"
+  }
+}

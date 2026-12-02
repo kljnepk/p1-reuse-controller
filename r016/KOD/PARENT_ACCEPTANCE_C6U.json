@@ -1,0 +1,30 @@
+{
+  "accepted_on": "2026-11-13",
+  "all_six_reruns": {
+    "AUDIT_C6T": 0,
+    "AUDIT_C6U": 0,
+    "NEGATIVES_C6T": 0,
+    "NEGATIVES_C6U": 0,
+    "SELFTEST_C6T": 0,
+    "SELFTEST_C6U": 0
+  },
+  "crc": "PASS",
+  "exact_scope": true,
+  "host": "Darwin",
+  "input_sha256": "72f8a8bfe8aea3b0c33c677d795d1f8cdfd8f4d16f32d573507d8023ccc6d003",
+  "manifest": 551,
+  "native_host": "Darwin",
+  "offline_reaudit_host": "Linux",
+  "parent_sources_preserved": 390,
+  "release_sources_identical": 12,
+  "reports_identical": [
+    "LIFECYCLE/AUDIT_RESULT_C6U.json",
+    "LIFECYCLE/SELFTEST_RESULT_C6U.json",
+    "LIFECYCLE/NEGATIVE_RESULT_C6U.json",
+    "REGRESSION_C6T/AUDIT_SUITE_C6T.json",
+    "REGRESSION_C6T/SELFTEST_RESULT_C6T.json",
+    "REGRESSION_C6T/NEGATIVE_RESULT_C6T.json"
+  ],
+  "status": "ACCEPTED_NATIVE_C6U_BOUNDED_AFTER_OFFLINE_REAUDIT",
+  "total_sources": 402
+}

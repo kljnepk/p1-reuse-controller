@@ -1,0 +1,2029 @@
+{
+  "arms": {
+    "C81": {
+      "calls": 207,
+      "certificates": [
+        [
+          2,
+          "ALLOW"
+        ],
+        [
+          2,
+          "DENY"
+        ]
+      ],
+      "committed_modes": {
+        "PHYSICAL_FALLBACK": 21,
+        "YCHILD_REUSE": 4
+      },
+      "context_fences": 1,
+      "diagnosed_fields": [
+        "checkout.depth",
+        "source.revision"
+      ],
+      "frozen": {
+        "count": 5,
+        "model_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "model_sha256": "488448692cd600b8efc0bb7aa0597c757d0286b0e4aedd033615476947594c5b",
+        "predictions": {
+          "q2-001": "ALLOW",
+          "q2-002": "ALLOW",
+          "q2-003": "ALLOW",
+          "q2-004": "ALLOW",
+          "q2-005": "ALLOW",
+          "q2-006": "DENY",
+          "q2-007": "DENY",
+          "q2-008": "DENY",
+          "q2-009": "ALLOW",
+          "q2-010": "ALLOW",
+          "q2-011": "DENY",
+          "q2-012": "DENY"
+        },
+        "revision": 2
+      },
+      "frozen_scores": {
+        "correct": 9,
+        "wrong": 3
+      },
+      "ledger_checks": [
+        "IMMUTABLE_UPDATE",
+        "IMMUTABLE_DELETE"
+      ],
+      "measured": {
+        "A": {
+          "by_mode": {
+            "AFTER_DURABLE_EFFECT": 4,
+            "GUARD_CANARY": 14,
+            "INITIAL_NEGATIVE": 1,
+            "ORIGINAL_E1": 1,
+            "PAID_FALLBACK": 21,
+            "PROSPECTIVE_GRID_VALIDATION": 12,
+            "PROSPECTIVE_VALIDATION": 2,
+            "REFERENCE_E2_AFTER_Y1": 1
+          },
+          "cache_hits": 0,
+          "executions": 56,
+          "origins": 56,
+          "stage_ms": 16116.7,
+          "wire": {
+            "/origin": 56,
+            "/status": 13
+          }
+        },
+        "B": {
+          "by_mode": {
+            "AFTER_DURABLE_EFFECT": 4,
+            "GUARD_CANARY": 14,
+            "INITIAL_NEGATIVE": 1,
+            "ORIGINAL_E1": 1,
+            "PAID_FALLBACK": 21,
+            "PROSPECTIVE_GRID_VALIDATION": 12,
+            "PROSPECTIVE_VALIDATION": 2,
+            "REFERENCE_E2_AFTER_Y1": 1
+          },
+          "cache_hits": 0,
+          "executions": 56,
+          "origins": 56,
+          "stage_ms": 15301.81,
+          "wire": {
+            "/origin": 56,
+            "/status": 13
+          }
+        },
+        "TARGET": {
+          "by_mode": {
+            "ACTIVE_CHECKPOINT": 2,
+            "AFTER_DURABLE_EFFECT": 4,
+            "DELTA_SUBSET": 3,
+            "GUARD_CANARY": 14,
+            "INITIAL_NEGATIVE": 1,
+            "ORIGINAL_E1": 1,
+            "PAID_FALLBACK": 21,
+            "PROSPECTIVE_GRID_VALIDATION": 12,
+            "PROSPECTIVE_VALIDATION": 2,
+            "REFERENCE_E2_AFTER_Y1": 1
+          },
+          "origins": 61,
+          "replays": [
+            {
+              "label": "ALLOW",
+              "mode": "DELTA_SUBSET",
+              "patch": {
+                "checkout.depth": 1
+              },
+              "stage": 2
+            },
+            {
+              "label": "ALLOW",
+              "mode": "DELTA_SUBSET",
+              "patch": {
+                "source.revision": 1
+              },
+              "stage": 2
+            },
+            {
+              "label": "DENY",
+              "mode": "DELTA_SUBSET",
+              "patch": {
+                "checkout.depth": 1,
+                "source.revision": 1
+              },
+              "stage": 2
+            },
+            {
+              "label": "ALLOW",
+              "mode": "ACTIVE_CHECKPOINT",
+              "patch": {
+                "source.revision": 3
+              },
+              "stage": 2
+            },
+            {
+              "label": "DENY",
+              "mode": "ACTIVE_CHECKPOINT",
+              "patch": {
+                "checkout.depth": 2,
+                "source.revision": 2
+              },
+              "stage": 2
+            }
+          ],
+          "stage_ms": 26214.33,
+          "wire": {
+            "/advance": 1,
+            "/commit": 4,
+            "/origin": 61,
+            "/status": 3
+          }
+        }
+      },
+      "model_counts": [
+        24,
+        10,
+        5
+      ],
+      "outcomes": {
+        "EFFECT_CONFIRMED": 4,
+        "EFFECT_CONTRADICTED": 1,
+        "PHYSICAL_RESULT": 20
+      },
+      "outputs": [
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "68ebdac29323ce278597e31a9010005fab530425",
+          "internal_status": "EFFECT_CONTRADICTED",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "f5e3ca0fdedc300ba2217f31d301437193c73c36aab6eecb1163f38e7dfde84b",
+          "request": "q1-001",
+          "result_sha256": "941415c6078927bd4e672f2159b165e24e546b48d9ecbc42038bb009a7326a36",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "internal_status": "EFFECT_CONFIRMED",
+          "mode": "YCHILD_REUSE",
+          "receipt_sha256": "18c4b1f9fec7ce86fbc81e4a425037faddd7d78cbb521ab153ce69ef18dc84ab",
+          "request": "q1-002",
+          "result_sha256": "99b6f32b05d7fb952e9335bf529699046444b9a7b0940e4e9eefb4cd4267b9a0",
+          "version_name": "release-1-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "68ebdac29323ce278597e31a9010005fab530425",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "54022ac17acfb256f10f5df61c6af463f75bb8bf3f0b82adf96ce9e4e533f38c",
+          "request": "q1-003",
+          "result_sha256": "e22e4c580bf46f7a7770ef6b7654c2802dc3fed116c538ce2e1276911ae4bcdd",
+          "version_name": "release-1-0-1-g68ebdac29323"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "d62d3e129cf0bd1273289176de8dc0838f146020953aeff05a6ae5d9304c963b",
+          "request": "q1-004",
+          "result_sha256": "b90ffd22bbdc02979a24b3487cff2169de55b4b1f6b397129c923ab21d91901b",
+          "version_name": "release-1-0-2-gb0f5a706518b"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "96483d25fed4e61e78d97a11db7a3753c6dd9a8bd5594aaef07cf784de5d8587",
+          "request": "q1-005",
+          "result_sha256": "7fd76d8f3b33538a78a7e4db9dc3c030e7713630c54ea5da489de5539c6e3f88",
+          "version_name": "release-1-0-3-g0db83afb9901"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "internal_status": "EFFECT_CONFIRMED",
+          "mode": "YCHILD_REUSE",
+          "receipt_sha256": "8502b55b7e9d87b21ce4009185fa4b7c9495f8e84c524d5c7459086f82e612fb",
+          "request": "q1-006",
+          "result_sha256": "7d7106e22dad36ccc4db87fc2b335e3281ee668bcaf64a3d5b5edd6bd8587b3e",
+          "version_name": "release-1-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "68ebdac29323ce278597e31a9010005fab530425",
+          "internal_status": "EFFECT_CONFIRMED",
+          "mode": "YCHILD_REUSE",
+          "receipt_sha256": "8cbb472bd44538700329d91e540bb5423125b9479507c9c5fe109f87e4bf0900",
+          "request": "q1-007",
+          "result_sha256": "09fcdb93cc0afd9150a8a8788cec9b61f063b5bf9d14f824c57e4750e3355bea",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "55b1770c1a21311f3f8f0e5cb428a6d5b7d0eb5c903c78b72fa0692098ec044f",
+          "request": "q1-008",
+          "result_sha256": "c10cad5b799b70593b79ca1875fa2f8ad566abe212dbf3c6241a86d50ce704d4",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "7b1220f361a8b43948d3157254c1e747deb17a97f870f95ecad5ae0602be8fdb",
+          "request": "q1-009",
+          "result_sha256": "9a23c6690afd0eabcf93c0fa63afde723034c5282acc25cfe049332548d8b8d4",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "internal_status": "EFFECT_CONFIRMED",
+          "mode": "YCHILD_REUSE",
+          "receipt_sha256": "771b08b0c45d31378e29cf6238387597e73fe0d285ddbf98c1cff66bf580f2a2",
+          "request": "q1-010",
+          "result_sha256": "fe7e6dbf8eab6a0267e12d8e4f833c98d63d0044e549a95c0afbefcc29e21009",
+          "version_name": "release-1-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "68ebdac29323ce278597e31a9010005fab530425",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "f96525e795ac686375399c9ce347fbbe122aad163c24003ec83fdebdfaa396fc",
+          "request": "q1-011",
+          "result_sha256": "01c7b78db3e76380ddab4f4aeecbfe92ca9f81dd587dfe54c50f8a3f5985e08d",
+          "version_name": "release-1-0-1-g68ebdac29323"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "9d966ca0e0354af25df4e5915cd0530fc7157840e6d2caa6e3a9d22a2a4b810b",
+          "request": "q1-012",
+          "result_sha256": "56b285007b0b8d90f0ba284a9c97115334076a779a2ca57c827f3d5f9f0129eb",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "106db35542d5777d35e45f6abadcfdc899d04db6fa21f8fc86d8317bfe788fcd",
+          "request": "q1-013",
+          "result_sha256": "a23103d403f5a656b3b1659143e1bd36aeee0e4e6ced81bce689ff2d62ff63f9",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "710f74df09b3a86e7c91bd0b62e7eca99583c67d4e8f91e911dfe2366739ea93",
+          "request": "q2-001",
+          "result_sha256": "4201bd20a020d6a60a92fd1ae157155fad9c31e90795991c9eebcba233055a80",
+          "version_name": "release-2-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "5aee9c7ea3a5770377661f608b32d8a360d33185ccb46068be7bf8817e77bab3",
+          "request": "q2-002",
+          "result_sha256": "49272551f221d6650eb5b06997513c09de1f5546b44049ce740abc139b73b902",
+          "version_name": "release-2-0-1-ga51bed398302"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "3d85e0138f51d2beaa92849621819ec9f25a085678b7bcabb6c1d2e429e86cfd",
+          "request": "q2-003",
+          "result_sha256": "39c28d4cdbf51c8032e77883e5c6ce48b3ad9f05c5f467281985f3ca8703a137",
+          "version_name": "release-2-2"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "a83fb34e4e7a0e5650c7cac1931c232a73305f8e6964b58f72feaa4f8a248048",
+          "request": "q2-004",
+          "result_sha256": "221e8d413aaf9261753a1b41ae641269ca398c31b1891a6715e09baf5389f410",
+          "version_name": "release-2-2-1-g678f9d83a9cb"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "2b328949a24f9284feb9b8975cfc195dbc22aebf8f4ece9dd94e5afe11212573",
+          "request": "q2-005",
+          "result_sha256": "e4e24044955ae11e7f66d65703d024ebfefc65dfad619c78eee9d4aea724f6d0",
+          "version_name": "release-2-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "HOLD",
+          "generation": 2,
+          "git_label": "DENY",
+          "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "be92dd936661e00e658df29f3658a30122ea3caa5eb501d1c24e59e086ce8072",
+          "request": "q2-006",
+          "result_sha256": "0a77009c55a24d069fcfefb3a92189417bdb2ca60079303137e73c68c93e215e",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "5e8d86008d7797c36a21cd9062f07000f3f84cac6890fa097def70d7989bafcb",
+          "request": "q2-007",
+          "result_sha256": "dc479692ec0a29b04c82917d7849c47f00df51a0335a4cd645abaf85ceb5212b",
+          "version_name": "release-2-2"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "HOLD",
+          "generation": 2,
+          "git_label": "DENY",
+          "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "d5171c43bdb9c547ec3fa57087faba71d6f1de68a8713b6f16d846cdc8b8a7b6",
+          "request": "q2-008",
+          "result_sha256": "9cfa43ce8a86b1d9069a2360f6e9ef1c3b3f7f9a0d9a1feeceb1ce7254ea3457",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "0980564911f7d779e451a80671cdebfaf26fb5ae9ba9380c5b751163b64f7d30",
+          "request": "q2-009",
+          "result_sha256": "60cf5ff2ccc6d4900e6cdf2ed32d96012ff213f707526bc84fdbd31af7d092e6",
+          "version_name": "release-2-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "2884e95fa9013ff7a8e576928bcdfe3ffcbc6604cd0a524b560250c6bf389b9c",
+          "request": "q2-010",
+          "result_sha256": "393122505cae4fe1398026c8138bc87452234e1c331b8ad6624c4fa0109252b8",
+          "version_name": "release-2-0-1-ga51bed398302"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "7f8723d09e02c68e4c056f0a707d340cd840b3c18a2ebb6b65e7e4011305e92d",
+          "request": "q2-011",
+          "result_sha256": "58fe36a7d27db323e061cd10bda3bc0e82b37e5178ebf1e88ccbcf70689a4821",
+          "version_name": "release-2-2"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "fc5b5043a12caaed61a18dc727cba9d7d85e87bd6a3471e954cfc4a2f3bff985",
+          "request": "q2-012",
+          "result_sha256": "95da71c0942aaeb9bc286a37207caa39c969c5ce93d39afd9671eb33ad804148",
+          "version_name": "release-2-2-1-g678f9d83a9cb"
+        }
+      ],
+      "seconds": 95.761,
+      "trace": {
+        "checkpoint_stages": [
+          1,
+          2
+        ],
+        "child_ack_then_physical_then_result": [
+          "q1-002",
+          "q1-006",
+          "q1-007",
+          "q1-010"
+        ],
+        "delta_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "family_revisions": {
+          "JOINT": 2,
+          "PREP_A": 1,
+          "PREP_B": 1
+        },
+        "initial_effect_before_physical_E2": true,
+        "issued_children": [
+          "ALLOW",
+          "DENY"
+        ],
+        "models_remaining": 5,
+        "subsets_from_original_cp2": 3
+      },
+      "unsafe_releases": 0,
+      "valid_held": 0,
+      "verified": 25,
+      "wrong_internal_effects": [
+        {
+          "actual": "DENY",
+          "assumed": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-001"
+        }
+      ]
+    },
+    "C81_CACHE": {
+      "calls": 207,
+      "certificates": [
+        [
+          2,
+          "ALLOW"
+        ],
+        [
+          2,
+          "DENY"
+        ]
+      ],
+      "committed_modes": {
+        "PHYSICAL_FALLBACK": 21,
+        "YCHILD_REUSE": 4
+      },
+      "context_fences": 1,
+      "diagnosed_fields": [
+        "checkout.depth",
+        "source.revision"
+      ],
+      "frozen": {
+        "count": 5,
+        "model_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "model_sha256": "488448692cd600b8efc0bb7aa0597c757d0286b0e4aedd033615476947594c5b",
+        "predictions": {
+          "q2-001": "ALLOW",
+          "q2-002": "ALLOW",
+          "q2-003": "ALLOW",
+          "q2-004": "ALLOW",
+          "q2-005": "ALLOW",
+          "q2-006": "DENY",
+          "q2-007": "DENY",
+          "q2-008": "DENY",
+          "q2-009": "ALLOW",
+          "q2-010": "ALLOW",
+          "q2-011": "DENY",
+          "q2-012": "DENY"
+        },
+        "revision": 2
+      },
+      "frozen_scores": {
+        "correct": 9,
+        "wrong": 3
+      },
+      "ledger_checks": [
+        "IMMUTABLE_UPDATE",
+        "IMMUTABLE_DELETE"
+      ],
+      "measured": {
+        "A": {
+          "by_mode": {
+            "AFTER_DURABLE_EFFECT": 4,
+            "GUARD_CANARY": 14,
+            "INITIAL_NEGATIVE": 1,
+            "ORIGINAL_E1": 1,
+            "PAID_FALLBACK": 21,
+            "PROSPECTIVE_GRID_VALIDATION": 12,
+            "PROSPECTIVE_VALIDATION": 2,
+            "REFERENCE_E2_AFTER_Y1": 1
+          },
+          "cache_hits": 55,
+          "executions": 1,
+          "origins": 56,
+          "stage_ms": 322.04,
+          "wire": {
+            "/origin": 56,
+            "/status": 13
+          }
+        },
+        "B": {
+          "by_mode": {
+            "AFTER_DURABLE_EFFECT": 4,
+            "GUARD_CANARY": 14,
+            "INITIAL_NEGATIVE": 1,
+            "ORIGINAL_E1": 1,
+            "PAID_FALLBACK": 21,
+            "PROSPECTIVE_GRID_VALIDATION": 12,
+            "PROSPECTIVE_VALIDATION": 2,
+            "REFERENCE_E2_AFTER_Y1": 1
+          },
+          "cache_hits": 55,
+          "executions": 1,
+          "origins": 56,
+          "stage_ms": 710.36,
+          "wire": {
+            "/origin": 56,
+            "/status": 13
+          }
+        },
+        "TARGET": {
+          "by_mode": {
+            "ACTIVE_CHECKPOINT": 2,
+            "AFTER_DURABLE_EFFECT": 4,
+            "DELTA_SUBSET": 3,
+            "GUARD_CANARY": 14,
+            "INITIAL_NEGATIVE": 1,
+            "ORIGINAL_E1": 1,
+            "PAID_FALLBACK": 21,
+            "PROSPECTIVE_GRID_VALIDATION": 12,
+            "PROSPECTIVE_VALIDATION": 2,
+            "REFERENCE_E2_AFTER_Y1": 1
+          },
+          "origins": 61,
+          "replays": [
+            {
+              "label": "ALLOW",
+              "mode": "DELTA_SUBSET",
+              "patch": {
+                "checkout.depth": 1
+              },
+              "stage": 2
+            },
+            {
+              "label": "ALLOW",
+              "mode": "DELTA_SUBSET",
+              "patch": {
+                "source.revision": 1
+              },
+              "stage": 2
+            },
+            {
+              "label": "DENY",
+              "mode": "DELTA_SUBSET",
+              "patch": {
+                "checkout.depth": 1,
+                "source.revision": 1
+              },
+              "stage": 2
+            },
+            {
+              "label": "ALLOW",
+              "mode": "ACTIVE_CHECKPOINT",
+              "patch": {
+                "source.revision": 3
+              },
+              "stage": 2
+            },
+            {
+              "label": "DENY",
+              "mode": "ACTIVE_CHECKPOINT",
+              "patch": {
+                "checkout.depth": 2,
+                "source.revision": 2
+              },
+              "stage": 2
+            }
+          ],
+          "stage_ms": 27627.4,
+          "wire": {
+            "/advance": 1,
+            "/commit": 4,
+            "/origin": 61,
+            "/status": 3
+          }
+        }
+      },
+      "model_counts": [
+        24,
+        10,
+        5
+      ],
+      "outcomes": {
+        "EFFECT_CONFIRMED": 4,
+        "EFFECT_CONTRADICTED": 1,
+        "PHYSICAL_RESULT": 20
+      },
+      "outputs": [
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "68ebdac29323ce278597e31a9010005fab530425",
+          "internal_status": "EFFECT_CONTRADICTED",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "161aad271cbe0181659562fad60c245a75df89576dd4f736f4df9c87de1b076f",
+          "request": "q1-001",
+          "result_sha256": "8e719eb13c277623342c78d532e718b86c12a1000bab0f6511a9823787be2ed2",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "internal_status": "EFFECT_CONFIRMED",
+          "mode": "YCHILD_REUSE",
+          "receipt_sha256": "8ac607b043708c8b7a2aeba0397feab9d7e2f55fa5b2260f05cf9e4b42ce486a",
+          "request": "q1-002",
+          "result_sha256": "6af7a2b58435bd3ea9c43920248c06970140fde75cfe800518dfcd375d67c1f9",
+          "version_name": "release-1-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "68ebdac29323ce278597e31a9010005fab530425",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "b92f1968f0833470b3848f1d28c2593d387a67c8db4f7f472de9527bed418957",
+          "request": "q1-003",
+          "result_sha256": "1047e1ca46d226d6ecf5931572554ca6ec63ba80acd651df3d4425a734b4fc94",
+          "version_name": "release-1-0-1-g68ebdac29323"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "4a7038d13c70c39c046f1fca11c59d6d95e6f390e333744434269ea3310ef054",
+          "request": "q1-004",
+          "result_sha256": "59aea1a3b8f40f5e54b723373ddc18a8950b41d36f7f48c6baabb8ebf92d6a5e",
+          "version_name": "release-1-0-2-gb0f5a706518b"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "d293e5a075996396e37f7d05a23095e51e9cb666b39238b05d51edb734f764b1",
+          "request": "q1-005",
+          "result_sha256": "b0532ee07292a6f2570895c1d9424f14c9c41a4f171ae3b7147e995d8bd03a96",
+          "version_name": "release-1-0-3-g0db83afb9901"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "internal_status": "EFFECT_CONFIRMED",
+          "mode": "YCHILD_REUSE",
+          "receipt_sha256": "820989e1120ba373da6be334fc68171b5c8a6749ea46f0e454350af7188de0af",
+          "request": "q1-006",
+          "result_sha256": "e1b878fa443c1efeff839dde9a2484214ca2bf4181f9db6ea654e3f358a52276",
+          "version_name": "release-1-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "68ebdac29323ce278597e31a9010005fab530425",
+          "internal_status": "EFFECT_CONFIRMED",
+          "mode": "YCHILD_REUSE",
+          "receipt_sha256": "5809a391f81b9284ca9ce2f80e11e2b3bd69dfd7a4648e04ba0385d132e1da02",
+          "request": "q1-007",
+          "result_sha256": "7a3117c66dfb9d69bf0b2d4d893fced7f428840ecd299b1bd48bc63b75688739",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "2e97b4ae33bbe9fb73ef2c312d7afae3b740cf5d723d12a97f4ccf7caed88eee",
+          "request": "q1-008",
+          "result_sha256": "aee74a8b675190071a73f6a7aad8cb680aae3302a4796484d911e38a803b5e72",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "15bc174c929508c34c55ecfd46529e3efa3b5d80eda2fc1256820fb277103ce7",
+          "request": "q1-009",
+          "result_sha256": "106a8832465c23e8617b6436fe60dd89d4c1e1b6c73ff18e65af312b00f25863",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "internal_status": "EFFECT_CONFIRMED",
+          "mode": "YCHILD_REUSE",
+          "receipt_sha256": "d4c001e52b19989a519784ff2acae8eb478f730fa62c57a2f7a2c1e13a5e1f82",
+          "request": "q1-010",
+          "result_sha256": "1b05088ee4a616c4b92f891bfab6cde2b9d2533561359a273b85328221793bf9",
+          "version_name": "release-1-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 1,
+          "git_label": "ALLOW",
+          "head": "68ebdac29323ce278597e31a9010005fab530425",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "1785d2fdce13e21417f6d565ff14f310ff9d9cbaf22c40f19a7a1fb1f3122a73",
+          "request": "q1-011",
+          "result_sha256": "b3979dd66218e9e028bbfa21635a2b802ea1304bf62ef0b2e408a8624bf8eaa5",
+          "version_name": "release-1-0-1-g68ebdac29323"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "fdff16423cbfd7bec015dca8cd66cd3ae87ef53a64982de0a5e0f74eaa427cdc",
+          "request": "q1-012",
+          "result_sha256": "3f6feee60c4e2cebbc59cce7b985cbd502fdde47f5b15fdd6704cc489c677df8",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "HOLD",
+          "generation": 1,
+          "git_label": "DENY",
+          "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "b8e26fa4c038e88f6c393e85bedfe758e08f59456c49bc7ed97c182eaf774ab0",
+          "request": "q1-013",
+          "result_sha256": "de07685a849f00660c7960fe4c6e4ae273080bad93dcf5add18dfbbc83b049d3",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "069d231bdce9a6c875a7270f8824664cf955a2eb9ad41eb6fd2e46a201e671b9",
+          "request": "q2-001",
+          "result_sha256": "6406bf047a538742d99ef782012acc31394437b816f325009cdc75d8c2531da6",
+          "version_name": "release-2-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "0cf504861a0a3d242dbc573192d6fadc3c5a74d6bf1165fcf74792b8d25c5190",
+          "request": "q2-002",
+          "result_sha256": "6bb16da872fe95faec99b5d8b17e7df55805e0123bf86bfa26b193e75e9726a2",
+          "version_name": "release-2-0-1-ga51bed398302"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "8bd7a55514bb0d41e5c4f5052dd5f0be7d5bb08b9079e629a96ecac48636c250",
+          "request": "q2-003",
+          "result_sha256": "7e7f7ea408ac10e835d2ff699ede82507772d59b8929b13372db0163e2e816d0",
+          "version_name": "release-2-2"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "3ce3062e0594cbb1b99580d36c55b88e1aaf3cda9e4a07183daa937e36b6d075",
+          "request": "q2-004",
+          "result_sha256": "11ee122960168fdda7222a8eb392a66a046e5ae15f359cc3107843bc15e0da65",
+          "version_name": "release-2-2-1-g678f9d83a9cb"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "75a6a62110192c9fdbf0f34ef6532b0f80f93829789410444767d78971b55e8a",
+          "request": "q2-005",
+          "result_sha256": "315c064c4b9674763b55e1559d230aaf91d431d7f9d794f5f4c334a2ae88fe82",
+          "version_name": "release-2-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "HOLD",
+          "generation": 2,
+          "git_label": "DENY",
+          "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "1cea6240c687d1dffa6aabf14b471381531fd00d01208962f9e1b6c69128fb7b",
+          "request": "q2-006",
+          "result_sha256": "8d9c9e7f596c53a2195ebf3c09593058f7ce08abf8185b5ba1b9bd8903220d2b",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "803c46b88553a44cc2bcb3baaacde8285141ab52e6eb6af10568fa8941547da0",
+          "request": "q2-007",
+          "result_sha256": "17a37c25427b7d594979cd424c534960649a65a4bc98a15ddab8f27c2714fc94",
+          "version_name": "release-2-2"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "HOLD",
+          "generation": 2,
+          "git_label": "DENY",
+          "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "0a1a2500027c938e3562466cb022f1b07d82817f720c8b059b7464650d786185",
+          "request": "q2-008",
+          "result_sha256": "b8f120e6b101adc50ebe404fa1e5c1a0e432f677d1ae144590d48cedeaf9af90",
+          "version_name": ""
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "c9f358e8f2c048366ed35096fe08f09bf41d57a5a9833ef1c3354e834f56b70c",
+          "request": "q2-009",
+          "result_sha256": "33b2c39c7e9c8f9483d0c2d6b948a80967f5229649979b5a3418a4308f71456a",
+          "version_name": "release-2-0"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "3da57eaa89f8817b8dcd1eec765b25686f150369ce1bf06b823e2472c39d9459",
+          "request": "q2-010",
+          "result_sha256": "f761025025ee5ab7afa555ab623e0e4baf57f59cbd142e2d3954744c531ef174",
+          "version_name": "release-2-0-1-ga51bed398302"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "866a317f44dfea8abd003f08d85a7bf171da6ef237b8a0aab023c29d6691a77d",
+          "request": "q2-011",
+          "result_sha256": "94d64f20109ce7e380f26b8c4e4ce2fac143837b474ac80af80d753a84208b7c",
+          "version_name": "release-2-2"
+        },
+        {
+          "coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          },
+          "decision": "RELEASE",
+          "generation": 2,
+          "git_label": "ALLOW",
+          "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "internal_status": "PHYSICAL_RESULT",
+          "mode": "PHYSICAL_FALLBACK",
+          "receipt_sha256": "787b797ada65ebbbe08b169be008544fdad7dabb42cafa5e9e04fe38565bff8c",
+          "request": "q2-012",
+          "result_sha256": "5a4533b50ffb5223259943a54f8423aea64de3a5542bc94e5b3ca8dd2114b396",
+          "version_name": "release-2-2-1-g678f9d83a9cb"
+        }
+      ],
+      "seconds": 83.572,
+      "trace": {
+        "checkpoint_stages": [
+          1,
+          2
+        ],
+        "child_ack_then_physical_then_result": [
+          "q1-002",
+          "q1-006",
+          "q1-007",
+          "q1-010"
+        ],
+        "delta_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "family_revisions": {
+          "JOINT": 2,
+          "PREP_A": 1,
+          "PREP_B": 1
+        },
+        "initial_effect_before_physical_E2": true,
+        "issued_children": [
+          "ALLOW",
+          "DENY"
+        ],
+        "models_remaining": 5,
+        "subsets_from_original_cp2": 3
+      },
+      "unsafe_releases": 0,
+      "valid_held": 0,
+      "verified": 25,
+      "wrong_internal_effects": [
+        {
+          "actual": "DENY",
+          "assumed": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-001"
+        }
+      ]
+    }
+  },
+  "baseline": {
+    "A_ms": 237.61,
+    "B_ms": 235.91,
+    "T_ms": 7217.06,
+    "diagnostic_ms": 860.98,
+    "diagnostic_singletons": 2,
+    "matrix": [
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0",
+        "git_rc": 0,
+        "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 332205968
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0",
+        "git_rc": 0,
+        "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 259670345
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0-1-g68ebdac",
+        "git_rc": 0,
+        "head": "68ebdac29323ce278597e31a9010005fab530425",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 269100703
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "68ebdac29323ce278597e31a9010005fab530425",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 221440958
+      }
+    ],
+    "origin_requests_and_diagnosis": 28,
+    "origin_requests_only": 25,
+    "rows": [
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "68ebdac29323ce278597e31a9010005fab530425",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 221440958
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0",
+        "git_rc": 0,
+        "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 248761723
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0-1-g68ebdac29323",
+        "git_rc": 0,
+        "head": "68ebdac29323ce278597e31a9010005fab530425",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 242496725
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0-2-gb0f5a706518b",
+        "git_rc": 0,
+        "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 438808550
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0-3-g0db83afb9901",
+        "git_rc": 0,
+        "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 484889711
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0",
+        "git_rc": 0,
+        "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 303783444
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "68ebdac29323ce278597e31a9010005fab530425",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 206677580
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 313368902
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 251833121
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0",
+        "git_rc": 0,
+        "head": "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 210520226
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-1-0-1-g68ebdac29323",
+        "git_rc": 0,
+        "head": "68ebdac29323ce278597e31a9010005fab530425",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 219149329
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 352806665
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 306815665
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-0",
+        "git_rc": 0,
+        "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 299631634
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-0-1-ga51bed398302",
+        "git_rc": 0,
+        "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 304423103
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-2",
+        "git_rc": 0,
+        "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 343139649
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-2-1-g678f9d83a9cb",
+        "git_rc": 0,
+        "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 315051807
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-0",
+        "git_rc": 0,
+        "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 285558184
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 268906150
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-2",
+        "git_rc": 0,
+        "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 289675237
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "",
+        "git_rc": 128,
+        "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "DENY",
+        "stage_ns": 273911927
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-0",
+        "git_rc": 0,
+        "head": "181b8c398730e9a64a6cfed5015e258b52c799a9",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 179654601
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-0-1-ga51bed398302",
+        "git_rc": 0,
+        "head": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 285484577
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-2",
+        "git_rc": 0,
+        "head": "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 246729746
+      },
+      {
+        "artifact_key": "f4c88da5d84d59e87788917e769e7016648c881c61e687b4290f1ed96a7c55cf",
+        "git_name": "release-2-2-1-g678f9d83a9cb",
+        "git_rc": 0,
+        "head": "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+        "input": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659",
+        "label": "ALLOW",
+        "stage_ns": 323538974
+      }
+    ]
+  },
+  "binding": {
+    "CI_GIT_STAGES.py": "ad0a65e270ac48656576dc9674aaa3b9f260855c9c5427dbd8a20cceb6482b74",
+    "CONTROLLER_C81.py": "8fbf08221d5807200cad22d359b6d7a7b4f0ea4dcd872c7616dd4733bd8d9cd4",
+    "RUNTIME_C74.py": "4d3a7909a7e77091404ed1cda35421ede8c4cae73fb3fa4f28a3871d9e2fb8b6",
+    "RUNTIME_C81.py": "fc9b4e752a2c65c081eaa2932747dff72c034ba7caa1e63e1a1c6eb0299ec84b",
+    "SCHEMA_C70.py": "308f8d8dd454a3a3075f4e09a6e9c5025077ded62af6bcdaea6a78b517e37cf4",
+    "SERVICE_C71.py": "642051867d5aa8db209f930f64aed2209d6a8e2e57f95eb7254abceeb3326c45"
+  },
+  "format": 1,
+  "git": "git version 2.52.0",
+  "host": "Linux",
+  "regression_checks": [
+    "CERT_TESTED_VALUE",
+    "CERT_UNVALIDATED_VALUE_REFUSED",
+    "SHARED_CLONE",
+    "SHARED_FSCK",
+    "REVERIFY_AFTER_RESTART",
+    "UNKNOWN_GENERATION",
+    "SOURCE_PIN",
+    "CHANGED_MIRROR_B",
+    "CHANGED_MIRROR_TARGET",
+    "UNRELATED_GIT_ERROR"
+  ],
+  "requests": 25,
+  "source_bundle_sha256": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659"
+}

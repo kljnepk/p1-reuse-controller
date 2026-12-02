@@ -1,0 +1,98 @@
+{
+  "AUDIT_CORE_R062A.py": {
+    "bytes": 23850,
+    "sha256": "4f2db4a8eb9b4278d78636a7bb5fd2f5eb16b8de3f0af84d0fd7701e95047f2c"
+  },
+  "AUDYT_R062A.py": {
+    "bytes": 16892,
+    "sha256": "d7e35f737cdeeaa9c89f15d9fb815734b3d8db0e80fb011711aa01d98fd95a48"
+  },
+  "BASELINES_R062A.py": {
+    "bytes": 7105,
+    "sha256": "a9c3f4aceea7077e3129e8d8d92de9ec8f0c5f6f4c826bcebdefe525620fb13c"
+  },
+  "DRAFT_QA_NOTE.md": {
+    "bytes": 951,
+    "sha256": "ed098afda850e3f3243f714365002cfe992d0bf8315b140ad0726cee49888c2a"
+  },
+  "FLOW_ADAPTER_R060C.py": {
+    "bytes": 9271,
+    "sha256": "3877bf69713cf2dbc5e32f610ff0b8e41a437ea02aaae00975f2427e722d664b"
+  },
+  "FLOW_SOLVER_R060A.py": {
+    "bytes": 2165,
+    "sha256": "426bddd6713a0a50400e90155eadf59a26a2f07b6f0682cf5753a4537d0a0734"
+  },
+  "FROZEN_CODE.json": {
+    "bytes": 954,
+    "sha256": "131bd9bccc1aa6767adf10f65f6ce1539268876148e1340132f3cafbcc9def42"
+  },
+  "INSTALUJ_R062A.py": {
+    "bytes": 10166,
+    "sha256": "4c599526538b7ae2ce0c02d717a6991c9104feecb2b4f04bffc2e2b5e0f3af31"
+  },
+  "LANGUAGE_R060B.py": {
+    "bytes": 4779,
+    "sha256": "ccef1dde8de6360391560322e98351595afcc6210b30afa1c3d550ebb953cdf8"
+  },
+  "MAPA_ZMIAN_R062A.md": {
+    "bytes": 1469,
+    "sha256": "ccba4122fb50997ba0504cc3215e1b1a2b45429ebf0bc988f0e7081a5372b741"
+  },
+  "P1_INTEGRATED_R060C.py": {
+    "bytes": 40232,
+    "sha256": "66d50a6f489cb7cf1a53dde5801fc36cf40220003d50c27feb43fd2eaac9573b"
+  },
+  "PROTOCOL_R062A.json": {
+    "bytes": 4911,
+    "sha256": "93fb161394e50ff905bd9e971b84441813fadb2beaa0f25cbf6bf7dd4318a835"
+  },
+  "QA_LOCAL_R062A.json": {
+    "bytes": 1086,
+    "sha256": "16fa642ef67cd9bb0ac665fd76ea1951c482e7bf6ed8729e936550f37150c4af"
+  },
+  "README_PL.md": {
+    "bytes": 7340,
+    "sha256": "b7a3b30ba013169d439ed1c3e094621cc62e87f20a16c357ee5aaab2c9a4c6a2"
+  },
+  "REFERENCE_R062A.py": {
+    "bytes": 3024,
+    "sha256": "701e66ba0c2f5580f36432a721e72e132768bda51137ec8676083155b85722b9"
+  },
+  "RUNTIME_R062A.py": {
+    "bytes": 9031,
+    "sha256": "b7ff5b6f7d7c17630b13810c9fe4feb6d0757fac11b2bb9ea71293a7fbeeb808"
+  },
+  "RUN_R062A.py": {
+    "bytes": 11184,
+    "sha256": "fe7b8382856fa72e4ed66ac8e4298da18bdcdac0a02e7d04e5e64428dbe7e2b9"
+  },
+  "SOLVER_R062A.py": {
+    "bytes": 1717,
+    "sha256": "bfe6710a58da51d86c56c190516c776a78a3f8ca1d60a6f04d8d650d5a4d8c7e"
+  },
+  "VALIDATION_R060C.json": {
+    "bytes": 1259,
+    "sha256": "46b5af61252727e9310a2b2fe52b9e149b652d4686120c64fe6c27daeff1b5fd"
+  },
+  "WORKLOAD.json": {
+    "bytes": 246769,
+    "sha256": "25d89a7bd2b16038d96a5e73b3aa8e6005da7c47c952ad2ddb7701ecb2a2e4f7"
+  },
+  "WORKLOAD_R062A.py": {
+    "bytes": 6959,
+    "sha256": "fcac25e5634cfd6006ced8cbdde1977828fc679f75edb6b6db3d07a6eba18fc4"
+  },
+  "src/GUARDS_R052A.py": {
+    "bytes": 9547,
+    "sha256": "4cff7867f9c68b6e5582a08ecec095509214c4c1233255f6dda726aeb0aac251"
+  },
+  "src/bqc_unanimous_bridge_r002.py": {
+    "bytes": 23342,
+    "sha256": "bace1180f7fe8bf8a746d4494f995067ed76f614ddeb891498c496df50122fd5"
+  },
+  "src/r059_base_preserved.py": {
+    "bytes": 89936,
+    "sha256": "8a2f3c284d5ee8fa7cfd86077e3b67304b1b1fff7b6637765f1137c8731e6715"
+  }
+}

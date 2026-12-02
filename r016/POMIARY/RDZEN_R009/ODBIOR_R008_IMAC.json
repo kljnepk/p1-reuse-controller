@@ -1,0 +1,49 @@
+{
+  "R007B": {
+    "archive_sha256": "8547a5c49bee3fd42d249fd52020d5c6e5a432d655d8f1cfe9c78391822154ea",
+    "environment": {
+      "arch": "x86_64",
+      "host": "Darwin",
+      "python": "3.10.11",
+      "sqlite": "3.40.1"
+    },
+    "native_sha256": "267c09f3b3dfe5e2dffe4fd06d88c3519b513e099bffde6f81f5ecf6d5fa1beb",
+    "old_result_rechecks": {
+      "R006": 1485,
+      "R007": 0
+    },
+    "package_sha256": "a9bdb925f4db0bfe8f166c611a94d7010536f0b2c458c86dc9a5e0024acdc4c4",
+    "time_winners": {
+      "all_stops": {
+        "INDEX": "INDEX",
+        "R006": "R007"
+      },
+      "pickup": {
+        "INDEX": "INDEX",
+        "R006": "R007"
+      }
+    },
+    "verified_blocks": 12
+  },
+  "R008": {
+    "archive_sha256": "badf0efb9e68651788c308115e566542cabbd05e34c0f5fb323c574702158917",
+    "environment": {
+      "arch": "x86_64",
+      "host": "Darwin",
+      "python": "3.10.11",
+      "sqlite": "3.40.1"
+    },
+    "five_portable_phase_digests": {
+      "binary_source": "8c6b37ac860ee2d7b49de5cc7bdfd23edc10f776dba6688f56b29f63ccaa5f54",
+      "checks": "1384b4a6f90d925da7a57697e449bfbaa8e5f9305cb77a9e1e8097b036d8ac84",
+      "diagnosis": "6b042c4a863a7a769324dea0c84e4ecc566ae0852974fb9e58e90e3e92f8f7c2",
+      "migration": "261e43b801d4624e41e4789d5c8e8dd86efaf038aa5a5c762dd0ca677d2a459f",
+      "regression": "dd14a01a62fc135ebf5ccc777557bf4f9ef5e7d2ebe6ff95fbeaa7994eba8424"
+    },
+    "initial_wrong": 2,
+    "native_sha256": "88f1322e4369744ba04404892d79d70963f1905d113e49976319e6119c385dc4",
+    "negative_source_correct": 110,
+    "package_sha256": "cd276dd0e0f4634ca08977a9f4f60bd20a7d46ee4165da681a3a95d90b5f0bb8",
+    "parent_native_sha256": "267c09f3b3dfe5e2dffe4fd06d88c3519b513e099bffde6f81f5ecf6d5fa1beb"
+  }
+}

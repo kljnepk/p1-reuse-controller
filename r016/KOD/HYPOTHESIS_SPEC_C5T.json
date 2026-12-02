@@ -1,0 +1,26 @@
+{
+  "balance_only_thresholds": [
+    64,
+    65
+  ],
+  "balance_thresholds": [
+    63,
+    64,
+    65,
+    66,
+    67
+  ],
+  "combined_thresholds": [
+    58,
+    60,
+    62,
+    64
+  ],
+  "hypotheses": 23,
+  "id": "COARSE_EVEN_T_V1",
+  "policy": "NO_REINTRODUCTION_NO_AUTOMATIC_GRAMMAR_EXPANSION",
+  "scope": "DECLARED_BEFORE_FIRST_ORIGIN_NOT_ADAPTED_AFTER_LABELS",
+  "sum_only_thresholds": [
+    60
+  ]
+}

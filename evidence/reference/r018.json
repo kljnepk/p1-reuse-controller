@@ -1,0 +1,566 @@
+{
+  "expected": {
+    "dostep": {
+      "CACHE_fresh_seen": {
+        "after_restore": 94.0,
+        "available": true,
+        "delivered": 94.0,
+        "failed_reads": 0,
+        "fresh_executions": 0,
+        "prior_exact": 0,
+        "request": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 94,
+            "negative": 0,
+            "zeros": 3
+          }
+        },
+        "returned_status": "normalized",
+        "sends": 1,
+        "warm_origins": 8,
+        "wire": [
+          [
+            "/cache-commit",
+            200,
+            "cache/q03-long",
+            null,
+            {
+              "cli": {
+                "alias": 0,
+                "separate": 0
+              },
+              "client": {
+                "enabled": 1
+              },
+              "number": {
+                "exponent": 0,
+                "magnitude": 94,
+                "negative": 0,
+                "zeros": 3
+              }
+            }
+          ]
+        ]
+      },
+      "DIRECT": {
+        "after_restore": 94.0,
+        "available": false,
+        "delivered": null,
+        "failed_reads": 1,
+        "fresh_executions": 0,
+        "prior_exact": 0,
+        "request": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 94,
+            "negative": 0,
+            "zeros": 3
+          }
+        },
+        "returned_status": null,
+        "sends": 0,
+        "warm_origins": 10,
+        "wire": [
+          [
+            "/origin",
+            409,
+            "q03-long/READ",
+            "R015_CLASSIC_READ",
+            {
+              "cli": {
+                "alias": 0,
+                "separate": 0
+              },
+              "client": {
+                "enabled": 1
+              },
+              "number": {
+                "exponent": 0,
+                "magnitude": 94,
+                "negative": 0,
+                "zeros": 3
+              }
+            }
+          ]
+        ]
+      },
+      "P1_before": {
+        "after_restore": 94.0,
+        "available": false,
+        "delivered": null,
+        "failed_reads": 1,
+        "fresh_executions": 0,
+        "prior_exact": 0,
+        "request": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 94,
+            "negative": 0,
+            "zeros": 3
+          }
+        },
+        "returned_status": null,
+        "sends": 0,
+        "warm_origins": 52,
+        "wire": [
+          [
+            "/origin",
+            409,
+            "client/6d37d2f8ac1e82ee2988f56315462da12705ebd2af57d71c16ac40aa83bc18ef:MON:1:PAID",
+            "GUARD_CANARY",
+            {
+              "cli": {
+                "alias": 0,
+                "separate": 0
+              },
+              "client": {
+                "enabled": 1
+              },
+              "number": {
+                "exponent": 0,
+                "magnitude": 94,
+                "negative": 0,
+                "zeros": 1
+              }
+            }
+          ]
+        ]
+      },
+      "P1_post3": {
+        "after_restore": 94.0,
+        "available": false,
+        "delivered": null,
+        "failed_reads": 1,
+        "fresh_executions": 0,
+        "prior_exact": 0,
+        "request": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 94,
+            "negative": 0,
+            "zeros": 3
+          }
+        },
+        "returned_status": null,
+        "sends": 0,
+        "warm_origins": 50,
+        "wire": [
+          [
+            "/origin",
+            409,
+            "client/6d37d2f8ac1e82ee2988f56315462da12705ebd2af57d71c16ac40aa83bc18ef:MON:1:PAID",
+            "GUARD_CANARY",
+            {
+              "cli": {
+                "alias": 0,
+                "separate": 0
+              },
+              "client": {
+                "enabled": 1
+              },
+              "number": {
+                "exponent": 0,
+                "magnitude": 94,
+                "negative": 0,
+                "zeros": 1
+              }
+            }
+          ]
+        ]
+      }
+    },
+    "polityka": {
+      "staly/DIRECT": {
+        "correct": 24,
+        "first_client": "q03-long",
+        "first_value": 94.0,
+        "initial": [],
+        "later": [],
+        "reads_for_first": 1,
+        "target": 28,
+        "wrong": []
+      },
+      "staly/P1_post3": {
+        "correct": 24,
+        "first_client": "q03-long",
+        "first_value": 94.0,
+        "initial": [
+          "q00-long",
+          "q00-short"
+        ],
+        "later": [],
+        "reads_for_first": 0,
+        "target": 80,
+        "wrong": []
+      },
+      "zmiana_long/CACHE_fresh_seen": {
+        "correct": 23,
+        "first_client": "q03-long",
+        "first_value": 94.0,
+        "initial": [],
+        "later": [
+          "q03-long",
+          "q04-long"
+        ],
+        "reads_for_first": 0,
+        "target": 22,
+        "wrong": [
+          "q03-long"
+        ]
+      },
+      "zmiana_long/DIRECT": {
+        "correct": 24,
+        "first_client": "q03-long",
+        "first_value": 95.0,
+        "initial": [],
+        "later": [],
+        "reads_for_first": 1,
+        "target": 28,
+        "wrong": []
+      },
+      "zmiana_long/P1_before": {
+        "correct": 24,
+        "first_client": "q03-long",
+        "first_value": 95.0,
+        "initial": [
+          "q00-long",
+          "q00-short"
+        ],
+        "later": [],
+        "reads_for_first": 1,
+        "target": 80,
+        "wrong": []
+      },
+      "zmiana_long/P1_post3": {
+        "correct": 23,
+        "first_client": "q03-long",
+        "first_value": 94.0,
+        "initial": [
+          "q00-long",
+          "q00-short"
+        ],
+        "later": [
+          "q03-long",
+          "q04-long"
+        ],
+        "reads_for_first": 0,
+        "target": 75,
+        "wrong": [
+          "q03-long"
+        ]
+      }
+    },
+    "sql": {
+      "expanded": {
+        "classic_active": {
+          "heldout": {
+            "abstain": 0,
+            "correct": 198,
+            "total": 198,
+            "wrong": 0
+          },
+          "models": 1,
+          "queries": 10,
+          "trace": [
+            [
+              [
+                1,
+                1,
+                7
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                3,
+                3,
+                3
+              ],
+              "DENY"
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              "DENY"
+            ],
+            [
+              [
+                2,
+                3,
+                7
+              ],
+              "DENY"
+            ],
+            [
+              [
+                3,
+                1,
+                7
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                1,
+                1,
+                5
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                3,
+                1,
+                3
+              ],
+              "DENY"
+            ],
+            [
+              [
+                2,
+                1,
+                5
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                1,
+                1,
+                3
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                3,
+                1,
+                5
+              ],
+              "ALLOW"
+            ]
+          ]
+        },
+        "summary": {
+          "P1_rule": {
+            "abstain": 0,
+            "correct": 198,
+            "total": 198,
+            "wrong": 0
+          },
+          "affine": {
+            "abstain": 0,
+            "correct": 198,
+            "total": 198,
+            "wrong": 0
+          },
+          "early": 27,
+          "exact": {
+            "abstain": 198,
+            "correct": 0,
+            "total": 198,
+            "wrong": 0
+          },
+          "in_scope": 27,
+          "initial": 1,
+          "models": [
+            [
+              [
+                1,
+                2,
+                -1
+              ],
+              0
+            ]
+          ],
+          "negatives": 147,
+          "origin_total": 125,
+          "origin_train": 71,
+          "positives": 51,
+          "reference_models": 1,
+          "stages": "DONE",
+          "subsets": 7,
+          "wrong_early": 0
+        }
+      },
+      "simple": {
+        "classic_active": {
+          "heldout": {
+            "abstain": 0,
+            "correct": 198,
+            "total": 198,
+            "wrong": 0
+          },
+          "models": 3,
+          "queries": 11,
+          "trace": [
+            [
+              [
+                1,
+                1,
+                7
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                3,
+                3,
+                3
+              ],
+              "DENY"
+            ],
+            [
+              [
+                1,
+                3,
+                5
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                1,
+                2,
+                3
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                3,
+                1,
+                3
+              ],
+              "DENY"
+            ],
+            [
+              [
+                3,
+                1,
+                5
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                2,
+                2,
+                3
+              ],
+              "DENY"
+            ],
+            [
+              [
+                1,
+                3,
+                3
+              ],
+              "DENY"
+            ],
+            [
+              [
+                2,
+                3,
+                5
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                2,
+                1,
+                3
+              ],
+              "ALLOW"
+            ],
+            [
+              [
+                3,
+                3,
+                5
+              ],
+              "DENY"
+            ]
+          ]
+        },
+        "summary": {
+          "P1_rule": {
+            "abstain": 0,
+            "correct": 198,
+            "total": 198,
+            "wrong": 0
+          },
+          "affine": {
+            "abstain": 0,
+            "correct": 198,
+            "total": 198,
+            "wrong": 0
+          },
+          "early": 27,
+          "exact": {
+            "abstain": 198,
+            "correct": 0,
+            "total": 198,
+            "wrong": 0
+          },
+          "in_scope": 27,
+          "initial": 1,
+          "models": [
+            [
+              [
+                1,
+                1,
+                -1
+              ],
+              0
+            ]
+          ],
+          "negatives": 93,
+          "origin_total": 125,
+          "origin_train": 71,
+          "positives": 105,
+          "reference_models": 3,
+          "stages": "DONE",
+          "subsets": 7,
+          "wrong_early": 0
+        }
+      }
+    }
+  },
+  "field": "summary",
+  "origin": "P1_R018_DIAGNOZA.pyz!/WYNIK_LINUX.json",
+  "source_sha256": "cca42e0f46cb5ffa4dc19f67b018f5875b9a668f45b730dad14b657558345b0f"
+}

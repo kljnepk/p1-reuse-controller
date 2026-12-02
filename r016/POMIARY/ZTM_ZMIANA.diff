@@ -1,0 +1,39 @@
+--- C81/SCHEMA_C70.py
++++ KOPIA/SCHEMA_C70.py
+@@ -14,6 +14,13 @@
+   require(len(self.names)==len(set(self.names)) and all(n and all(x.isidentifier() for x in n.split('.')) for n in self.names),'70_SCHEMA_NAMES')
+   require(not any(a!=b and b.startswith(a+'.') for a in self.names for b in self.names),'70_SCHEMA_LEAF_CONFLICT')
+   require(all(e['role'] in ('A','B') and type(e['multiplier']) is int and e['multiplier']!=0 and type(e['offset']) is int and len(e['values'])==len(set(e['values'])) and e['values'] and all(type(v) is int for v in e['values']) for e in self.entries),'70_FIELD_SPEC')
++  self.validation_scope_fields = []
++  for entry in self.entries:
++   restricted = entry.get('certificate_requires_validated_value', False)
++   require(type(restricted) is bool, 'P1_VALIDATION_SCOPE_FLAG_TYPE')
++   if restricted:
++    require(entry.get('representative_fixed') is True, 'P1_VALIDATION_SCOPE_REQUIRES_FIXED_REFERENCE')
++    self.validation_scope_fields.append(entry['path'])
+   require(set(t['field'] for t in self.g1['terms'])<=set(self.names) and all(type(t['coefficient']) is int for t in self.g1['terms']) and type(self.g1['value']) is int,'70_PUBLIC_G1')
+  def valid(self,q):
+   try:return set(fields(q))==set(self.names) and self.shape(q)==set(self.names) and all(value(q,e['path']) in e['values'] for e in self.entries)
+@@ -61,9 +68,11 @@
+  def consensus(self,hs,q):
+   if not hs:return None
+   ys={self.hypothesis(h,q) for h in hs};return next(iter(ys)) if len(ys)==1 else None
++ def permits_validation_scope(self, box, reference):
++  return all(box[path] == [value(reference,path)] * 2 for path in self.validation_scope_fields)
+  def region(self,anchor,hs,label):
+   box={p:[value(anchor,p)]*2 for p in self.names};require(self.consensus(hs,anchor)==label and g1_ok(anchor,self.g1),'70_REGION_ANCHOR')
+   for p in sorted(self.names):
+    proposed=clone(box);proposed[p]=[min(self.by_name[p]['values']),max(self.by_name[p]['values'])]
+-   if all(g1_ok(q,self.g1) and self.consensus(hs,q)==label for q in self.box_points(proposed)):box=proposed
++   if self.permits_validation_scope(proposed,anchor) and all(g1_ok(q,self.g1) and self.consensus(hs,q)==label for q in self.box_points(proposed)):box=proposed
+   return box
+--- C81/RUNTIME_C74.py
++++ KOPIA/RUNTIME_C74.py
+@@ -12,6 +12,7 @@
+   for ident in evidence:
+    r=c.execute('SELECT * FROM paid WHERE id=?',(ident,)).fetchone();require(r and r['epoch']==epoch and r['receipt_sha']==dg(json.loads(r['receipt'])) and all(self.predict(h,json.loads(r['coord']))==r['label'] for h in hs),'70_PROOF_EVIDENCE');raw=json.loads(r['receipt']);require(raw['coord']==json.loads(r['coord']) and raw['label']==r['label'] and raw['join_receipt']['schema_sha']==self.schema.digest and raw['join_receipt']['phase']==1,'70_PROOF_CONTEXT');paid.append({'id':ident,'receipt_sha':r['receipt_sha']})
+   jobs=[(r,json.loads(r['data'])) for r in c.execute('SELECT * FROM l_repairs')];jobs=[(r,b) for r,b in jobs if b.get('revision')==revision];require(len(jobs)==1,'70_PROOF_REPAIR');job,data=jobs[0]
++  require(self.schema.permits_validation_scope(box,data['source']['coord']),'P1_CERTIFICATE_OUTSIDE_VALIDATION_SLICE')
+   require(job['stage'] in ('CERTIFY','DONE') and data['models']==hs and data['evidence']==evidence,'70_PROOF_REPAIR_BIND')
+   required={js(q) for q in self.schema.points(data['source']['coord'],True) if self.consensus(hs,q) is not None};checks=list(c.execute('SELECT * FROM u_checks WHERE job=? ORDER BY rowid',(job['id'],)));carried=reused(c,self.schema,job['id'],data);fresh={r['coord'] for r in checks};used={r['coord'] for r in carried};require(required and not fresh&used and len(fresh)==len(checks) and required==fresh|used,'74_PROOF_COMPLETE_GRID')
+   for r in checks:

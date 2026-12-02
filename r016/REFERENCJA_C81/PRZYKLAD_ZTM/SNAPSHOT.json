@@ -1,0 +1,18 @@
+{
+  "timezone": "Europe/Warsaw",
+  "source_valid": ["2026-11-14", "2026-11-16"],
+  "window_board_minute_inclusive": [470, 520],
+  "clock_anchor": 480,
+  "deadline": 500,
+  "itinerary": ["8 MILO42 -> ROSR46", "6 ROSR46 -> RRAT73"],
+  "sources": [
+    "https://www.ztm.poznan.pl/rozklad-jazdy/?data=20261114&kierunek=1&linia=8&przystanek=150",
+    "https://www.ztm.poznan.pl/rozklad-jazdy/?data=20261114&kierunek=1&linia=8&przystanek=137",
+    "https://www.ztm.poznan.pl/rozklad-jazdy/?data=20261114&kierunek=0&linia=6&przystanek=137",
+    "https://www.ztm.poznan.pl/rozklad-jazdy/?data=20261114&kierunek=0&linia=6&przystanek=155"
+  ],
+  "dates": [
+    {"day":"2026-11-15","column":"Niedziele i święta","first":[[480,487],[510,517]],"second":[[494,499]]},
+    {"day":"2026-11-16","column":"Dni robocze","first":[[472,479],[482,489],[492,499],[502,509],[512,519]],"second":[[473,480],[483,490],[493,500],[503,510],[513,520]]}
+  ]
+}

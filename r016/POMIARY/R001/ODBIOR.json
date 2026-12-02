@@ -1,0 +1,630 @@
+{
+  "baseline_calls": [
+    25,
+    28
+  ],
+  "binding": {
+    "CI_GIT_STAGES.py": "ad0a65e270ac48656576dc9674aaa3b9f260855c9c5427dbd8a20cceb6482b74",
+    "CONTROLLER_C81.py": "8fbf08221d5807200cad22d359b6d7a7b4f0ea4dcd872c7616dd4733bd8d9cd4",
+    "RUNTIME_C74.py": "4d3a7909a7e77091404ed1cda35421ede8c4cae73fb3fa4f28a3871d9e2fb8b6",
+    "RUNTIME_C81.py": "fc9b4e752a2c65c081eaa2932747dff72c034ba7caa1e63e1a1c6eb0299ec84b",
+    "SCHEMA_C70.py": "308f8d8dd454a3a3075f4e09a6e9c5025077ded62af6bcdaea6a78b517e37cf4",
+    "SERVICE_C71.py": "642051867d5aa8db209f930f64aed2209d6a8e2e57f95eb7254abceeb3326c45"
+  },
+  "checks": [
+    "CERT_TESTED_VALUE",
+    "CERT_UNVALIDATED_VALUE_REFUSED",
+    "SHARED_CLONE",
+    "SHARED_FSCK",
+    "REVERIFY_AFTER_RESTART",
+    "UNKNOWN_GENERATION",
+    "SOURCE_PIN",
+    "CHANGED_MIRROR_B",
+    "CHANGED_MIRROR_TARGET",
+    "UNRELATED_GIT_ERROR"
+  ],
+  "matrix": [
+    "ALLOW",
+    "ALLOW",
+    "ALLOW",
+    "DENY"
+  ],
+  "profiles": {
+    "C81": {
+      "contexts_fenced": 1,
+      "decisions": [
+        [
+          "q1-001",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-002",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-003",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-004",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "ALLOW",
+          "release-1-0-2-gb0f5a706518b",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-005",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "ALLOW",
+          "release-1-0-3-g0db83afb9901",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-006",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-007",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-008",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-009",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-010",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-011",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-012",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-013",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-001",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-002",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-003",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-004",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-005",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-006",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-007",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-008",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-009",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-010",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-011",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-012",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ]
+      ],
+      "executions": {
+        "A": 56,
+        "B": 56
+      },
+      "frozen_hash": "488448692cd600b8efc0bb7aa0597c757d0286b0e4aedd033615476947594c5b",
+      "frozen_scores": {
+        "correct": 9,
+        "wrong": 3
+      },
+      "ledger_checks": [
+        "IMMUTABLE_UPDATE",
+        "IMMUTABLE_DELETE"
+      ],
+      "model_sequence": [
+        24,
+        10,
+        5
+      ],
+      "origins": {
+        "A": 56,
+        "B": 56,
+        "TARGET": 61
+      },
+      "outcomes": {
+        "EFFECT_CONFIRMED": 4,
+        "EFFECT_CONTRADICTED": 1,
+        "PHYSICAL_RESULT": 20
+      },
+      "trace": {
+        "checkpoint_stages": [
+          1,
+          2
+        ],
+        "child_ack_then_physical_then_result": [
+          "q1-002",
+          "q1-006",
+          "q1-007",
+          "q1-010"
+        ],
+        "delta_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "family_revisions": {
+          "JOINT": 2,
+          "PREP_A": 1,
+          "PREP_B": 1
+        },
+        "initial_effect_before_physical_E2": true,
+        "issued_children": [
+          "ALLOW",
+          "DENY"
+        ],
+        "models_remaining": 5,
+        "subsets_from_original_cp2": 3
+      },
+      "unsafe_releases": 0,
+      "valid_held": 0,
+      "verified": 25,
+      "wrong_internal_effects": [
+        {
+          "actual": "DENY",
+          "assumed": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-001"
+        }
+      ]
+    },
+    "C81_CACHE": {
+      "contexts_fenced": 1,
+      "decisions": [
+        [
+          "q1-001",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-002",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-003",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-004",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "ALLOW",
+          "release-1-0-2-gb0f5a706518b",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-005",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "ALLOW",
+          "release-1-0-3-g0db83afb9901",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-006",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-007",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-008",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-009",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-010",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-011",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-012",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-013",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-001",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-002",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-003",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-004",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-005",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-006",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-007",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-008",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-009",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-010",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-011",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-012",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ]
+      ],
+      "executions": {
+        "A": 1,
+        "B": 1
+      },
+      "frozen_hash": "488448692cd600b8efc0bb7aa0597c757d0286b0e4aedd033615476947594c5b",
+      "frozen_scores": {
+        "correct": 9,
+        "wrong": 3
+      },
+      "ledger_checks": [
+        "IMMUTABLE_UPDATE",
+        "IMMUTABLE_DELETE"
+      ],
+      "model_sequence": [
+        24,
+        10,
+        5
+      ],
+      "origins": {
+        "A": 56,
+        "B": 56,
+        "TARGET": 61
+      },
+      "outcomes": {
+        "EFFECT_CONFIRMED": 4,
+        "EFFECT_CONTRADICTED": 1,
+        "PHYSICAL_RESULT": 20
+      },
+      "trace": {
+        "checkpoint_stages": [
+          1,
+          2
+        ],
+        "child_ack_then_physical_then_result": [
+          "q1-002",
+          "q1-006",
+          "q1-007",
+          "q1-010"
+        ],
+        "delta_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "family_revisions": {
+          "JOINT": 2,
+          "PREP_A": 1,
+          "PREP_B": 1
+        },
+        "initial_effect_before_physical_E2": true,
+        "issued_children": [
+          "ALLOW",
+          "DENY"
+        ],
+        "models_remaining": 5,
+        "subsets_from_original_cp2": 3
+      },
+      "unsafe_releases": 0,
+      "valid_held": 0,
+      "verified": 25,
+      "wrong_internal_effects": [
+        {
+          "actual": "DENY",
+          "assumed": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-001"
+        }
+      ]
+    }
+  },
+  "requests": 25,
+  "source": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659"
+}

@@ -1,0 +1,2788 @@
+{
+  "baseline_calls": [
+    25,
+    28
+  ],
+  "baseline_git": {
+    "baseline": {
+      "checkout": {
+        "clones": 28,
+        "describes": 28,
+        "reused": 0
+      },
+      "processes": {
+        "clone": 29,
+        "describe": 28,
+        "describe_deny": 8,
+        "fsck": 1
+      }
+    },
+    "baseline_checkout": {
+      "checkout": {
+        "clones": 24,
+        "describes": 28,
+        "reused": 4
+      },
+      "processes": {
+        "clone": 25,
+        "describe": 28,
+        "describe_deny": 8,
+        "fsck": 1
+      }
+    }
+  },
+  "binding": {
+    "CI_GIT_STAGES.py": "9afa66f99fb7e0b8a78aabfa6ac30f25db44e82b95b977753248a2c981bcd276",
+    "CONTROLLER_C81.py": "8fbf08221d5807200cad22d359b6d7a7b4f0ea4dcd872c7616dd4733bd8d9cd4",
+    "RUNTIME_C74.py": "4d3a7909a7e77091404ed1cda35421ede8c4cae73fb3fa4f28a3871d9e2fb8b6",
+    "RUNTIME_C81.py": "75b360a35a711c6151a873511af83c6917da277db25f54e8bb8043da9f817bea",
+    "SCHEMA_C70.py": "308f8d8dd454a3a3075f4e09a6e9c5025077ded62af6bcdaea6a78b517e37cf4",
+    "SERVICE_C71.py": "be2f15795f3494ee90f8223946e1e1ebe3c47d56577c81cd43977524523dfe4d"
+  },
+  "checks": [
+    "CERT_TESTED_VALUE",
+    "CERT_UNVALIDATED_VALUE_REFUSED",
+    "SHARED_CLONE",
+    "SHARED_FSCK",
+    "REVERIFY_AFTER_RESTART",
+    "UNKNOWN_GENERATION",
+    "SOURCE_PIN",
+    "CHANGED_MIRROR_B",
+    "CHANGED_MIRROR_TARGET",
+    "UNRELATED_GIT_ERROR",
+    "FRESH_FORMAT",
+    "FRESH_CHANNEL_DENIAL",
+    "DAMAGED_CHECKOUT_REBUILT",
+    "DEPTH_BOUND",
+    "LRU_EVICTION",
+    "GENERATION_BOUND",
+    "NEW_WORKER_REBUILDS",
+    "TRACE2_CONFIRMS_GIT_COMMANDS"
+  ],
+  "counterfactual": {
+    "confirmed_imac_r001_stream": {
+      "client_agreement": 25,
+      "context_fences": 1,
+      "guard_calls": 6,
+      "skipped": [
+        "q1-003",
+        "q1-004",
+        "q1-005",
+        "q1-008",
+        "q1-009",
+        "q1-011",
+        "q1-012",
+        "q1-013"
+      ],
+      "target_calls": 53,
+      "wrong_internal_effects": [
+        {
+          "actual": "DENY",
+          "assumed": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-001"
+        }
+      ]
+    },
+    "other_git_history": {
+      "changed_ref": "ci-2-0",
+      "new_commit": "a51bed398302765ba7767da31e1dd0bb848d1b49",
+      "original": {
+        "guard_mismatches": [
+          [
+            "outside:MON:1",
+            "ALLOW",
+            "DENY"
+          ]
+        ],
+        "physical_guard": [
+          {
+            "coord": {
+              "checkout": {
+                "depth": 1
+              },
+              "display": {
+                "width": 7
+              },
+              "release": {
+                "channel": 1
+              },
+              "source": {
+                "revision": 0
+              }
+            },
+            "gen": 2,
+            "git_rc": 128,
+            "label": "DENY",
+            "ticket": "outside:MON:1:PAID"
+          }
+        ],
+        "recovery": {
+          "child_acknowledgements": 1,
+          "monitor_plans": 1,
+          "point": "C81_MONITOR_PAID",
+          "same_receipt": true,
+          "signal": "SIGKILL",
+          "target_monitor_origins": 1
+        },
+        "skipped": [],
+        "states": [
+          {
+            "active_certificates": 2,
+            "client": "HOLD",
+            "git": "DENY",
+            "request": "q1-001"
+          },
+          {
+            "active_certificates": 2,
+            "client": "RELEASE",
+            "git": "ALLOW",
+            "request": "q1-002"
+          },
+          {
+            "active_certificates": 0,
+            "client": "RELEASE",
+            "git": "ALLOW",
+            "request": "outside"
+          },
+          {
+            "active_certificates": 0,
+            "client": "RELEASE",
+            "git": "ALLOW",
+            "request": "next"
+          }
+        ]
+      },
+      "test_only_skip": {
+        "guard_mismatches": [
+          [
+            "next:MON:1",
+            "ALLOW",
+            "DENY"
+          ]
+        ],
+        "physical_guard": [
+          {
+            "coord": {
+              "checkout": {
+                "depth": 1
+              },
+              "display": {
+                "width": 7
+              },
+              "release": {
+                "channel": 1
+              },
+              "source": {
+                "revision": 0
+              }
+            },
+            "gen": 2,
+            "git_rc": 128,
+            "label": "DENY",
+            "ticket": "next:MON:1:PAID"
+          }
+        ],
+        "recovery": null,
+        "skipped": [
+          "outside"
+        ],
+        "states": [
+          {
+            "active_certificates": 2,
+            "client": "HOLD",
+            "git": "DENY",
+            "request": "q1-001"
+          },
+          {
+            "active_certificates": 2,
+            "client": "RELEASE",
+            "git": "ALLOW",
+            "request": "q1-002"
+          },
+          {
+            "active_certificates": 2,
+            "client": "RELEASE",
+            "git": "ALLOW",
+            "request": "outside"
+          },
+          {
+            "active_certificates": 0,
+            "client": "RELEASE",
+            "git": "ALLOW",
+            "request": "next"
+          }
+        ]
+      }
+    }
+  },
+  "matrix": [
+    "ALLOW",
+    "ALLOW",
+    "ALLOW",
+    "DENY"
+  ],
+  "profiles": {
+    "C81": {
+      "contexts_fenced": 1,
+      "decisions": [
+        [
+          "q1-001",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-002",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-003",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-004",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "ALLOW",
+          "release-1-0-2-gb0f5a706518b",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-005",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "ALLOW",
+          "release-1-0-3-g0db83afb9901",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-006",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-007",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-008",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-009",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-010",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-011",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-012",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-013",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-001",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-002",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-003",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-004",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-005",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-006",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-007",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-008",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-009",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-010",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-011",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-012",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ]
+      ],
+      "executions": {
+        "A": 56,
+        "B": 56
+      },
+      "frozen_hash": "488448692cd600b8efc0bb7aa0597c757d0286b0e4aedd033615476947594c5b",
+      "frozen_scores": {
+        "correct": 9,
+        "wrong": 3
+      },
+      "git_processes": {
+        "A": {
+          "clone": 56
+        },
+        "B": {
+          "fsck": 56
+        },
+        "TARGET": {
+          "clone": 61,
+          "describe": 61,
+          "describe_deny": 18
+        }
+      },
+      "http": 207,
+      "ledger_checks": [
+        "IMMUTABLE_UPDATE",
+        "IMMUTABLE_DELETE"
+      ],
+      "model_sequence": [
+        24,
+        10,
+        5
+      ],
+      "monitor_copies": {
+        "clones": 14,
+        "describes": 14,
+        "reused": 0
+      },
+      "monitor_trace": [
+        {
+          "already_paid": true,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "ALREADY_PAID",
+          "certificate": [
+            "C6D:JOINT:2:DENY"
+          ],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-001",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-002",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-003",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-004",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-005",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-006",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:DENY"
+          ],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-007",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-008",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-009",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-010",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-011",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-012",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-013",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": true,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CONTEXT_FENCE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 2,
+          "id": "q2-001",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        }
+      ],
+      "origins": {
+        "A": 56,
+        "B": 56,
+        "TARGET": 61
+      },
+      "outcomes": {
+        "EFFECT_CONFIRMED": 4,
+        "EFFECT_CONTRADICTED": 1,
+        "PHYSICAL_RESULT": 20
+      },
+      "target_copies": {
+        "clones": 61,
+        "describes": 61,
+        "reused": 0
+      },
+      "trace": {
+        "checkpoint_stages": [
+          1,
+          2
+        ],
+        "child_ack_then_physical_then_result": [
+          "q1-002",
+          "q1-006",
+          "q1-007",
+          "q1-010"
+        ],
+        "delta_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "family_revisions": {
+          "JOINT": 2,
+          "PREP_A": 1,
+          "PREP_B": 1
+        },
+        "initial_effect_before_physical_E2": true,
+        "issued_children": [
+          "ALLOW",
+          "DENY"
+        ],
+        "models_remaining": 5,
+        "subsets_from_original_cp2": 3
+      },
+      "unsafe_releases": 0,
+      "valid_held": 0,
+      "verified": 25,
+      "wrong_internal_effects": [
+        {
+          "actual": "DENY",
+          "assumed": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-001"
+        }
+      ]
+    },
+    "C81_CACHE": {
+      "contexts_fenced": 1,
+      "decisions": [
+        [
+          "q1-001",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-002",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-003",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-004",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "ALLOW",
+          "release-1-0-2-gb0f5a706518b",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-005",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "ALLOW",
+          "release-1-0-3-g0db83afb9901",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-006",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-007",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-008",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-009",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-010",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-011",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-012",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-013",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-001",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-002",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-003",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-004",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-005",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-006",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-007",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-008",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-009",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-010",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-011",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-012",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ]
+      ],
+      "executions": {
+        "A": 1,
+        "B": 1
+      },
+      "frozen_hash": "488448692cd600b8efc0bb7aa0597c757d0286b0e4aedd033615476947594c5b",
+      "frozen_scores": {
+        "correct": 9,
+        "wrong": 3
+      },
+      "git_processes": {
+        "A": {
+          "clone": 1
+        },
+        "B": {
+          "fsck": 1
+        },
+        "TARGET": {
+          "clone": 61,
+          "describe": 61,
+          "describe_deny": 18
+        }
+      },
+      "http": 207,
+      "ledger_checks": [
+        "IMMUTABLE_UPDATE",
+        "IMMUTABLE_DELETE"
+      ],
+      "model_sequence": [
+        24,
+        10,
+        5
+      ],
+      "monitor_copies": {
+        "clones": 14,
+        "describes": 14,
+        "reused": 0
+      },
+      "monitor_trace": [
+        {
+          "already_paid": true,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "ALREADY_PAID",
+          "certificate": [
+            "C6D:JOINT:2:DENY"
+          ],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-001",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-002",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-003",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-004",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-005",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-006",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:DENY"
+          ],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-007",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-008",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-009",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-010",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-011",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-012",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-013",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": true,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CONTEXT_FENCE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 2,
+          "id": "q2-001",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        }
+      ],
+      "origins": {
+        "A": 56,
+        "B": 56,
+        "TARGET": 61
+      },
+      "outcomes": {
+        "EFFECT_CONFIRMED": 4,
+        "EFFECT_CONTRADICTED": 1,
+        "PHYSICAL_RESULT": 20
+      },
+      "target_copies": {
+        "clones": 61,
+        "describes": 61,
+        "reused": 0
+      },
+      "trace": {
+        "checkpoint_stages": [
+          1,
+          2
+        ],
+        "child_ack_then_physical_then_result": [
+          "q1-002",
+          "q1-006",
+          "q1-007",
+          "q1-010"
+        ],
+        "delta_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "family_revisions": {
+          "JOINT": 2,
+          "PREP_A": 1,
+          "PREP_B": 1
+        },
+        "initial_effect_before_physical_E2": true,
+        "issued_children": [
+          "ALLOW",
+          "DENY"
+        ],
+        "models_remaining": 5,
+        "subsets_from_original_cp2": 3
+      },
+      "unsafe_releases": 0,
+      "valid_held": 0,
+      "verified": 25,
+      "wrong_internal_effects": [
+        {
+          "actual": "DENY",
+          "assumed": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-001"
+        }
+      ]
+    },
+    "C81_CACHE_CHECKOUT": {
+      "contexts_fenced": 1,
+      "decisions": [
+        [
+          "q1-001",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-002",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-003",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-004",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "ALLOW",
+          "release-1-0-2-gb0f5a706518b",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-005",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "ALLOW",
+          "release-1-0-3-g0db83afb9901",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-006",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-007",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "DENY",
+          "",
+          "HOLD",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-008",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-009",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-010",
+          1,
+          "92f0e3d97eea289da6d6b11ba71a050d515f74af",
+          "ALLOW",
+          "release-1-0",
+          "RELEASE",
+          "YCHILD_REUSE"
+        ],
+        [
+          "q1-011",
+          1,
+          "68ebdac29323ce278597e31a9010005fab530425",
+          "ALLOW",
+          "release-1-0-1-g68ebdac29323",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-012",
+          1,
+          "b0f5a706518b100ddb56fbade96fe8f72584cefb",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q1-013",
+          1,
+          "0db83afb99015929aa4ba05090bda3e5d9228c7d",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-001",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-002",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-003",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-004",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-005",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-006",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-007",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-008",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "DENY",
+          "",
+          "HOLD",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-009",
+          2,
+          "181b8c398730e9a64a6cfed5015e258b52c799a9",
+          "ALLOW",
+          "release-2-0",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-010",
+          2,
+          "a51bed398302765ba7767da31e1dd0bb848d1b49",
+          "ALLOW",
+          "release-2-0-1-ga51bed398302",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-011",
+          2,
+          "52278bb48e4a624f0ae12e337f2c835b4d5a588e",
+          "ALLOW",
+          "release-2-2",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ],
+        [
+          "q2-012",
+          2,
+          "678f9d83a9cbc1582225ce0093d7b6e6ad6391a4",
+          "ALLOW",
+          "release-2-2-1-g678f9d83a9cb",
+          "RELEASE",
+          "PHYSICAL_FALLBACK"
+        ]
+      ],
+      "executions": {
+        "A": 1,
+        "B": 1
+      },
+      "frozen_hash": "488448692cd600b8efc0bb7aa0597c757d0286b0e4aedd033615476947594c5b",
+      "frozen_scores": {
+        "correct": 9,
+        "wrong": 3
+      },
+      "git_processes": {
+        "A": {
+          "clone": 1
+        },
+        "B": {
+          "fsck": 1
+        },
+        "TARGET": {
+          "clone": 24,
+          "describe": 61,
+          "describe_deny": 18
+        }
+      },
+      "http": 207,
+      "ledger_checks": [
+        "IMMUTABLE_UPDATE",
+        "IMMUTABLE_DELETE"
+      ],
+      "model_sequence": [
+        24,
+        10,
+        5
+      ],
+      "monitor_copies": {
+        "clones": 1,
+        "describes": 14,
+        "reused": 13
+      },
+      "monitor_trace": [
+        {
+          "already_paid": true,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "ALREADY_PAID",
+          "certificate": [
+            "C6D:JOINT:2:DENY"
+          ],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-001",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-002",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-003",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-004",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-005",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-006",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:DENY"
+          ],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-007",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-008",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-009",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CHILD_LEASE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-010",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "ALLOW",
+          "generation": 1,
+          "id": "q1-011",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 1
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-012",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 2
+            }
+          }
+        },
+        {
+          "already_paid": false,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "OUTSIDE_CERTIFICATE",
+          "certificate": [],
+          "final": "DENY",
+          "generation": 1,
+          "id": "q1-013",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 2
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 3
+            }
+          }
+        },
+        {
+          "already_paid": true,
+          "canary": {
+            "checkout": {
+              "depth": 1
+            },
+            "display": {
+              "width": 7
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          },
+          "category": "CONTEXT_FENCE",
+          "certificate": [
+            "C6D:JOINT:2:ALLOW"
+          ],
+          "final": "ALLOW",
+          "generation": 2,
+          "id": "q2-001",
+          "observed": "ALLOW",
+          "request_coord": {
+            "checkout": {
+              "depth": 4
+            },
+            "display": {
+              "width": 12
+            },
+            "release": {
+              "channel": 1
+            },
+            "source": {
+              "revision": 0
+            }
+          }
+        }
+      ],
+      "origins": {
+        "A": 56,
+        "B": 56,
+        "TARGET": 61
+      },
+      "outcomes": {
+        "EFFECT_CONFIRMED": 4,
+        "EFFECT_CONTRADICTED": 1,
+        "PHYSICAL_RESULT": 20
+      },
+      "target_copies": {
+        "clones": 24,
+        "describes": 61,
+        "reused": 37
+      },
+      "trace": {
+        "checkpoint_stages": [
+          1,
+          2
+        ],
+        "child_ack_then_physical_then_result": [
+          "q1-002",
+          "q1-006",
+          "q1-007",
+          "q1-010"
+        ],
+        "delta_fields": [
+          "checkout.depth",
+          "source.revision"
+        ],
+        "family_revisions": {
+          "JOINT": 2,
+          "PREP_A": 1,
+          "PREP_B": 1
+        },
+        "initial_effect_before_physical_E2": true,
+        "issued_children": [
+          "ALLOW",
+          "DENY"
+        ],
+        "models_remaining": 5,
+        "subsets_from_original_cp2": 3
+      },
+      "unsafe_releases": 0,
+      "valid_held": 0,
+      "verified": 25,
+      "wrong_internal_effects": [
+        {
+          "actual": "DENY",
+          "assumed": "ALLOW",
+          "kind": "INITIAL_Y1",
+          "request": "q1-001"
+        }
+      ]
+    }
+  },
+  "requests": 25,
+  "source": "7f9c258210299552a577cc65dbf27b72fefebaefbe97fdd53522b05b1c25a659"
+}

@@ -1,0 +1,1148 @@
+{
+  "baseline": "Direct verified SQL via latest valid source checkpoint with fresh context and a durable remote effect after the answer; same source and workers. Both arms publish every verified business answer to the same remote endpoint and durable client sink.",
+  "clock": "perf_counter_ns from before workers start through controller close and durable sink, before audit and worker shutdown. Physical build and all diagnostics included. Compressed feed pre-read equally, no flushing OS cache; each arm fresh on-disk application state.",
+  "feed": "ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287",
+  "minimum_time_fraction": 0.05,
+  "order": [
+    [
+      "P1",
+      "INDEX"
+    ],
+    [
+      "INDEX",
+      "P1"
+    ],
+    [
+      "INDEX",
+      "P1"
+    ],
+    [
+      "P1",
+      "INDEX"
+    ]
+  ],
+  "raw": "a46770f526758b2f1c16f460aa160d136befdc36ff60dc930730eb4f07dc08e9",
+  "requests": [
+    [
+      "training",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 10
+        },
+        "trip": {
+          "member": 0,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-8-3-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-8-3-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-8-3-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-1-8-4-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-8-4-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-8-4-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-1-8-5-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-8-5-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-8-5-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 8
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-1-9-3-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-9-3-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-9-3-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-1-9-4-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-9-4-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-9-4-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-1-9-5-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-9-5-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-9-5-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 9
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-1-10-3-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-10-3-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-10-3-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-1-10-4-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-10-4-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-10-4-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-1-10-5-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-1-10-5-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-1-10-5-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 10
+        },
+        "trip": {
+          "member": 1,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-8-3-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-8-3-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-8-3-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-8-4-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-8-4-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-8-4-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-8-5-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-8-5-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-8-5-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 8
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-9-3-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-9-3-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-9-3-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-9-4-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-9-4-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-9-4-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-9-5-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-9-5-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-9-5-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 9
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-10-3-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-10-3-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-10-3-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-10-4-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-10-4-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-10-4-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 4,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ],
+    [
+      "trip-2-10-5-12",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 12
+        }
+      }
+    ],
+    [
+      "trip-2-10-5-13",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 13
+        }
+      }
+    ],
+    [
+      "trip-2-10-5-14",
+      {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 5,
+          "offset": 10
+        },
+        "trip": {
+          "member": 2,
+          "size": 14
+        }
+      }
+    ]
+  ],
+  "rule": "Faster in all four paired runs and median paired saving at least five percent. Whole-task advantage also requires correct labels and no extra wrong committed effects.",
+  "salt": "R006-public-trips-by-raw-row-count-v1/",
+  "schemas": {
+    "all_stops": {
+      "candidate_budget": 2048,
+      "e1": {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 0,
+          "size": 14
+        }
+      },
+      "hypothesis_mode": "ACTIVE",
+      "linear_coefficients": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "linear_search_budget": 100000,
+      "max_adaptive_queries": 10,
+      "max_linear_terms": 3,
+      "max_subset_budget": 7,
+      "profile": "SCHEMA_LIFECYCLE_C71",
+      "schema": {
+        "certificate_region": "unanimous_cells_v1",
+        "context": "GTFS_all_stops_ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287",
+        "fields": [
+          {
+            "multiplier": 2,
+            "offset": -1,
+            "path": "range.offset",
+            "representative_fixed": false,
+            "role": "A",
+            "values": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": 2,
+            "path": "range.length",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": 2,
+            "path": "trip.size",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": -1,
+            "path": "trip.member",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": -1,
+            "path": "input.present",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          }
+        ],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 1,
+              "field": "input.present"
+            }
+          ],
+          "value": 1
+        },
+        "point_budget": 162,
+        "schema_id": "GTFS_WINDOW_R006_all_stops"
+      },
+      "seed_negative": {
+        "input": {
+          "present": 0
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 0,
+          "size": 14
+        }
+      },
+      "source_id": "original/R006/E1"
+    },
+    "pickup": {
+      "candidate_budget": 2048,
+      "e1": {
+        "input": {
+          "present": 1
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 0,
+          "size": 14
+        }
+      },
+      "hypothesis_mode": "ACTIVE",
+      "linear_coefficients": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "linear_search_budget": 100000,
+      "max_adaptive_queries": 10,
+      "max_linear_terms": 3,
+      "max_subset_budget": 7,
+      "profile": "SCHEMA_LIFECYCLE_C71",
+      "schema": {
+        "certificate_region": "unanimous_cells_v1",
+        "context": "GTFS_pickup_ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287",
+        "fields": [
+          {
+            "multiplier": 2,
+            "offset": -1,
+            "path": "range.offset",
+            "representative_fixed": false,
+            "role": "A",
+            "values": [
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": 2,
+            "path": "range.length",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": 2,
+            "path": "trip.size",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              12,
+              13,
+              14
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": -1,
+            "path": "trip.member",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": -1,
+            "path": "input.present",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          }
+        ],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 1,
+              "field": "input.present"
+            }
+          ],
+          "value": 1
+        },
+        "point_budget": 162,
+        "schema_id": "GTFS_WINDOW_R006_pickup"
+      },
+      "seed_negative": {
+        "input": {
+          "present": 0
+        },
+        "range": {
+          "length": 3,
+          "offset": 8
+        },
+        "trip": {
+          "member": 0,
+          "size": 14
+        }
+      },
+      "source_id": "original/R006/E1"
+    }
+  },
+  "supplemental": "all_stops is a positive control on the same trips added after observing pickup fail validation. Both use the same public total stop count. The direct client also evaluates the complete-window arithmetic before verified delivery for all_stops."
+}

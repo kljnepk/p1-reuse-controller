@@ -1,0 +1,120 @@
+{
+  "file_regression_cases": 8,
+  "independent_preparation_domains": [
+    "PREP_A",
+    "PREP_B"
+  ],
+  "legacy_parser_panels": 2,
+  "primary": {
+    "before": 6,
+    "correct_before": 6,
+    "correct_final": 48,
+    "direct": 48,
+    "normalised": 17,
+    "normalised_errors": 0,
+    "omitted": 4,
+    "physical_target": 140,
+    "postchecked": 2,
+    "requests": 48,
+    "training_target": 52,
+    "wrong_after_repair": 0,
+    "wrong_initial": 2
+  },
+  "prior_parser_profiles": 3,
+  "profiles": {
+    "blad": {
+      "before": 3,
+      "correct_before": 3,
+      "correct_final": 27,
+      "direct": 27,
+      "normalised": 10,
+      "normalised_errors": 0,
+      "omitted": 2,
+      "physical_target": 80,
+      "postchecked": 1,
+      "requests": 27,
+      "training_target": 30,
+      "wrong_after_repair": 0,
+      "wrong_initial": 1
+    },
+    "liczba": {
+      "before": 3,
+      "correct_before": 3,
+      "correct_final": 21,
+      "direct": 21,
+      "normalised": 7,
+      "normalised_errors": 0,
+      "omitted": 2,
+      "physical_target": 60,
+      "postchecked": 1,
+      "requests": 21,
+      "training_target": 22,
+      "wrong_after_repair": 0,
+      "wrong_initial": 1
+    },
+    "wyjatek": {
+      "before": 1,
+      "correct_before": 0,
+      "correct_final": 21,
+      "direct": 21,
+      "normalised": 7,
+      "normalised_errors": 3,
+      "omitted": 0,
+      "physical_target": 43,
+      "postchecked": 1,
+      "requests": 21,
+      "training_target": 22,
+      "wrong_after_repair": 1,
+      "wrong_initial": 1
+    },
+    "wyjatek_kazdy": {
+      "before": 2,
+      "correct_before": 1,
+      "correct_final": 21,
+      "direct": 21,
+      "normalised": 7,
+      "normalised_errors": 1,
+      "omitted": 0,
+      "physical_target": 49,
+      "postchecked": 2,
+      "requests": 21,
+      "training_target": 22,
+      "wrong_after_repair": 1,
+      "wrong_initial": 1
+    },
+    "wyjatek_pominiety": {
+      "before": 3,
+      "correct_before": 2,
+      "correct_final": 20,
+      "direct": 21,
+      "normalised": 7,
+      "normalised_errors": 1,
+      "omitted": 2,
+      "physical_target": 60,
+      "postchecked": 1,
+      "requests": 21,
+      "training_target": 22,
+      "wrong_after_repair": 1,
+      "wrong_initial": 1
+    },
+    "wyjatek_przed_wydaniem": {
+      "before": 0,
+      "correct_before": 0,
+      "correct_final": 21,
+      "direct": 21,
+      "normalised": 7,
+      "normalised_errors": 1,
+      "omitted": 0,
+      "physical_target": 49,
+      "postchecked": 0,
+      "requests": 21,
+      "training_target": 22,
+      "wrong_after_repair": 0,
+      "wrong_initial": 1
+    }
+  },
+  "real_sigkills": 10,
+  "target_class_domains": [
+    "JOINT"
+  ]
+}

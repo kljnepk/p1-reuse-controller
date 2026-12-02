@@ -1,0 +1,10 @@
+{
+  "stage": "DEVELOPMENT_QA_BEFORE_FINAL_PACKAGE",
+  "selftest": "24 checks PASS, no HTTP",
+  "one_optimised_cold_MESH_1": "PASS independent core, certificate and semantic audit",
+  "semantic_binding_to_native_R063A_and_R062A": "PASS",
+  "state_read_MESH_1": {"calls":192,"sql_reads":192,"json_decodes":10,"cache_hits":182},
+  "native_iMac_R064A": "NOT_RUN",
+  "full_final_archive_install_test": "reported separately after archive creation",
+  "benefit_or_novelty_claim": "NONE"
+}

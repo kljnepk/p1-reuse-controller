@@ -1,0 +1,91 @@
+{
+  "id": "R064A_P1_STATE_READ_OPT_20261020_R001",
+  "purpose": "One state-scalar read optimisation, preserved complete P1 semantics",
+  "scope": "Engineering pilot, not patent novelty or full P1 superiority",
+  "previous_r063a_sha256": "a6260bd53a50769da7a09a553a488bbef2ab0167a171dbec7b897c26a6be7a18",
+  "r062a_sha256": "c27749f60917f46a9c44e21880e5d8e31f62b5169b4f598f7fd8782ac2a36e8b",
+  "plan": [
+    {
+      "task": 0,
+      "block": 1,
+      "version": "BASE"
+    },
+    {
+      "task": 0,
+      "block": 1,
+      "version": "OPT"
+    },
+    {
+      "task": 1,
+      "block": 1,
+      "version": "OPT"
+    },
+    {
+      "task": 1,
+      "block": 1,
+      "version": "BASE"
+    },
+    {
+      "task": 0,
+      "block": 2,
+      "version": "OPT"
+    },
+    {
+      "task": 0,
+      "block": 2,
+      "version": "BASE"
+    },
+    {
+      "task": 1,
+      "block": 2,
+      "version": "BASE"
+    },
+    {
+      "task": 1,
+      "block": 2,
+      "version": "OPT"
+    }
+  ],
+  "cold_processes": 8,
+  "sources_per_arm": 2,
+  "requests_per_arm": 192,
+  "optimisation": "Fresh SQL full-row read, cached immutable state only on exact complete text equality",
+  "unchanged": [
+    "workload",
+    "source executions",
+    "hypotheses",
+    "probe selection",
+    "HTTP requests/results",
+    "checkpoints",
+    "validation",
+    "audit policy",
+    "class writes",
+    "DB durability"
+  ],
+  "base": "unmodified frozen RUN_R062A P1_SINGLE",
+  "paired_comparison": "unprofiled whole task with same evidence logging",
+  "numerical_gate": {
+    "each_pair_opt_over_base_max": 0.9,
+    "all_four_required": true
+  },
+  "normal_negative": "NO_CONSISTENT_TEN_PERCENT_GAIN_VS_SAME_P1",
+  "qualification": "complete independent semantic/certificate audits, no delivered errors; provisional errors retained",
+  "cache_limits": {
+    "entries": 8,
+    "text_characters": 8000000
+  },
+  "resources": {
+    "selftest_seconds": 45,
+    "arm_seconds": 150,
+    "runner_seconds": 900,
+    "audit_seconds": 240,
+    "http_per_arm": 1600,
+    "required_free_bytes": 1500000000
+  },
+  "predicted_http": 6720,
+  "predicted_origin": 968,
+  "novelty": "NOT_CLAIMED_STANDARD_ENGINEERING",
+  "development": true,
+  "independent_population_validation": false,
+  "historical_results": "UNCHANGED"
+}

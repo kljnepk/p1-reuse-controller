@@ -1,0 +1,11 @@
+{
+  "id":"C6N_R001",
+  "source_scope":"technical AS_FILED mapping; not legal opinion",
+  "strengthened":"service lifetime and evidence generation continuity after replacing physical origins; fresh E1/E2 + independent certificates before new Ychild reuse",
+  "inherited":"C6M physical E1/E2, delta subset probes, causal H repair, finite language extension, persistent ACK, empty H fail-closed",
+  "claims_1a_1i":"inherited from C6M; explicit new epoch fence, requalification and distinct new source anchors",
+  "claims_2_3":"frozen CP1/CP2/CP3 qualifications in parent; no new arbitrary CP synthesis",
+  "claims_4_7":"new independent revalidation for GRAPH+SQL after service resets; JOIN stays paid-only when grammar exhausted",
+  "claims_8_15":"one durable ledger snapshot with two separate fresh service generations, immutable historical ACK, new source-revision-scoped certificates",
+  "limits":["clean-service-restart only", "one trusted host", "known graph/sql certifier", "not exhaustive version/context matrix", "JOIN not recovered from empty H", "not full P1"]
+}

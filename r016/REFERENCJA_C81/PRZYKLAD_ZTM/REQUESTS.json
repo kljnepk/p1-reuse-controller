@@ -1,0 +1,1784 @@
+[
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-001",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-002",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-003",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-004",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-005",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-006",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-007",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-008",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-009",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-010",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-011",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-012",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-013",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-014",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-015",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-016",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-017",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-018",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-019",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-020",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-021",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-022",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-023",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-024",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-025",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-026",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-027",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-028",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-029",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-030",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-031",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-032",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-033",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-034",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-035",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-036",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-037",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-038",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-039",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-040",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-041",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-042",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-043",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-044",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q1-045",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-046",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-047",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-048",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-049",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-050",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q1-051",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q1-052",
+    "version": 1
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-001",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-002",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-003",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-004",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-005",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-006",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-007",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-008",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-009",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-010",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-011",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-012",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-013",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-014",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-015",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-016",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-017",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-018",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-019",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-020",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-021",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-022",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-023",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-024",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-025",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-026",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-027",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-028",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-029",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-030",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-031",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-032",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-033",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-034",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-035",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-036",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-037",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-038",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-039",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 2
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-040",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-041",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-042",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -4
+      },
+      "transfer": {
+        "minutes": 2
+      }
+    },
+    "id": "q2-043",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": -2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-044",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-045",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 0
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 2
+      },
+      "transfer": {
+        "minutes": 8
+      }
+    },
+    "id": "q2-046",
+    "version": 2
+  },
+  {
+    "coord": {
+      "access": {
+        "minutes": 4
+      },
+      "journey": {
+        "changes": 1
+      },
+      "passenger": {
+        "ready": 0
+      },
+      "transfer": {
+        "minutes": 4
+      }
+    },
+    "id": "q2-047",
+    "version": 2
+  }
+]

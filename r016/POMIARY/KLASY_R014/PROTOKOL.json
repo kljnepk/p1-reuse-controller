@@ -1,0 +1,76 @@
+{
+  "acceptance": [
+    "both independent classes have physically acquired source values and two validated child conditions after their own repair",
+    "snapshot the entire healthy family, class conditions, proofs, original and epochs before and after damage to the other family; compare bytes",
+    "true post-repair wrong delivery stays in history when checked after delivery; a pre-delivery physical check prevents that particular post-repair error",
+    "same active certificate and source for the healthy class following damage; actual remote delivery before the very first physical read of that argv",
+    "a new request on healthy class can complete while a real separate client has the damaged class paused",
+    "idempotent submission and conflicts across classes, recover publication after process death, refusal of cross-class receipt or lease, shared physical generation change",
+    "replay predecessor acceptance and explicitly link 1a–i/2–15 to current physical or archival evidence, report any gap honestly"
+  ],
+  "basis": "AS_FILED 1h, 6 and 1a–i, 2–15 in the same release",
+  "before": {
+    "mode": "before",
+    "same_inputs_as": "ordinary"
+  },
+  "metrics": "independent reference CPython per client request, downstream typed values, final replies, all actual TARGET origins incl diagnosis and monitoring; no advantage threshold or search over winners",
+  "mirror_held": {
+    "classes": [
+      "long",
+      "short"
+    ],
+    "damaged": "short",
+    "exception": "67.000",
+    "first_values": [
+      60,
+      67
+    ],
+    "held_zeros": [
+      2,
+      3,
+      4
+    ],
+    "magnitudes": [
+      60,
+      63,
+      67
+    ],
+    "scope_field": "cli.alias",
+    "train": -63,
+    "zeros": [
+      1,
+      5
+    ]
+  },
+  "ordinary": {
+    "classes": [
+      "long",
+      "short"
+    ],
+    "damaged": "long",
+    "exception": "40.000",
+    "first_values": [
+      40,
+      47
+    ],
+    "held_zeros": [
+      2,
+      3,
+      4
+    ],
+    "magnitudes": [
+      40,
+      43,
+      47
+    ],
+    "scope_field": "cli.alias",
+    "train": -43,
+    "zeros": [
+      1,
+      5
+    ]
+  },
+  "parent_package_sha256": "55fb340b9b78bd1038782fbe442e36f4b6a151333b41eb17bfb5d08fa6dc5393",
+  "physical": "one actual parser application, one TARGET process, one port, epoch and SQLite origin/effect ledger for all classes; one shared upstream A and B; one public controller mailbox. Scope is determined from the incoming real CLI alias before reading its answer. Local learning, source checkpoints, revisions and evidence belong to the affected scope.",
+  "release": "P1_KLASY_R014"
+}

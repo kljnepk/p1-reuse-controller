@@ -1,0 +1,10 @@
+{
+ "parent_id":"P1_R070C6D_C6C_SQL_WORKFLOW_TRANSFER_R001_20261031",
+ "parent_sha256":"17360d2f6b34a94751054894db30610e6aa4f0f331cad4fba1637c3fbadb80a7",
+ "parent_manifest_entries":347,
+ "parent_source_files":206,
+ "no_parent_reexecution":true,
+ "separate_runtime_sources": ["SERVICE_C5H.py", "SERVICE_SQL_C6C.py", "native_src", "INPUTS/PROTOCOL_M3B.json"],
+ "new_shared_kernel":"KERNEL_C6D.py",
+ "replay_model":"fresh two-origin physical runs, parent code byte identical"
+}

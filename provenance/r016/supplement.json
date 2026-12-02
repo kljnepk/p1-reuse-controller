@@ -1,0 +1,52 @@
+{
+  "reproduction/r017/audyt.py": {
+    "archive": "P1_R017_AUDYT_1-15.pyz",
+    "member": "audyt.py",
+    "sha256": "ed6c7d2cb0d74dfc5ab955c87739262ef13d41aae699063bfedbfc06f2a7b2ee"
+  },
+  "reproduction/r017/proby.py": {
+    "archive": "P1_R017_AUDYT_1-15.pyz",
+    "member": "proby.py",
+    "sha256": "c4ceda8de7b0a0776eed18428eb1f0c2c0133592bec037f9186b5181367d6290"
+  },
+  "reproduction/r017/raport.py": {
+    "archive": "P1_R017_AUDYT_1-15.pyz",
+    "member": "raport.py",
+    "sha256": "3b2053ea25fd9147cd1814d4c52020d52db3cd20aa30e5ef2d482e5ad1b2c620"
+  },
+  "reproduction/r017/sciezka.py": {
+    "archive": "P1_R017_AUDYT_1-15.pyz",
+    "member": "sciezka.py",
+    "sha256": "038061bb623474bd1f2f5a15c1d4dd9e817e6101d07058e73f197dd1dc3fe093"
+  },
+  "reproduction/r018/niedostepnosc.py": {
+    "archive": "P1_R018_DIAGNOZA.pyz",
+    "member": "niedostepnosc.py",
+    "sha256": "29fdc632a4feaedc9ac4b7fd75ae979b173e394945056c38a4c86ead530d2702"
+  },
+  "reproduction/r018/odbior.py": {
+    "archive": "P1_R018_DIAGNOZA.pyz",
+    "member": "odbior.py",
+    "sha256": "8714f51f150cd7f787b65c21db7c68383f87a78b7b92108f5ff818cf6af52491"
+  },
+  "reproduction/r018/polityka.py": {
+    "archive": "P1_R018_DIAGNOZA.pyz",
+    "member": "polityka.py",
+    "sha256": "1e482fd40b637f2f5170554e46df487aa7c37f405818436ac421241a4d3fcb32"
+  },
+  "reproduction/r018/raport.py": {
+    "archive": "P1_R018_DIAGNOZA.pyz",
+    "member": "raport.py",
+    "sha256": "0d0ad7dce7f11889be7d4b1fe40649c50c1f1869cedc09b6772b6e3daeb29af4"
+  },
+  "reproduction/r018/sql_node.py": {
+    "archive": "P1_R018_DIAGNOZA.pyz",
+    "member": "sql_node.py",
+    "sha256": "6a374badf58c914959465d915e803c823142bb7157fe4398adfad8b5cb8c6ad5"
+  },
+  "reproduction/r018/sql_trial.py": {
+    "archive": "P1_R018_DIAGNOZA.pyz",
+    "member": "sql_trial.py",
+    "sha256": "9bb3d8e2813e1f57344787f0e3e018e2bddd39a38e332ace922185e09dda7c7b"
+  }
+}

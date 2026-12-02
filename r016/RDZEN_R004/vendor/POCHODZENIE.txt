@@ -1,0 +1,6 @@
+argparse_cpython.py
+Bajtowa kopia argparse.py z biblioteki standardowej lokalnej dystrybucji CPython 3.12.14.
+SHA-256 7cc582dcb3b76e2c957f78a3f74e9809d6c311d6aab7bcaa2c9954d0cbff5f30
+Identyfikator obiektu Git obliczony z zawartości 2a8b501a44e8553bce8e0ef0d0112f1a589482d5.
+Autor wymieniony w źródle Steven J. Bethard. Upstream https://github.com/python/cpython
+Wraz z modułem dołączono LICENSE.txt dystrybucji CPython oraz tekst Apache License 2.0.

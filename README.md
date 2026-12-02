@@ -1,5 +1,23 @@
 # P1 Reuse Controller
 
+This repository contains the original `p1` demonstrator and the full R016 controller. Start with the guide for the line you intend to run. The two SQL experiments use different controllers, protocols and cost accounting.
+
+| Implementation | Entry point | Start here |
+| --- | --- | --- |
+| Full R016 research implementation | `r016/KOD/CONTROLLER_C81.py` | [Install, submit a request and reproduce the experiments](docs/r016/guide.md) |
+| Compact demonstrator v0.1.0 | `python3 -m p1 checkout` | [Demonstrator method and reference experiments](docs/method.md) |
+
+From a clean checkout, the full implementation can be verified and run with CPython 3.10 or later on Linux or macOS. Use a new work directory outside the checkout for each run.
+
+```sh
+python3 -I -B -S reproduction/verify.py
+python3 -I -B -S reproduction/r016/quickstart.py --work ../p1-first-run --example
+```
+
+[Architecture and algorithm](docs/r016/architecture.md) · [Validation and limitations](docs/r016/validation.md) · [External components and data](THIRD_PARTY_NOTICES.md)
+
+## The original demonstrator
+
 P1 diagnoses incorrect cache reuse in multi-stage services. When an audit finds a wrong answer, P1 suspends the affected rule and tests replacements by varying selected inputs. If a read-only decision can be replayed from a checkpoint, these trials can skip the earlier service calls.
 
 In the checkout experiment, both replay strategies made 18 decision-service calls and produced identical inputs and results at that service. Resuming from the checkpoint avoided 54 upstream HTTP calls across those 18 trials. [Recorded measurements](examples/checkout.json)

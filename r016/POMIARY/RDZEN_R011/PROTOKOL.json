@@ -1,0 +1,87 @@
+{
+  "calibration_offsets": [
+    4,
+    6,
+    8,
+    10,
+    12
+  ],
+  "classical_control": "Before each direct INDEX request, use previously physically observed labels for that trip to constrain an integer eligible-stop count from 0 to raw trip size. Predict iff all remaining counts agree for offset+length; otherwise abstain. Domain knowledge is explicit. Score these predictions separately from physical commits. No hidden data, no future labels.",
+  "criterion": "Within a fixed public context and identical values of ALL other fields, physically validate all consensus cells on the five calibration offsets, plus fresh anchors for both labels. Allow an interior point only if the nearest lower and upper calibration positions were checked with the same label and all surviving models agree throughout this segment. No permission outside the outermost checked values or across a change of label, joint representative or context.",
+  "declared_cost": "All TARGET origins from initialization through physical end-of-request verification, A/B and HTTP counts reported separately. No time measurement. Final binary decisions tested against independent CSV reads, and remote early effects verified in wire order.",
+  "feed_sha256": "ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287",
+  "foreign": [
+    7,
+    4
+  ],
+  "foreign_member": 1,
+  "holdout_offsets": [
+    5,
+    7,
+    9,
+    11
+  ],
+  "independent_outcome": "For the 60 held-out interior windows across ranks 18,21,24, count actual child commits before any read of the exact point, correct and wrong, and physical fallbacks. Capability supported if at least one correct such commit and no wrong such commits in these cohorts. Whole-task advantage also requires no excess total wrong effects and fewer TARGET origins than the direct index. Keep initial errors and no-repair scenarios.",
+  "lengths": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "member": 2,
+  "methods": [
+    "R010",
+    "R011",
+    "INDEX"
+  ],
+  "negative": "One explicitly synthetic fixed worker exception: on all_stops suppress the first interior window (offset 5, length 2, size 14, member 2). Keep real data and independent oracle elsewhere. Report any wrong early commit, later handling and recovery separate from real GTFS results.",
+  "offsets": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "order": "training then offset ascending x length ascending then one foreign-trip control (7,4); one original E1 and one causal repair per fresh arm until a subsequent contradiction occurs",
+  "sampling": "R006 public rank by SHA256/SALT and size, two fixed identity fields trip.size and trip.member; member 2 at ranks 18,21,24. These three pickup courses constitute the primary test. All listed cases are retained.",
+  "scenarios": {
+    "odlozony_18": [
+      "pickup",
+      5
+    ],
+    "odlozony_21": [
+      "pickup",
+      6
+    ],
+    "odlozony_24": [
+      "pickup",
+      7
+    ],
+    "rozwojowy": [
+      "pickup",
+      0
+    ],
+    "wszystkie_postoje": [
+      "all_stops",
+      5
+    ],
+    "wyjatek_kontrolny": [
+      "all_stops",
+      5
+    ]
+  },
+  "size": 14,
+  "source": [
+    4,
+    2
+  ],
+  "training": [
+    12,
+    6
+  ]
+}

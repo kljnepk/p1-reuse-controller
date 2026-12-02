@@ -1,0 +1,26 @@
+name: Verify R016 publication
+"on": [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  public-acceptance:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, python: "3.10.21", suite: all}
+          - {os: macos-15, python: "3.12.16", suite: all}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Check release integrity
+        run: python -I -B -S reproduction/verify.py
+      - name: Exercise all public experiments
+        run: python -I -B -S reproduction/suite.py --suite ${{ matrix.suite }} --jobs 2 --work "$RUNNER_TEMP/p1-results"
+

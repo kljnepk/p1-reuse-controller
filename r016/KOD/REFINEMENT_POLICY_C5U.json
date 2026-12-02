@@ -1,0 +1,12 @@
+{
+  "id": "MIDPOINT_ONCE_AFTER_EMPTY_V1",
+  "operation": "INSERT_INTEGER_MIDPOINT_IN_EVERY_COMBINED_THRESHOLD_GAP",
+  "rounds": 1,
+  "max_hypotheses": 64,
+  "preserve_other_grammar_fields": true,
+  "keep_all_observations": true,
+  "require_two_fresh_validation_labels": ["ALLOW", "DENY"],
+  "require_independent_range_proofs": true,
+  "no_automatic_second_round": true,
+  "scope": "BOUNDED_PREDECLARED_LANGUAGE_REFINEMENT_NOT_OPEN_ENDED_SYNTHESIS"
+}

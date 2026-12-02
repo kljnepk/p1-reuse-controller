@@ -1,0 +1,16 @@
+{
+  "active_files": 655,
+  "environment": {
+    "arch": "x86_64",
+    "host": "Darwin",
+    "python": "3.10.11",
+    "sqlite": "3.40.1"
+  },
+  "manager": "P1_VERSIONED_HANDOFF_V1",
+  "native_sha256": "a981a503375e2d6201e36c83f41d960922ba6d0f7edd02a3d7d8971ccc76802c",
+  "package_sha256": "f7b9dd3f77d074bf8017506d3af6db40c04e30d174cd0eed28fc00fcb022e0ee",
+  "parent_package_sha256": "cd276dd0e0f4634ca08977a9f4f60bd20a7d46ee4165da681a3a95d90b5f0bb8",
+  "parent_release": "P1_RDZEN_R008",
+  "rank": 2026112110,
+  "release": "P1_RDZEN_R009"
+}

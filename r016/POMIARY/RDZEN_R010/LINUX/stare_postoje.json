@@ -1,0 +1,1633 @@
+{
+  "arms": {
+    "INDEX": {
+      "certificates": [],
+      "early": [],
+      "early_correct": 0,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "labels_sha256": "eb55b6353a38e8c83bca2a6d900ab3b3a11557adaf672d17d674082a3e3a2142",
+      "origins": {
+        "A": 2,
+        "B": 2,
+        "TARGET": 57
+      },
+      "outcomes": [
+        [
+          "training",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-3-12",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-3-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-3-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-4-12",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-4-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-4-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-5-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-5-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-8-5-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-3-12",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-3-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-3-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-4-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-4-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-4-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-5-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-5-13",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-9-5-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-3-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-3-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-3-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-4-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-4-13",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-4-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-5-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-5-13",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-1-10-5-14",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-3-12",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-3-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-3-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-4-12",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-4-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-4-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-5-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-5-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-8-5-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-3-12",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-3-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-3-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-4-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-4-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-4-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-5-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-5-13",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-9-5-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-3-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-3-13",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-3-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-4-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-4-13",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-4-14",
+          "ALLOW",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-5-12",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-5-13",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "trip-2-10-5-14",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ]
+      ],
+      "repairs": [],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 55,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1
+      },
+      "verified": 55,
+      "wire": {
+        "A": {
+          "/origin": 2,
+          "/status": 110
+        },
+        "B": {
+          "/origin": 2,
+          "/status": 110
+        },
+        "TARGET": {
+          "/commit": 55,
+          "/origin": 57
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [],
+      "wrong_initial": 0
+    },
+    "R009": {
+      "certificates": [
+        {
+          "cells": 51,
+          "label": "ALLOW",
+          "revision": 2,
+          "scope": null
+        },
+        {
+          "cells": 30,
+          "label": "DENY",
+          "revision": 2,
+          "scope": null
+        }
+      ],
+      "early": [
+        [
+          "trip-1-8-3-12",
+          "ALLOW",
+          "ALLOW",
+          50,
+          51
+        ],
+        [
+          "trip-1-8-3-13",
+          "ALLOW",
+          "ALLOW",
+          54,
+          55
+        ],
+        [
+          "trip-1-8-3-14",
+          "ALLOW",
+          "ALLOW",
+          58,
+          59
+        ],
+        [
+          "trip-1-8-4-12",
+          "ALLOW",
+          "ALLOW",
+          62,
+          63
+        ],
+        [
+          "trip-1-8-4-13",
+          "ALLOW",
+          "ALLOW",
+          66,
+          67
+        ],
+        [
+          "trip-1-8-4-14",
+          "ALLOW",
+          "ALLOW",
+          70,
+          71
+        ],
+        [
+          "trip-1-8-5-12",
+          "DENY",
+          "DENY",
+          74,
+          75
+        ],
+        [
+          "trip-1-8-5-13",
+          "ALLOW",
+          "ALLOW",
+          78,
+          79
+        ],
+        [
+          "trip-1-8-5-14",
+          "ALLOW",
+          "ALLOW",
+          82,
+          83
+        ],
+        [
+          "trip-1-9-3-12",
+          "ALLOW",
+          "ALLOW",
+          86,
+          87
+        ],
+        [
+          "trip-1-9-3-13",
+          "ALLOW",
+          "ALLOW",
+          90,
+          91
+        ],
+        [
+          "trip-1-9-3-14",
+          "ALLOW",
+          "ALLOW",
+          94,
+          95
+        ],
+        [
+          "trip-1-9-4-12",
+          "DENY",
+          "DENY",
+          98,
+          99
+        ],
+        [
+          "trip-1-9-4-13",
+          "ALLOW",
+          "ALLOW",
+          102,
+          103
+        ],
+        [
+          "trip-1-9-4-14",
+          "ALLOW",
+          "ALLOW",
+          106,
+          107
+        ],
+        [
+          "trip-1-9-5-12",
+          "DENY",
+          "DENY",
+          110,
+          111
+        ],
+        [
+          "trip-1-9-5-13",
+          "DENY",
+          "DENY",
+          114,
+          115
+        ],
+        [
+          "trip-1-9-5-14",
+          "ALLOW",
+          "ALLOW",
+          118,
+          119
+        ],
+        [
+          "trip-1-10-3-12",
+          "DENY",
+          "DENY",
+          122,
+          123
+        ],
+        [
+          "trip-1-10-3-13",
+          "ALLOW",
+          "ALLOW",
+          126,
+          127
+        ],
+        [
+          "trip-1-10-3-14",
+          "ALLOW",
+          "ALLOW",
+          130,
+          131
+        ],
+        [
+          "trip-1-10-4-12",
+          "DENY",
+          "DENY",
+          134,
+          135
+        ],
+        [
+          "trip-1-10-4-13",
+          "DENY",
+          "DENY",
+          138,
+          139
+        ],
+        [
+          "trip-1-10-4-14",
+          "ALLOW",
+          "ALLOW",
+          142,
+          143
+        ],
+        [
+          "trip-1-10-5-12",
+          "DENY",
+          "DENY",
+          146,
+          147
+        ],
+        [
+          "trip-1-10-5-13",
+          "DENY",
+          "DENY",
+          150,
+          151
+        ],
+        [
+          "trip-1-10-5-14",
+          "DENY",
+          "DENY",
+          154,
+          155
+        ],
+        [
+          "trip-2-8-3-12",
+          "ALLOW",
+          "ALLOW",
+          158,
+          159
+        ],
+        [
+          "trip-2-8-3-13",
+          "ALLOW",
+          "ALLOW",
+          162,
+          163
+        ],
+        [
+          "trip-2-8-3-14",
+          "ALLOW",
+          "ALLOW",
+          166,
+          167
+        ],
+        [
+          "trip-2-8-4-12",
+          "ALLOW",
+          "ALLOW",
+          170,
+          171
+        ],
+        [
+          "trip-2-8-4-13",
+          "ALLOW",
+          "ALLOW",
+          174,
+          175
+        ],
+        [
+          "trip-2-8-4-14",
+          "ALLOW",
+          "ALLOW",
+          178,
+          179
+        ],
+        [
+          "trip-2-8-5-12",
+          "DENY",
+          "DENY",
+          182,
+          183
+        ],
+        [
+          "trip-2-8-5-13",
+          "ALLOW",
+          "ALLOW",
+          186,
+          187
+        ],
+        [
+          "trip-2-8-5-14",
+          "ALLOW",
+          "ALLOW",
+          190,
+          191
+        ],
+        [
+          "trip-2-9-3-12",
+          "ALLOW",
+          "ALLOW",
+          194,
+          195
+        ],
+        [
+          "trip-2-9-3-13",
+          "ALLOW",
+          "ALLOW",
+          198,
+          199
+        ],
+        [
+          "trip-2-9-3-14",
+          "ALLOW",
+          "ALLOW",
+          202,
+          203
+        ],
+        [
+          "trip-2-9-4-12",
+          "DENY",
+          "DENY",
+          206,
+          207
+        ],
+        [
+          "trip-2-9-4-13",
+          "ALLOW",
+          "ALLOW",
+          210,
+          211
+        ],
+        [
+          "trip-2-9-4-14",
+          "ALLOW",
+          "ALLOW",
+          214,
+          215
+        ],
+        [
+          "trip-2-9-5-12",
+          "DENY",
+          "DENY",
+          218,
+          219
+        ],
+        [
+          "trip-2-9-5-13",
+          "DENY",
+          "DENY",
+          222,
+          223
+        ],
+        [
+          "trip-2-9-5-14",
+          "ALLOW",
+          "ALLOW",
+          226,
+          227
+        ],
+        [
+          "trip-2-10-3-12",
+          "DENY",
+          "DENY",
+          230,
+          231
+        ],
+        [
+          "trip-2-10-3-13",
+          "ALLOW",
+          "ALLOW",
+          234,
+          235
+        ],
+        [
+          "trip-2-10-3-14",
+          "ALLOW",
+          "ALLOW",
+          238,
+          239
+        ],
+        [
+          "trip-2-10-4-12",
+          "DENY",
+          "DENY",
+          242,
+          243
+        ],
+        [
+          "trip-2-10-4-13",
+          "DENY",
+          "DENY",
+          246,
+          247
+        ],
+        [
+          "trip-2-10-4-14",
+          "ALLOW",
+          "ALLOW",
+          250,
+          251
+        ],
+        [
+          "trip-2-10-5-12",
+          "DENY",
+          "DENY",
+          254,
+          255
+        ],
+        [
+          "trip-2-10-5-13",
+          "DENY",
+          "DENY",
+          258,
+          259
+        ],
+        [
+          "trip-2-10-5-14",
+          "DENY",
+          "DENY",
+          262,
+          263
+        ]
+      ],
+      "early_correct": 54,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "labels_sha256": "eb55b6353a38e8c83bca2a6d900ab3b3a11557adaf672d17d674082a3e3a2142",
+      "origins": {
+        "A": 142,
+        "B": 142,
+        "TARGET": 152
+      },
+      "outcomes": [
+        [
+          "training",
+          "DENY",
+          "EFFECT_CONTRADICTED"
+        ],
+        [
+          "trip-1-8-3-12",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-8-3-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-8-3-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-8-4-12",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-8-4-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-8-4-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-8-5-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-8-5-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-8-5-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-3-12",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-3-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-3-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-4-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-4-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-4-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-5-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-5-13",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-9-5-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-3-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-3-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-3-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-4-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-4-13",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-4-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-5-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-5-13",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-1-10-5-14",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-3-12",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-3-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-3-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-4-12",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-4-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-4-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-5-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-5-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-8-5-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-3-12",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-3-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-3-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-4-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-4-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-4-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-5-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-5-13",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-9-5-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-3-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-3-13",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-3-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-4-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-4-13",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-4-14",
+          "ALLOW",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-5-12",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-5-13",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "trip-2-10-5-14",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ]
+      ],
+      "repairs": [
+        {
+          "anchors": {
+            "ALLOW": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 3,
+                "offset": 8
+              },
+              "trip": {
+                "member": 0,
+                "size": 12
+              }
+            },
+            "DENY": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 5,
+                "offset": 8
+              },
+              "trip": {
+                "member": 0,
+                "size": 12
+              }
+            }
+          },
+          "evidence_counts": [
+            8,
+            4,
+            2,
+            1
+          ],
+          "fields": [
+            "range.length",
+            "range.offset",
+            "trip.size"
+          ],
+          "grid": 27,
+          "grid_members": [
+            0
+          ],
+          "id": "REPAIR:1",
+          "misses": [],
+          "models": [
+            {
+              "g1": {
+                "terms": [
+                  {
+                    "coefficient": 1,
+                    "field": "input.present"
+                  }
+                ],
+                "value": 1
+              },
+              "kind": "RELATIONAL_LINEAR",
+              "op": "<=",
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "field": "range.length"
+                },
+                {
+                  "coefficient": 1,
+                  "field": "range.offset"
+                },
+                {
+                  "coefficient": -1,
+                  "field": "trip.size"
+                }
+              ],
+              "threshold": 0
+            }
+          ],
+          "reason": null,
+          "sides": [],
+          "stage": "DONE"
+        }
+      ],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 3,
+        "AFTER_DURABLE_EFFECT": 54,
+        "DELTA_SUBSET": 7,
+        "GUARD_CANARY": 55,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 1,
+        "PROSPECTIVE_GRID_VALIDATION": 27,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "verified": 55,
+      "wire": {
+        "A": {
+          "/origin": 142,
+          "/status": 23
+        },
+        "B": {
+          "/origin": 142,
+          "/status": 23
+        },
+        "TARGET": {
+          "/commit": 109,
+          "/origin": 152,
+          "/status": 3
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [
+        [
+          "training",
+          "INITIAL_Y1",
+          "ALLOW",
+          "DENY"
+        ]
+      ],
+      "wrong_initial": 1
+    },
+    "R010": {
+      "certificates": [
+        {
+          "cells": 17,
+          "label": "ALLOW",
+          "revision": 2,
+          "scope": {
+            "context": "GTFS_all_stops_ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287",
+            "contract": "R010_RELATION_AND_SCOPE_V1",
+            "fields": [
+              "trip.member",
+              "input.present"
+            ],
+            "representatives": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "cells": 10,
+          "label": "DENY",
+          "revision": 2,
+          "scope": {
+            "context": "GTFS_all_stops_ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287",
+            "contract": "R010_RELATION_AND_SCOPE_V1",
+            "fields": [
+              "trip.member",
+              "input.present"
+            ],
+            "representatives": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "early": [],
+      "early_correct": 0,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "labels_sha256": "eb55b6353a38e8c83bca2a6d900ab3b3a11557adaf672d17d674082a3e3a2142",
+      "origins": {
+        "A": 142,
+        "B": 142,
+        "TARGET": 152
+      },
+      "outcomes": [
+        [
+          "training",
+          "DENY",
+          "EFFECT_CONTRADICTED"
+        ],
+        [
+          "trip-1-8-3-12",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-8-3-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-8-3-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-8-4-12",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-8-4-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-8-4-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-8-5-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-8-5-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-8-5-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-3-12",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-3-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-3-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-4-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-4-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-4-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-5-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-5-13",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-9-5-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-3-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-3-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-3-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-4-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-4-13",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-4-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-5-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-5-13",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-1-10-5-14",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-3-12",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-3-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-3-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-4-12",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-4-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-4-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-5-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-5-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-8-5-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-3-12",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-3-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-3-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-4-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-4-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-4-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-5-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-5-13",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-9-5-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-3-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-3-13",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-3-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-4-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-4-13",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-4-14",
+          "ALLOW",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-5-12",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-5-13",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ],
+        [
+          "trip-2-10-5-14",
+          "DENY",
+          "PHYSICAL_RESULT"
+        ]
+      ],
+      "repairs": [
+        {
+          "anchors": {
+            "ALLOW": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 3,
+                "offset": 8
+              },
+              "trip": {
+                "member": 0,
+                "size": 12
+              }
+            },
+            "DENY": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 5,
+                "offset": 8
+              },
+              "trip": {
+                "member": 0,
+                "size": 12
+              }
+            }
+          },
+          "evidence_counts": [
+            8,
+            4,
+            2,
+            1
+          ],
+          "fields": [
+            "range.length",
+            "range.offset",
+            "trip.size"
+          ],
+          "grid": 27,
+          "grid_members": [
+            0
+          ],
+          "id": "REPAIR:1",
+          "misses": [],
+          "models": [
+            {
+              "g1": {
+                "terms": [
+                  {
+                    "coefficient": 1,
+                    "field": "input.present"
+                  }
+                ],
+                "value": 1
+              },
+              "kind": "RELATIONAL_LINEAR",
+              "op": "<=",
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "field": "range.length"
+                },
+                {
+                  "coefficient": 1,
+                  "field": "range.offset"
+                },
+                {
+                  "coefficient": -1,
+                  "field": "trip.size"
+                }
+              ],
+              "threshold": 0
+            }
+          ],
+          "reason": null,
+          "sides": [],
+          "stage": "DONE"
+        }
+      ],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 3,
+        "DELTA_SUBSET": 7,
+        "GUARD_CANARY": 55,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 55,
+        "PROSPECTIVE_GRID_VALIDATION": 27,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "verified": 55,
+      "wire": {
+        "A": {
+          "/origin": 142,
+          "/status": 23
+        },
+        "B": {
+          "/origin": 142,
+          "/status": 23
+        },
+        "TARGET": {
+          "/commit": 55,
+          "/origin": 152,
+          "/status": 3
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [
+        [
+          "training",
+          "INITIAL_Y1",
+          "ALLOW",
+          "DENY"
+        ]
+      ],
+      "wrong_initial": 1
+    }
+  },
+  "catalog": [
+    {
+      "eligible": 5,
+      "member": 0,
+      "size": 12,
+      "trip": "5_5037231^+"
+    },
+    {
+      "eligible": 9,
+      "member": 1,
+      "size": 12,
+      "trip": "1_4307515^Y+"
+    },
+    {
+      "eligible": 4,
+      "member": 2,
+      "size": 12,
+      "trip": "1_3824889^X+"
+    },
+    {
+      "eligible": 4,
+      "member": 0,
+      "size": 13,
+      "trip": "5_5039481^+"
+    },
+    {
+      "eligible": 10,
+      "member": 1,
+      "size": 13,
+      "trip": "5_3923952^Y"
+    },
+    {
+      "eligible": 4,
+      "member": 2,
+      "size": 13,
+      "trip": "4_5034001^+"
+    },
+    {
+      "eligible": 13,
+      "member": 0,
+      "size": 14,
+      "trip": "7_5025137^N+"
+    },
+    {
+      "eligible": 9,
+      "member": 1,
+      "size": 14,
+      "trip": "4_2557932^Y+"
+    },
+    {
+      "eligible": 13,
+      "member": 2,
+      "size": 14,
+      "trip": "3_5013905^N+"
+    }
+  ],
+  "profile": "stare_postoje",
+  "question": "all_stops",
+  "rank_group": [
+    1,
+    2,
+    3
+  ],
+  "requests": 55,
+  "source": "ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287"
+}

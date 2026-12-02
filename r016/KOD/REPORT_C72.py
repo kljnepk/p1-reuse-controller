@@ -1,0 +1,17 @@
+import argparse,json
+from pathlib import Path
+
+def report(work):
+ work=Path(work);r=json.loads((work/'AUDIT_RESULT_C72.json').read_text());t=r['totals'];lines=['P1 C72 — pełny koszt niezmienionego silnika C71','','WYNIK POMIARU; PASS audytu nie oznacza przewagi kosztowej.','Host: '+r['host']+'. Na iMacu pomiar czasu powstaje ponownie.','495 odziedziczonych plików pozostaje bez zmian. Cztery wygenerowane zadania, po 24 żądania, cztery warianty.','Nie jest to prywatny benchmark zewnętrzny ani dowód uniwersalnej poprawności.','']
+ for a in ('P1','P1_RESTRICTED','FULL','EXACT'):
+  v=t[a];lines.append(a+': ukończone '+str(v['completed'])+'/'+str(v['requested'])+', błędne końcowe etykiety '+str(v['wrong_returned_labels'])+', wykonania TARGET '+str(v['target_origins'])+', wszystkie HTTP '+str(v['all_http_calls'])+', czas '+str(round(v['total_wall_seconds'],2))+' s, CPU procesów potomnych '+str(round(v['total_children_cpu_seconds'],2))+' s.')
+ if t['P1']['completed']==t['FULL']['completed']==96:
+  lines+=['','Stosunek liczby wykonań TARGET P1/FULL: '+str(round(t['P1']['target_origins']/t['FULL']['target_origins'],3))+'. Wartość powyżej 1 oznacza większy koszt P1.']
+ else:lines+=['','Co najmniej jeden wariant nie ukończył pełnego strumienia. Niższa suma kosztów nie uprawnia wtedy do twierdzenia o oszczędności.']
+ lines+=['','Co dokładnie mierzymy:','- Koszt obejmuje źródło E1, diagnozę podzbiorów, generowanie i walidację hipotez, kontrole, sprawdzanie po skutku oraz wykonania zastępcze.','- Wszystkie HTTP obejmują także kontrole wersji, ponowienia i commit. Liczba TARGET nie obejmuje wywołań status.','- FULL oblicza etykietę fizycznie. EXACT używa jedynie dokładnych powtórzeń, związanych z wersją i kontekstem usług.','- Te proste porównania nie realizują trwałego protokołu skutków P1. Nie twierdzimy, że są pełnym zamiennikiem P1.','- P1_RESTRICTED to ten sam silnik z maksymalnie jednym składnikiem hipotezy; szybszy fallback nie dowodzi zbędności mechanizmu relacyjnego.','- Czas obejmuje uruchamianie procesów; usługi wykonują proste działania arytmetyczne. To lokalny pomiar diagnostyczny.','- Limit pojedynczego procesu klienta wynosi 180 s. Przekroczenie jest raportowanym nieukończeniem, nie znika z wyników.','','Skutki historyczne:']
+ for a in ('P1','P1_RESTRICTED'):
+  v=t[a];lines.append(a+': błędne początkowe użycia E1 '+str(v['initial_wrong_effects'])+'/'+str(v['initial_committed_effects'])+'; błędne późniejsze skutki '+str(v['later_wrong_effects'])+'/'+str(v['later_committed_effects'])+'; późne błędy wykryte '+str(v['late_errors_detected'])+'.')
+ lines+=['Początkowy kontrprzykład E2 jest celowo wywołany. Historyczne skutki są policzone, nawet gdy końcowa odpowiedź zostaje poprawiona.','','Co dalej:','1. Na podstawie tego zamrożonego pomiaru poprawić koszt powtarzanej walidacji i kontroli, zachowując jawny model zaufania i wykrywania zmian.','2. Porównać poprawkę z C71 na tych samych zadaniach; następnie zamrozić ją i zbadać nowe, niewykorzystane wejścia.','3. Sprawdzić użyteczność w rzeczywistym zadaniu z rzeczywistym kosztem węzła. Dopiero wtedy odbierać profil użytkowy.','To trzy bloki prac, a nie obietnica trzech skryptów czy określonej liczby dni.','Odbiór profilu referencyjnego pozostaje odrębnym, węższym wynikiem.']
+ (work/'WYNIK_PO_LUDZKU_C72.txt').write_text('\n'.join(lines)+'\n')
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--work',required=True);a=p.parse_args();report(a.work)

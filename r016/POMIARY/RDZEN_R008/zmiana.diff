@@ -1,0 +1,100 @@
+--- R007B/KOD/CONTROLLER_SCHEMA_C70.py
++++ R008/KOD/CONTROLLER_SCHEMA_C70.py
+@@ -33,10 +33,14 @@
+    spec=json.loads((self.work/'PUBLIC_CONTRACT.json').read_text());fresh=not (self.work/'MACHINE.sqlite').exists();self.k=DurableKernel(self.work/'MACHINE.sqlite',create=fresh);self.c=self.k.c
+    if fresh:ledger_schema(self.c);queue_schema(self.c)
+    self.c.executescript('CREATE TABLE IF NOT EXISTS c70_binding(id INTEGER PRIMARY KEY,body TEXT,digest TEXT);CREATE TABLE IF NOT EXISTS c70_original(id INTEGER PRIMARY KEY,body TEXT,digest TEXT);CREATE TABLE IF NOT EXISTS c70_calls(id TEXT PRIMARY KEY,body TEXT,digest TEXT);CREATE TABLE IF NOT EXISTS c70_replays(id TEXT PRIMARY KEY,body TEXT,digest TEXT);CREATE TABLE IF NOT EXISTS c70_initial(id TEXT PRIMARY KEY,coord TEXT,stage TEXT,receipt TEXT,physical_id TEXT);CREATE TABLE IF NOT EXISTS c70_boots(pid INTEGER PRIMARY KEY,state TEXT,source_sha TEXT);')
+-   source_names=('CONTROLLER_C70.py','CONTROLLER_SCHEMA_C70.py','SCHEMA_C70.py','RUNTIME_C70.py','RELATIONS_C6Z.py','KERNEL_C6D.py','CONTROLLER_C6U.py','RUNTIME_C6U.py')
++   source_names=('CONTROLLER_C70.py','CONTROLLER_SCHEMA_C70.py','SCHEMA_C70.py','RUNTIME_C70.py','RELATIONS_C6Z.py','KERNEL_C6D.py','CONTROLLER_C6U.py','RUNTIME_C6U.py','UPGRADE_E1_R008.py')
+    binding={'contract':spec,'source_sha256':{n:sha((self.code/n).read_bytes()) for n in source_names}};old=self.c.execute('SELECT * FROM c70_binding WHERE id=1').fetchone()
+    def bind():
+-    if old:require(old['body']==js(binding) and old['digest']==dg(binding),'70_RESTART_CONTRACT_OR_CODE_CHANGED')
++    if old:
++     if old['body']!=js(binding) or old['digest']!=dg(binding):
++      from UPGRADE_E1_R008 import upgrade
++      upgrade(self.c,self.code,old,binding)
++      self.pause('R008_E1_UPGRADE_BEFORE_COMMIT',{'source':'verified R007B core'})
+     else:self.c.execute('INSERT INTO c70_binding VALUES(1,?,?)',(js(binding),dg(binding)));event(self.c,'JOINT','70_SCHEMA_BOUND',{'digest':dg(binding)})
+    txn(self.c,bind);self.spec=spec;self.j=Adapter(self.code,self.work,self.k,spec);self.sc=self.j.schema;self.k.guard=LifecycleGuard(self.k)
+    self.c.execute('INSERT INTO c70_boots VALUES(?,?,?)',(os.getpid(),'OPEN',binding['source_sha256']['CONTROLLER_SCHEMA_C70.py']))
+@@ -63,7 +67,10 @@
+   for role in ('A','B','TARGET'):
+    domain='JOINT' if role=='TARGET' else 'PREP_'+role
+    if not self.c.execute('SELECT 1 FROM epochs WHERE domain=?',(domain,)).fetchone():self.k.epoch(domain,self.j.ready[role]['epoch'],self.j.source_sha)
+-  ident=self.spec['source_id'];q=self.spec['e1'];label=self.paid(ident,q,'ORIGINAL_E1');require(label=='ALLOW','70_SOURCE_ALLOW_REQUIRED')
++  ident=self.spec['source_id'];q=self.spec['e1']
++  require(self.sc.valid(q) and g1_ok(q,self.sc.g1),'INITIAL_SOURCE_OUTSIDE_G1')
++  label=self.paid(ident,q,'ORIGINAL_E1')
++  require(label in ('ALLOW','DENY'),'INITIAL_SOURCE_LABEL')
+   source=self.c.execute('SELECT * FROM paid WHERE id=?',(ident,)).fetchone();receipt=json.loads(source['receipt']);body={'id':ident,'coord':q,'label':label,'receipt_sha':source['receipt_sha'],'checkpoints':receipt['join_receipt']['checkpoints']}
+   for cp in body['checkpoints']:
+    b=cp['body']
+@@ -77,7 +84,11 @@
+    if not self.c.execute('SELECT 1 FROM family WHERE domain=?',(a.domain,)).fetchone():self.k.publish(a,1,[{'kind':'DECLARED_INPUT_SCHEMA','schema_sha':self.sc.digest}],[pid])
+    if not self.c.execute('SELECT 1 FROM certificates WHERE domain=?',(a.domain,)).fetchone():self.k.certify(a,1,bounds,'ALLOW',pid)
+   negative=self.spec['seed_negative'];yn=self.paid(ident+'/NEGATIVE',negative,'INITIAL_NEGATIVE');require(yn=='DENY' and not g1_ok(negative,self.sc.g1),'70_INITIAL_G1')
+-  if not self.c.execute("SELECT 1 FROM family WHERE domain='JOINT'").fetchone():self.k.publish(self.j,1,[{'kind':'INITIAL_G1','g1':self.sc.g1}],[ident,ident+'/NEGATIVE'])
++  if not self.c.execute("SELECT 1 FROM family WHERE domain='JOINT'").fetchone():
++   model={'kind':'INITIAL_G1','g1':self.sc.g1}
++   # Preserve the original serialization of an ALLOW source and its evidence.
++   if label=='DENY':model['source_label']=label
++   self.k.publish(self.j,1,[model],[ident,ident+'/NEGATIVE'])
+   for key,val in [('reference',q),('canary',q),('revision',1),('mode','READY'),('initialized',True)]:put(self.c,key,val)
+   event(self.c,'JOINT','70_INITIALIZED',{'source':ident,'g1_sha':dg(self.sc.g1)})
+  def _fresh_monitor(self,row):
+--- R007B/KOD/SCHEMA_C70.py
++++ R008/KOD/SCHEMA_C70.py
+@@ -105,7 +105,10 @@
+   try:return self.valid(q) and set(box)==set(self.names) and all(box[p][0]<=value(q,p)<=box[p][1] for p in self.names)
+   except (KeyError,TypeError):return False
+  def hypothesis(self,h,q):
+-  if h['kind']=='INITIAL_G1':return 'ALLOW' if g1_ok(q,h['g1']) else 'DENY'
++  if h['kind']=='INITIAL_G1':
++   label=h.get('source_label','ALLOW')
++   require(label in ('ALLOW','DENY'),'INITIAL_MODEL_LABEL')
++   return label if g1_ok(q,h['g1']) else 'DENY'
+   return predict(h,q)
+  def consensus(self,hs,q):
+   if not hs:return None
+--- /dev/null
++++ R008/KOD/UPGRADE_E1_R008.py
+@@ -0,0 +1,39 @@
++"""Advance only the recognized C70/C71/C77 source bindings in their owner's transaction."""
++from KERNEL_C6D import require,js,dg,sha,event
++
++PREVIOUS={'CONTROLLER_SCHEMA_C70.py':'e6ff7724aafad41eeccac040b5daa67d6aed18820b3fd6cdcd1b3ca498e56560',
++          'SCHEMA_C70.py':'8bec448c10f03aabd308b6f7cd89dd7f3b5e7ce253099c749241878ea4f05286'}
++CURRENT={'CONTROLLER_SCHEMA_C70.py':'58270e9907d6894260e66adb73e7ca6f2362117d406233aded8856ef147a2164','SCHEMA_C70.py':'df9de96ec2762dbd45b84fdcb9291fbdf720dce6502c3223844ea674b31c0bbc'}
++DEPENDENTS={
++    'c71_binding':('CONTROLLER_C71.py','RUNTIME_C71.py','SERVICE_C71.py','CONTROLLER_SCHEMA_C70.py',
++                   'SCHEMA_C70.py','RELATIONS_C6Z.py','RUNTIME_C6U.py','RUNTIME_C6X.py'),
++    'c77_binding':('CONTROLLER_C77.py','CONTROLLER_C76.py','RUNTIME_C71.py','RUNTIME_C74.py','CONTROLLER_SCHEMA_C70.py'),
++}
++
++
++def upgrade(db,code,old,binding):
++    require(db.in_transaction,'R008_BINDING_REQUIRES_OWNER_TRANSACTION')
++    active=binding['source_sha256']
++    require(all(active.get(n)==v for n,v in CURRENT.items()),'R008_UNRECOGNIZED_DESTINATION')
++    old_sources=dict(active)
++    del old_sources['UPGRADE_E1_R008.py']
++    old_sources.update(PREVIOUS)
++    prior=dict(binding,source_sha256=old_sources)
++    require(old['body']==js(prior) and old['digest']==dg(prior),'70_RESTART_CONTRACT_OR_CODE_CHANGED')
++    changes=[('c70_binding',prior,binding)]
++    for table,names in DEPENDENTS.items():
++        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",(table,)).fetchone():
++            continue
++        row=db.execute('SELECT body,digest FROM '+table+' WHERE id=1').fetchone()
++        if row is None:
++            continue
++        current={n:sha((code/n).read_bytes()) for n in names}
++        prev={n:PREVIOUS.get(n,v) for n,v in current.items()}
++        require(row['body']==js(prev) and row['digest']==dg(prev),'R008_PRIOR_BINDING_'+table)
++        changes.append((table,prev,current))
++    for table,previous,current in changes:
++        replaced=db.execute('UPDATE '+table+' SET body=?,digest=? WHERE id=1 AND body=? AND digest=?',
++                            (js(current),dg(current),js(previous),dg(previous)))
++        require(replaced.rowcount==1,'R008_BINDING_CHANGED_'+table)
++    event(db,'JOINT','R008_VERIFIED_SOURCE_UPGRADE',{'old_sources':PREVIOUS,'new_sources':CURRENT,
++          'bindings':{t:{'previous':dg(a),'current':dg(b)} for t,a,b in changes}})
