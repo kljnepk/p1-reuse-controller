@@ -10,6 +10,12 @@ P1 attempts to reuse a previous result for a new request to a staged service. Th
 
 In the relational learner each candidate first evaluates a gate `g1(q)`, an equality on an integer linear expression. A failed gate returns `DENY`. With the gate satisfied, the selected fields, integer coefficients and an inclusive threshold define the candidate, for example `a·q ≤ t`. The implementation enumerates subsets up to `max_terms`, canonicalizes signs and common factors, and retains candidates consistent with the paid observations. Calibration and physical validation constrain where surviving models can authorize reuse. In the R018 SQL integration the recovered inequalities were `left + right ≤ budget` and `left + 2 × right ≤ budget`. Both relations were deliberately within the supplied hypothesis language. [Implementation of prediction and synthesis](../../r016/KOD/RELATIONS_C6Z.py) · [SQLite experiment](../../reproduction/r018/sql_trial.py)
 
+## Experimental interval validation
+
+The optional `bracketed_axis_v1` profile can authorize reuse at an unread point between two physically checked neighbours on one configured axis. All other coordinates must match, and the surviving models must agree throughout the discrete interval. Leaving `validation_sampling` unset selects the full validation grid. [Sampling and witness checks](../../r016/KOD/VALIDATION_R011.py)
+
+In the controlled exception test, the service allowed a length-two window at offsets 4 and 6. The controller delivered `ALLOW` at offset 5 (event 45). The first physical read at that offset returned `DENY` (event 46). The branch exhausted its hypotheses, switched to physical reads for the next 19 test windows and retained the incorrect delivery in its history. A hidden exception can therefore cause a wrong answer before an audit detects it. [Recorded counterexample](../../r016/POMIARY/RDZEN_R011/LINUX/wyjatek_kontrolny.json)
+
 ## Layout and extension points
 
 | Location | Responsibility |
