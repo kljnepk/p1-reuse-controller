@@ -4,7 +4,8 @@ permissions:
   contents: read
 jobs:
   test:
-    name: Demonstrator (${{ matrix.os }}, ${{ matrix.arch }}, Python ${{ matrix.python }})
+    # The rules for main require this check name for the original matrix entries.
+    name: test (${{ matrix.os }}, ${{ matrix.python }})
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
