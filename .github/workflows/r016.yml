@@ -24,6 +24,9 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
           architecture: ${{ matrix.arch }}
+      - name: Select native macOS acceptance Python and measure loopback lookup
+        if: runner.os == 'macOS'
+        run: bash .github/scripts/setup_macos_python.sh ${{ matrix.python }}
       - name: Verify native CPU architecture
         run: python -I -B -S .github/scripts/check_runner.py ${{ matrix.arch }}
       - name: Check release integrity
