@@ -1,0 +1,72 @@
+{
+  "foreign_binding_refused": true,
+  "fresh_calls_during_completed_migration": 0,
+  "geometry": [
+    "single_box",
+    "unanimous_cells_v1"
+  ],
+  "history_retained": [
+    "EFFECT_CONTRADICTED",
+    "DENY",
+    [
+      [
+        "YCHILD",
+        "ALLOW"
+      ]
+    ]
+  ],
+  "old_boundary_results": {
+    "BATCH_READY": {
+      "remote_effects": 0,
+      "result": [
+        "PHYSICAL_RESULT",
+        "DENY",
+        []
+      ]
+    },
+    "READY_OLD": {
+      "remote_effects": 0,
+      "result": [
+        "PHYSICAL_RESULT",
+        "DENY",
+        []
+      ]
+    },
+    "REMOTE_COMMIT": {
+      "remote_effects": 1,
+      "result": [
+        "EFFECT_CONTRADICTED",
+        "DENY",
+        [
+          [
+            "YCHILD",
+            "ALLOW"
+          ]
+        ]
+      ]
+    },
+    "SEND_STARTED_DURABLE": {
+      "remote_effects": 1,
+      "result": [
+        "EFFECT_CONTRADICTED",
+        "DENY",
+        [
+          [
+            "YCHILD",
+            "ALLOW"
+          ]
+        ]
+      ]
+    }
+  },
+  "one_replay_per_side": true,
+  "proof_tests": [
+    "same_slice",
+    "paired",
+    "wider_tuple",
+    "missing_scope",
+    "foreign_context",
+    "one_field"
+  ],
+  "real_sigkills": 6
+}

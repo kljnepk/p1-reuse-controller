@@ -1,0 +1,524 @@
+{
+  "arms": {
+    "INDEX": {
+      "certificates": [],
+      "early_after_training": 0,
+      "final_mode": "READY",
+      "labels_digest": "3676a1f3a551900a0f3c61fea937f22f3ef497d643440994ec64897281a09aa6",
+      "origins": {
+        "A": 2,
+        "B": 2,
+        "TARGET": 12
+      },
+      "repairs": [],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 10,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1
+      },
+      "third_member": {
+        "q7": [
+          "VERIFIED_THEN_COMMITTED",
+          false,
+          "ALLOW",
+          "ACTIVE_CHECKPOINT"
+        ],
+        "q8": [
+          "VERIFIED_THEN_COMMITTED",
+          false,
+          "ALLOW",
+          "ACTIVE_CHECKPOINT"
+        ],
+        "q9": [
+          "VERIFIED_THEN_COMMITTED",
+          false,
+          "DENY",
+          "ACTIVE_CHECKPOINT"
+        ]
+      },
+      "verified": 10,
+      "wire": {
+        "A": {
+          "/origin": 2,
+          "/status": 20
+        },
+        "B": {
+          "/origin": 2,
+          "/status": 20
+        },
+        "TARGET": {
+          "/commit": 10,
+          "/origin": 12
+        }
+      },
+      "wrong_effects": []
+    },
+    "R008": {
+      "certificates": [
+        {
+          "bound_sides": [],
+          "cell_count": 2,
+          "label": "ALLOW",
+          "members": [
+            2
+          ],
+          "revision": 2,
+          "status": "REVOKED"
+        },
+        {
+          "bound_sides": [],
+          "cell_count": 7,
+          "label": "DENY",
+          "members": [
+            0,
+            1,
+            2
+          ],
+          "revision": 2,
+          "status": "REVOKED"
+        }
+      ],
+      "early_after_training": 2,
+      "final_mode": "SAFE_FALLBACK",
+      "labels_digest": "3676a1f3a551900a0f3c61fea937f22f3ef497d643440994ec64897281a09aa6",
+      "origins": {
+        "A": 26,
+        "B": 26,
+        "TARGET": 30
+      },
+      "repairs": [
+        {
+          "anchors": {
+            "ALLOW": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 3,
+                "offset": 9
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            },
+            "DENY": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 5,
+                "offset": 9
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            }
+          },
+          "evidence_counts": [
+            4,
+            1
+          ],
+          "fields": [
+            "range.length",
+            "trip.member"
+          ],
+          "grid": 3,
+          "grid_members": [
+            2
+          ],
+          "id": "REPAIR:1",
+          "misses": [],
+          "models": [
+            {
+              "g1": {
+                "terms": [
+                  {
+                    "coefficient": 1,
+                    "field": "input.present"
+                  }
+                ],
+                "value": 1
+              },
+              "kind": "RELATIONAL_LINEAR",
+              "op": "<=",
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "field": "range.length"
+                },
+                {
+                  "coefficient": -2,
+                  "field": "trip.member"
+                }
+              ],
+              "threshold": 0
+            }
+          ],
+          "reason": null,
+          "sides": [],
+          "stage": "DONE"
+        },
+        {
+          "anchors": {},
+          "evidence_counts": [
+            1,
+            0
+          ],
+          "fields": [
+            "trip.member"
+          ],
+          "grid": 0,
+          "grid_members": [],
+          "id": "REPAIR:2",
+          "misses": [],
+          "models": [],
+          "reason": "EMPTY_SURVIVING_H_AFTER_LATE_OBSERVATION",
+          "sides": [],
+          "stage": "OFF_FINAL"
+        }
+      ],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 1,
+        "AFTER_DURABLE_EFFECT": 2,
+        "DELTA_SUBSET": 3,
+        "GUARD_CANARY": 8,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 8,
+        "PROSPECTIVE_GRID_VALIDATION": 3,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "third_member": {
+        "q7": [
+          "EFFECT_CONTRADICTED",
+          true,
+          "ALLOW",
+          "AFTER_DURABLE_EFFECT"
+        ],
+        "q8": [
+          "PHYSICAL_RESULT",
+          false,
+          "ALLOW",
+          "PAID_FALLBACK"
+        ],
+        "q9": [
+          "PHYSICAL_RESULT",
+          false,
+          "DENY",
+          "PAID_FALLBACK"
+        ]
+      },
+      "verified": 10,
+      "wire": {
+        "A": {
+          "/origin": 26,
+          "/status": 11
+        },
+        "B": {
+          "/origin": 26,
+          "/status": 11
+        },
+        "TARGET": {
+          "/commit": 12,
+          "/origin": 30,
+          "/status": 3
+        }
+      },
+      "wrong_effects": [
+        [
+          "training",
+          "INITIAL_Y1",
+          "ALLOW",
+          "DENY"
+        ],
+        [
+          "q7",
+          "YCHILD",
+          "DENY",
+          "ALLOW"
+        ]
+      ]
+    },
+    "R009": {
+      "certificates": [
+        {
+          "bound_sides": [
+            "E1",
+            "E2"
+          ],
+          "cell_count": 2,
+          "label": "ALLOW",
+          "members": [
+            2
+          ],
+          "revision": 2,
+          "status": "ACTIVE"
+        },
+        {
+          "bound_sides": [
+            "E1",
+            "E2"
+          ],
+          "cell_count": 4,
+          "label": "DENY",
+          "members": [
+            1,
+            2
+          ],
+          "revision": 2,
+          "status": "ACTIVE"
+        }
+      ],
+      "early_after_training": 0,
+      "final_mode": "READY",
+      "labels_digest": "3676a1f3a551900a0f3c61fea937f22f3ef497d643440994ec64897281a09aa6",
+      "origins": {
+        "A": 31,
+        "B": 31,
+        "TARGET": 37
+      },
+      "repairs": [
+        {
+          "anchors": {
+            "ALLOW": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 3,
+                "offset": 9
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            },
+            "DENY": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 5,
+                "offset": 9
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            }
+          },
+          "evidence_counts": [
+            4,
+            1
+          ],
+          "fields": [
+            "range.length",
+            "trip.member"
+          ],
+          "grid": 6,
+          "grid_members": [
+            1,
+            2
+          ],
+          "id": "REPAIR:1",
+          "misses": [],
+          "models": [
+            {
+              "g1": {
+                "terms": [
+                  {
+                    "coefficient": 1,
+                    "field": "input.present"
+                  }
+                ],
+                "value": 1
+              },
+              "kind": "RELATIONAL_LINEAR",
+              "op": "<=",
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "field": "range.length"
+                },
+                {
+                  "coefficient": -2,
+                  "field": "trip.member"
+                }
+              ],
+              "threshold": 0
+            }
+          ],
+          "reason": null,
+          "sides": [
+            {
+              "coord": {
+                "input": {
+                  "present": 1
+                },
+                "range": {
+                  "length": 3,
+                  "offset": 9
+                },
+                "trip": {
+                  "member": 2,
+                  "size": 14
+                }
+              },
+              "earlier": "original/R006/E1",
+              "label": "ALLOW",
+              "paid_id": "REPAIR:1/R009/SIDE/E1",
+              "patch": {},
+              "side": "E1",
+              "source": "original/R006/E1",
+              "stage": 2
+            },
+            {
+              "coord": {
+                "input": {
+                  "present": 1
+                },
+                "range": {
+                  "length": 5,
+                  "offset": 9
+                },
+                "trip": {
+                  "member": 1,
+                  "size": 14
+                }
+              },
+              "earlier": "training/REFERENCE/PAID",
+              "label": "DENY",
+              "paid_id": "REPAIR:1/R009/SIDE/E2",
+              "patch": {
+                "range.length": 5,
+                "trip.member": 1
+              },
+              "side": "E2",
+              "source": "original/R006/E1",
+              "stage": 2
+            }
+          ],
+          "stage": "DONE"
+        }
+      ],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 3,
+        "DELTA_SUBSET": 3,
+        "GUARD_CANARY": 10,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 10,
+        "PROSPECTIVE_GRID_VALIDATION": 6,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "third_member": {
+        "q7": [
+          "PHYSICAL_RESULT",
+          false,
+          "ALLOW",
+          "PAID_FALLBACK"
+        ],
+        "q8": [
+          "PHYSICAL_RESULT",
+          false,
+          "ALLOW",
+          "PAID_FALLBACK"
+        ],
+        "q9": [
+          "PHYSICAL_RESULT",
+          false,
+          "DENY",
+          "PAID_FALLBACK"
+        ]
+      },
+      "verified": 10,
+      "wire": {
+        "A": {
+          "/origin": 31,
+          "/status": 15
+        },
+        "B": {
+          "/origin": 31,
+          "/status": 15
+        },
+        "TARGET": {
+          "/commit": 10,
+          "/origin": 37,
+          "/status": 3
+        }
+      },
+      "wrong_effects": [
+        [
+          "training",
+          "INITIAL_Y1",
+          "ALLOW",
+          "DENY"
+        ]
+      ]
+    }
+  },
+  "catalog": [
+    {
+      "eligible": 5,
+      "member": 0,
+      "size": 12,
+      "trip": "5_5037231^+"
+    },
+    {
+      "eligible": 9,
+      "member": 1,
+      "size": 12,
+      "trip": "1_4307515^Y+"
+    },
+    {
+      "eligible": 4,
+      "member": 2,
+      "size": 12,
+      "trip": "1_3824889^X+"
+    },
+    {
+      "eligible": 4,
+      "member": 0,
+      "size": 13,
+      "trip": "5_5039481^+"
+    },
+    {
+      "eligible": 10,
+      "member": 1,
+      "size": 13,
+      "trip": "5_3923952^Y"
+    },
+    {
+      "eligible": 4,
+      "member": 2,
+      "size": 13,
+      "trip": "4_5034001^+"
+    },
+    {
+      "eligible": 13,
+      "member": 0,
+      "size": 14,
+      "trip": "7_5025137^N+"
+    },
+    {
+      "eligible": 9,
+      "member": 1,
+      "size": 14,
+      "trip": "4_2557932^Y+"
+    },
+    {
+      "eligible": 13,
+      "member": 2,
+      "size": 14,
+      "trip": "3_5013905^N+"
+    }
+  ],
+  "cohort": "ranks1-3",
+  "legacy_physical_parity": false,
+  "question": "pickup",
+  "requests": 10
+}

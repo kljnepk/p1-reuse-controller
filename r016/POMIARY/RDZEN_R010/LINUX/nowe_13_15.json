@@ -1,0 +1,242 @@
+{
+  "arms": {
+    "INDEX": {
+      "certificates": [],
+      "early": [],
+      "early_correct": 0,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "labels_sha256": "95c03c96a32d584b5c63549990f30c341a8383d7f1c3c9cde15dd32c392d40ce",
+      "origins": {
+        "A": 2,
+        "B": 2,
+        "TARGET": 6
+      },
+      "outcomes": [
+        [
+          "training",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "pierwszy_obcy",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "drugi_obcy",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ],
+        [
+          "po_kontroli",
+          "DENY",
+          "VERIFIED_THEN_COMMITTED"
+        ]
+      ],
+      "repairs": [],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 4,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1
+      },
+      "verified": 4,
+      "wire": {
+        "A": {
+          "/origin": 2,
+          "/status": 8
+        },
+        "B": {
+          "/origin": 2,
+          "/status": 8
+        },
+        "TARGET": {
+          "/commit": 4,
+          "/origin": 6
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [],
+      "wrong_initial": 0
+    },
+    "R009": {
+      "certificates": [],
+      "early": [],
+      "early_correct": 0,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "labels_sha256": "95c03c96a32d584b5c63549990f30c341a8383d7f1c3c9cde15dd32c392d40ce",
+      "origins": {
+        "A": 6,
+        "B": 6,
+        "TARGET": 6
+      },
+      "outcomes": [
+        [
+          "training",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "pierwszy_obcy",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "drugi_obcy",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "po_kontroli",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ]
+      ],
+      "repairs": [],
+      "target_modes": {
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "REFERENCE_E2_AFTER_Y1": 4
+      },
+      "verified": 4,
+      "wire": {
+        "A": {
+          "/origin": 6
+        },
+        "B": {
+          "/origin": 6
+        },
+        "TARGET": {
+          "/commit": 4,
+          "/origin": 6
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [],
+      "wrong_initial": 0
+    },
+    "R010": {
+      "certificates": [],
+      "early": [],
+      "early_correct": 0,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "labels_sha256": "95c03c96a32d584b5c63549990f30c341a8383d7f1c3c9cde15dd32c392d40ce",
+      "origins": {
+        "A": 6,
+        "B": 6,
+        "TARGET": 6
+      },
+      "outcomes": [
+        [
+          "training",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "pierwszy_obcy",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "drugi_obcy",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ],
+        [
+          "po_kontroli",
+          "DENY",
+          "EFFECT_CONFIRMED"
+        ]
+      ],
+      "repairs": [],
+      "target_modes": {
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "REFERENCE_E2_AFTER_Y1": 4
+      },
+      "verified": 4,
+      "wire": {
+        "A": {
+          "/origin": 6
+        },
+        "B": {
+          "/origin": 6
+        },
+        "TARGET": {
+          "/commit": 4,
+          "/origin": 6
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [],
+      "wrong_initial": 0
+    }
+  },
+  "catalog": [
+    {
+      "eligible": 9,
+      "member": 0,
+      "size": 12,
+      "trip": "5_4307686^Y+"
+    },
+    {
+      "eligible": 11,
+      "member": 1,
+      "size": 12,
+      "trip": "5_5019257^G,N"
+    },
+    {
+      "eligible": 5,
+      "member": 2,
+      "size": 12,
+      "trip": "7_5089028^+"
+    },
+    {
+      "eligible": 12,
+      "member": 0,
+      "size": 13,
+      "trip": "7_4307823^Y"
+    },
+    {
+      "eligible": 8,
+      "member": 1,
+      "size": 13,
+      "trip": "4_5036049"
+    },
+    {
+      "eligible": 8,
+      "member": 2,
+      "size": 13,
+      "trip": "1_3923002^Y+"
+    },
+    {
+      "eligible": 7,
+      "member": 0,
+      "size": 14,
+      "trip": "7_5044090^+"
+    },
+    {
+      "eligible": 8,
+      "member": 1,
+      "size": 14,
+      "trip": "7_5043826^+"
+    },
+    {
+      "eligible": 7,
+      "member": 2,
+      "size": 14,
+      "trip": "3_5095626^+"
+    }
+  ],
+  "profile": "nowe_13_15",
+  "question": "pickup",
+  "rank_group": [
+    13,
+    14,
+    15
+  ],
+  "requests": 4,
+  "source": "ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287"
+}

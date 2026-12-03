@@ -1,0 +1,19 @@
+{
+  "after_models": 4,
+  "clarification_sigkill": 1,
+  "effects_at_disagreement": 0,
+  "new_children": 2,
+  "old_children_revoked": 2,
+  "order": [
+    "revoked",
+    "published",
+    "certified"
+  ],
+  "physical_label": "ALLOW",
+  "prior_models": 8,
+  "verified_file_outputs": 8,
+  "votes": {
+    "ALLOW": 4,
+    "DENY": 4
+  }
+}

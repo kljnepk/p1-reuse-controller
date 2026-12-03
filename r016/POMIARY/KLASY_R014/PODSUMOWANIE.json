@@ -1,0 +1,329 @@
+{
+  "cached_client": {
+    "correct_answer": {
+      "binary64": "0x1.7800000000000p+5",
+      "kind": "number"
+    },
+    "correct_final": 7,
+    "direct_calls": 7,
+    "exact_parser_omitted": 2,
+    "initial_wrong": 2,
+    "later_wrong": 1,
+    "local_sigkills": 1,
+    "omitted_during_neighbour_pause": 1,
+    "requests": 7,
+    "target_calls": 51
+  },
+  "claims_source_sha256": "283db905751748974ea6e13bf8546972fe2d0ce9b34fc51fa11ef8a7c76b8e5e",
+  "dedicated_new_sigkills": 8,
+  "dedicated_parent_sigkills": 10,
+  "file_disagreement": {
+    "after_models": 4,
+    "clarification_sigkill": 1,
+    "effects_at_disagreement": 0,
+    "new_children": 2,
+    "old_children_revoked": 2,
+    "order": [
+      "revoked",
+      "published",
+      "certified"
+    ],
+    "physical_label": "ALLOW",
+    "prior_models": 8,
+    "verified_file_outputs": 8,
+    "votes": {
+      "ALLOW": 4,
+      "DENY": 4
+    }
+  },
+  "healthy_during_repairs": 2,
+  "healthy_early": 6,
+  "prechecked_after_wrong": 0,
+  "prechecked_initial_wrong": 2,
+  "profiles": {
+    "before": {
+      "after_exception": {
+        "binary64": "0x1.4800000000000p+5",
+        "kind": "number"
+      },
+      "after_wrong": 0,
+      "children_each": 2,
+      "correct": 9,
+      "diagnostic_subsets_per_class": 3,
+      "direct_calls": 9,
+      "durable_pause": true,
+      "early": 0,
+      "healthy_before_during_after": 0,
+      "healthy_during": true,
+      "healthy_same_condition": true,
+      "initial_wrong": 2,
+      "local_revision": 2,
+      "requests": 9,
+      "rows": [
+        [
+          "nauka-short",
+          "short",
+          "EFFECT_CONTRADICTED",
+          "PHYSICAL_FALLBACK",
+          1
+        ],
+        [
+          "nauka-long",
+          "long",
+          "EFFECT_CONTRADICTED",
+          "PHYSICAL_FALLBACK",
+          1
+        ],
+        [
+          "zdrowa-przed",
+          "short",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "druga-przed",
+          "long",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "wyjatek",
+          "long",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "zdrowa-w-trakcie",
+          "short",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "zdrowa-po",
+          "short",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "uszkodzona-po",
+          "long",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "poza-G1",
+          "short",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ]
+      ],
+      "skipped_prep_in_six_subsets": 12,
+      "target_by_class": {
+        "long": 27,
+        "short": 30
+      },
+      "target_calls": 57,
+      "unchecked": 0
+    },
+    "mirror_held": {
+      "after_exception": {
+        "binary64": "0x1.1000000000000p+6",
+        "kind": "number"
+      },
+      "after_wrong": 1,
+      "children_each": 2,
+      "correct": 9,
+      "diagnostic_subsets_per_class": 3,
+      "direct_calls": 9,
+      "durable_pause": true,
+      "early": 5,
+      "healthy_before_during_after": 3,
+      "healthy_during": true,
+      "healthy_same_condition": true,
+      "initial_wrong": 2,
+      "local_revision": 2,
+      "requests": 9,
+      "rows": [
+        [
+          "nauka-long",
+          "long",
+          "EFFECT_CONTRADICTED",
+          "PHYSICAL_FALLBACK",
+          1
+        ],
+        [
+          "nauka-short",
+          "short",
+          "EFFECT_CONTRADICTED",
+          "PHYSICAL_FALLBACK",
+          1
+        ],
+        [
+          "zdrowa-przed",
+          "long",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "druga-przed",
+          "short",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "wyjatek",
+          "short",
+          "EFFECT_CONTRADICTED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "zdrowa-w-trakcie",
+          "long",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "zdrowa-po",
+          "long",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "uszkodzona-po",
+          "short",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "poza-G1",
+          "long",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ]
+      ],
+      "skipped_prep_in_six_subsets": 12,
+      "target_by_class": {
+        "long": 30,
+        "short": 27
+      },
+      "target_calls": 57,
+      "unchecked": 0
+    },
+    "ordinary": {
+      "after_exception": {
+        "binary64": "0x1.4800000000000p+5",
+        "kind": "number"
+      },
+      "after_wrong": 1,
+      "children_each": 2,
+      "correct": 9,
+      "diagnostic_subsets_per_class": 3,
+      "direct_calls": 9,
+      "durable_pause": true,
+      "early": 5,
+      "healthy_before_during_after": 3,
+      "healthy_during": true,
+      "healthy_same_condition": true,
+      "initial_wrong": 2,
+      "local_revision": 2,
+      "requests": 9,
+      "rows": [
+        [
+          "nauka-short",
+          "short",
+          "EFFECT_CONTRADICTED",
+          "PHYSICAL_FALLBACK",
+          1
+        ],
+        [
+          "nauka-long",
+          "long",
+          "EFFECT_CONTRADICTED",
+          "PHYSICAL_FALLBACK",
+          1
+        ],
+        [
+          "zdrowa-przed",
+          "short",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "druga-przed",
+          "long",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "wyjatek",
+          "long",
+          "EFFECT_CONTRADICTED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "zdrowa-w-trakcie",
+          "short",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "zdrowa-po",
+          "short",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "uszkodzona-po",
+          "long",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "poza-G1",
+          "short",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ]
+      ],
+      "skipped_prep_in_six_subsets": 12,
+      "target_by_class": {
+        "long": 27,
+        "short": 30
+      },
+      "target_calls": 57,
+      "unchecked": 0
+    }
+  },
+  "replayed_r013_phases": 11,
+  "sampled_after_wrong": 2,
+  "sampled_correct": 18,
+  "sampled_initial_wrong": 4,
+  "sampled_requests": 18,
+  "scope": "one_host_one_shared_parser_declared_disjoint_selector",
+  "target_calls": [
+    57,
+    57,
+    57
+  ]
+}

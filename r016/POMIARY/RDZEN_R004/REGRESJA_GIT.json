@@ -1,0 +1,12 @@
+{
+  "fizyczne_odczyty": 23,
+  "nazwy_z_dowodu": 2,
+  "odtworzony_host": "Linux",
+  "odtworzony_pelny_wzorzec_R003": true,
+  "oryginalny_wynik_imac_sha256": "1dcca8dd642bdd97e00ccb6f2db5a1e71cd82396b9efa0807edac7d94d6b42f4",
+  "porownane_pelne_wyniki": 25,
+  "wydanie": "P1_CI_GIT_R003",
+  "wzorzec_r003_sha256": "8634d6ee8ba29c75547966288dd7c2d3a41a168afea36cb6137b8507133d59c4",
+  "zgodne_pelne_wyniki": 25,
+  "zrodla": 652
+}

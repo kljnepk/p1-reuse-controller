@@ -1,0 +1,681 @@
+{
+  "arms": {
+    "INDEX": {
+      "early_correct": 0,
+      "early_wrong": 0,
+      "held_fallback": 60,
+      "held_read_during_training": 0,
+      "target": 72,
+      "verified": 66,
+      "wrong_after": 0,
+      "wrong_initial": 0
+    },
+    "R010": {
+      "early_correct": 0,
+      "early_wrong": 0,
+      "held_fallback": 60,
+      "held_read_during_training": 60,
+      "target": 306,
+      "verified": 66,
+      "wrong_after": 0,
+      "wrong_initial": 3
+    },
+    "R011": {
+      "early_correct": 45,
+      "early_wrong": 0,
+      "held_fallback": 15,
+      "held_read_during_training": 0,
+      "target": 246,
+      "verified": 66,
+      "wrong_after": 0,
+      "wrong_initial": 3
+    }
+  },
+  "classical_prior_deliveries": {
+    "abstained": 24,
+    "correct": 36,
+    "wrong": 0
+  },
+  "eligible_stops": {
+    "1_5010404^N+": 13,
+    "1_5010425^N+": 13,
+    "5_5020557^N+": 13
+  },
+  "held_windows": 60,
+  "matched_traces": {
+    "odlozony_18": {
+      "abstained": 0,
+      "correct": 20,
+      "rows": [
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 46,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-2",
+          "label": "ALLOW",
+          "physical_seen": 41
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 50,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-3",
+          "label": "ALLOW",
+          "physical_seen": 43
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 54,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-4",
+          "label": "ALLOW",
+          "physical_seen": 45
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 58,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-5",
+          "label": "ALLOW",
+          "physical_seen": 47
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 62,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-6",
+          "label": "ALLOW",
+          "physical_seen": 49
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 66,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-2",
+          "label": "ALLOW",
+          "physical_seen": 51
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 70,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-3",
+          "label": "ALLOW",
+          "physical_seen": 53
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 74,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-4",
+          "label": "ALLOW",
+          "physical_seen": 55
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 78,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-5",
+          "label": "ALLOW",
+          "physical_seen": 57
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 82,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-6",
+          "label": "ALLOW",
+          "physical_seen": 59
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 85,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-2",
+          "label": "ALLOW",
+          "physical_seen": 61
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 89,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-3",
+          "label": "ALLOW",
+          "physical_seen": 63
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 93,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-4",
+          "label": "ALLOW",
+          "physical_seen": 65
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 96,
+          "forecast": "DENY",
+          "id": "odcinek-9-5",
+          "label": "DENY",
+          "physical_seen": 67
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 99,
+          "forecast": "DENY",
+          "id": "odcinek-9-6",
+          "label": "DENY",
+          "physical_seen": 69
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 103,
+          "forecast": "ALLOW",
+          "id": "odcinek-11-2",
+          "label": "ALLOW",
+          "physical_seen": 71
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 106,
+          "forecast": "DENY",
+          "id": "odcinek-11-3",
+          "label": "DENY",
+          "physical_seen": 73
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 109,
+          "forecast": "DENY",
+          "id": "odcinek-11-4",
+          "label": "DENY",
+          "physical_seen": 75
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 113,
+          "forecast": "DENY",
+          "id": "odcinek-11-5",
+          "label": "DENY",
+          "physical_seen": 77
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 117,
+          "forecast": "DENY",
+          "id": "odcinek-11-6",
+          "label": "DENY",
+          "physical_seen": 79
+        }
+      ],
+      "wrong": 0
+    },
+    "odlozony_21": {
+      "abstained": 0,
+      "correct": 20,
+      "rows": [
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 46,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-2",
+          "label": "ALLOW",
+          "physical_seen": 41
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 50,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-3",
+          "label": "ALLOW",
+          "physical_seen": 43
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 54,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-4",
+          "label": "ALLOW",
+          "physical_seen": 45
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 58,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-5",
+          "label": "ALLOW",
+          "physical_seen": 47
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 62,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-6",
+          "label": "ALLOW",
+          "physical_seen": 49
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 66,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-2",
+          "label": "ALLOW",
+          "physical_seen": 51
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 70,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-3",
+          "label": "ALLOW",
+          "physical_seen": 53
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 74,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-4",
+          "label": "ALLOW",
+          "physical_seen": 55
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 78,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-5",
+          "label": "ALLOW",
+          "physical_seen": 57
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 82,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-6",
+          "label": "ALLOW",
+          "physical_seen": 59
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 85,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-2",
+          "label": "ALLOW",
+          "physical_seen": 61
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 89,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-3",
+          "label": "ALLOW",
+          "physical_seen": 63
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 93,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-4",
+          "label": "ALLOW",
+          "physical_seen": 65
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 96,
+          "forecast": "DENY",
+          "id": "odcinek-9-5",
+          "label": "DENY",
+          "physical_seen": 67
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 99,
+          "forecast": "DENY",
+          "id": "odcinek-9-6",
+          "label": "DENY",
+          "physical_seen": 69
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 103,
+          "forecast": "ALLOW",
+          "id": "odcinek-11-2",
+          "label": "ALLOW",
+          "physical_seen": 71
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 106,
+          "forecast": "DENY",
+          "id": "odcinek-11-3",
+          "label": "DENY",
+          "physical_seen": 73
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 109,
+          "forecast": "DENY",
+          "id": "odcinek-11-4",
+          "label": "DENY",
+          "physical_seen": 75
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 113,
+          "forecast": "DENY",
+          "id": "odcinek-11-5",
+          "label": "DENY",
+          "physical_seen": 77
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 117,
+          "forecast": "DENY",
+          "id": "odcinek-11-6",
+          "label": "DENY",
+          "physical_seen": 79
+        }
+      ],
+      "wrong": 0
+    },
+    "odlozony_24": {
+      "abstained": 0,
+      "correct": 20,
+      "rows": [
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 46,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-2",
+          "label": "ALLOW",
+          "physical_seen": 41
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 50,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-3",
+          "label": "ALLOW",
+          "physical_seen": 43
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 54,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-4",
+          "label": "ALLOW",
+          "physical_seen": 45
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 58,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-5",
+          "label": "ALLOW",
+          "physical_seen": 47
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 62,
+          "forecast": "ALLOW",
+          "id": "odcinek-5-6",
+          "label": "ALLOW",
+          "physical_seen": 49
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 66,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-2",
+          "label": "ALLOW",
+          "physical_seen": 51
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 70,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-3",
+          "label": "ALLOW",
+          "physical_seen": 53
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 74,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-4",
+          "label": "ALLOW",
+          "physical_seen": 55
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 78,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-5",
+          "label": "ALLOW",
+          "physical_seen": 57
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 82,
+          "forecast": "ALLOW",
+          "id": "odcinek-7-6",
+          "label": "ALLOW",
+          "physical_seen": 59
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 85,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-2",
+          "label": "ALLOW",
+          "physical_seen": 61
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 89,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-3",
+          "label": "ALLOW",
+          "physical_seen": 63
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 93,
+          "forecast": "ALLOW",
+          "id": "odcinek-9-4",
+          "label": "ALLOW",
+          "physical_seen": 65
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 96,
+          "forecast": "DENY",
+          "id": "odcinek-9-5",
+          "label": "DENY",
+          "physical_seen": 67
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 99,
+          "forecast": "DENY",
+          "id": "odcinek-9-6",
+          "label": "DENY",
+          "physical_seen": 69
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 103,
+          "forecast": "ALLOW",
+          "id": "odcinek-11-2",
+          "label": "ALLOW",
+          "physical_seen": 71
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 106,
+          "forecast": "DENY",
+          "id": "odcinek-11-3",
+          "label": "DENY",
+          "physical_seen": 73
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 109,
+          "forecast": "DENY",
+          "id": "odcinek-11-4",
+          "label": "DENY",
+          "physical_seen": 75
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 113,
+          "forecast": "DENY",
+          "id": "odcinek-11-5",
+          "label": "DENY",
+          "physical_seen": 77
+        },
+        {
+          "capacities": [
+            13
+          ],
+          "cutoff": 117,
+          "forecast": "DENY",
+          "id": "odcinek-11-6",
+          "label": "DENY",
+          "physical_seen": 79
+        }
+      ],
+      "wrong": 0
+    }
+  },
+  "pre_read_capability": true,
+  "primary": [
+    "1_5010404^N+",
+    "1_5010425^N+",
+    "5_5020557^N+"
+  ],
+  "requests_per_method": 66,
+  "supplemental_same_evidence": {
+    "abstained": 0,
+    "correct": 60,
+    "wrong": 0
+  },
+  "whole_task_advantage": false
+}

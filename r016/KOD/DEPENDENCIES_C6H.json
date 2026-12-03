@@ -1,0 +1,10 @@
+{
+  "parent_id": "P1_R070C6I_C6G_LOOPBACK_RECOVERY_R001R1_20261103",
+  "parent_native_sha256": "a98fea1069fa8867ff324cd8f04211f13448a0a75c273c87ba793a38cd36045e",
+  "parent_manifest_files": 286,
+  "parent_source_code_files": 244,
+  "original_frozen_flow_adapter": "native_src/frozen/FLOW_ADAPTER_R060C.py",
+  "original_source_module": "RUN_M3B.py",
+  "new_files": ["RUN_C6H.py", "CPBRIDGE_C6H.py", "AUDIT_C6H.py", "NEGATIVES_C6H.py", "SELFTEST_C6H.py"],
+  "scope": "one live three-origin E1->15_delta_subsets->Ychild test, no historical C6G rerun"
+}

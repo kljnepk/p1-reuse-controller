@@ -1,0 +1,58 @@
+{
+  "closed_or_advanced": [
+    {
+      "id": "G1",
+      "status": "MAPPING_WRITTEN",
+      "work": "Każdy punkt 1(a–i), 2–15 ma kod, dowód, odmowę i granicę."
+    },
+    {
+      "id": "G2",
+      "status": "IMPLEMENTED_LOCAL_PASS_NATIVE_PENDING",
+      "work": "Tryby ACTIVE i CONSENSUS w jednym kontrolerze z kolejką, anulowaniem i zmianą rewizji; zapis wyniku przed zmianą H jest odzyskiwalny."
+    },
+    {
+      "id": "G4",
+      "status": "TECHNICAL_MAPPING_WRITTEN_NATIVE_C6V_PENDING",
+      "work": "Techniczne mapowanie systemu, programu i nośnika, zależne od punktu 1."
+    },
+    {
+      "id": "G3_CHECKPOINTS",
+      "status": "IMPLEMENTED_AND_QUALIFIED_LOCAL_NATIVE_PENDING",
+      "work": "W aktualnym C6W: CP3, cofnięcie do CP2 i CP1, odmowa wszystkich wersji i kontekstów, podwójne podstawienie, ponowne sprawdzenie tuż przed I/O oraz restart po STOP."
+    }
+  ],
+  "current_acceptance": {
+    "goal_unchanged": "FULL_P1_STEPWISE",
+    "native_c6v": "ACCEPTED_536_MANIFEST_415_SOURCES",
+    "native_c6w": "PENDING"
+  },
+  "goal": "Pełny P1 według przypiętego tekstu, krok po kroku",
+  "next_required_work": [
+    {
+      "id": "G5",
+      "priority": 2,
+      "status": "OPEN_CURRENT_PATH_QUALIFICATION",
+      "work": "Włączyć wariant predykatu trzech współrzędnych do aktualnego kontrolera i jego kolejki; wykazać rzeczywiste późniejsze użycie oraz odniesienie."
+    },
+    {
+      "id": "G6",
+      "priority": 3,
+      "status": "OPEN_COMBINED_PATH_QUALIFICATION",
+      "work": "Sprawdzić jeden ciągły scenariusz CONSENSUS: wiele H, późne odniesienie, zmiana rewizji, pusty H, pozostawienie OFF i fizyczny fallback."
+    },
+    {
+      "id": "G7",
+      "priority": 4,
+      "status": "OPEN_FINAL_ACCEPTANCE",
+      "work": "Zamknąć odbiór jednej aktualnej wersji i kompletną macierz 1(a–i), 2–15 po natywnym wykonaniu; osobno sprawdzić mapowanie kontekstu zakresu cache z punktu 10, bez utożsamiania go ze zgodnością checkpointów."
+    }
+  ],
+  "profile_limits_not_automatically_missing_requirements": [
+    "Jeden host z rzeczywistymi osobnymi usługami i HTTP",
+    "Znany prywatny kontrakt u certyfikatora; uczący nie otrzymuje funkcji prawdy",
+    "Skończony jawny język relacji",
+    "Brak migracji żywej usługi, restartu usługi i partycji sieci",
+    "Brak benchmarku przewagi SOTA"
+  ],
+  "scope_rule": "Pełny P1 nie oznacza arbitralnie dołożonych funkcji produktu. Nie przyznawać pełnego statusu na podstawie samych historycznych kontrolerów ani zsumowanych testów. Liczba kolejnych wydań zależy od wyników powyższych prób."
+}

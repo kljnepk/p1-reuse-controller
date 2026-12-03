@@ -1,0 +1,428 @@
+{
+  "external_human_replication": null,
+  "linux_container_image": "python@sha256:94c362db08c5b38857943d31b10558ff1856e918605c474d205d72a534929d4e",
+  "linux_container_uid": 501,
+  "linux_network": "none",
+  "macos_build": "25G241",
+  "macos_ci_python_distribution": {
+    "name": "python-build-standalone 20250409 macOS x86_64 install_only",
+    "sha256": "d0d51fa22c0e99b58de1b1b4baeca467d6fd0a1424c7509ea280c0796306c481"
+  },
+  "macos_version": "26.7.1",
+  "portable_summary_sha256": {
+    "classes": "4fa6e78d7ed634269918cb04df310b331f830284d6c4e3f8110244f7482a4759",
+    "files": "45298e9f4f78be41fe7bc71b2bb1acec997201731113c67c22b4d216c81d9d7e",
+    "git": "5e3a414df8219772831e94acde3a0a73e9027c3b8390694c1972c469399cda64",
+    "gtfs": "96e5bd400a855495abe99886e31861985a85d92b851e95b2b111a7ee26ca9181",
+    "parser": "ef48fde4af59e9719e0e70bd94bc70e3e0d57eb55742581cda0e3b42fbc0cbc5",
+    "policy": "45b909207f84277fbb86a2dc0c5a18e8f49eea886f17eeb5658c24d450be1342",
+    "quickstart": "5cd36faaf4d5bf31ef804e6629569b69ac1f4c731608f4585d829eddda231d13",
+    "r016": "2e6767f531d2f140e993b6536bc7c3198f67739532f2b701fc041de60f16d8a7",
+    "r017": "5580d60fbf61c070820bf673b1c78dbe1d7c272f447996760658e89f18d02142",
+    "sql": "815cf5192b2eafea91a39d459e8b33dfd49aa1904fa2f5d0d100bda5dec2f8a2",
+    "values": "ce2f697ba6d3fa80557fd8f751e30a9c2d5709bed11edf2684e4394222bc039b"
+  },
+  "remote_github_actions_run": null,
+  "runs": {
+    "linux-3.10.21": {
+      "checkout": {
+        "arch": "x86_64",
+        "commit": "29348a355f4d55704816a50278938eaf3c1c8d54",
+        "final_integrity": "Publication verified: 1012 SHA-256 entries.",
+        "git": "git version 2.39.5",
+        "initial_integrity": "Publication verified: 1012 SHA-256 entries.",
+        "kernel": "7.0.12-linuxkit",
+        "manifest_sha256": "aff08becfcb2c69f10b939f91a86eb72da7230b3f36f57ce464100423b90134f",
+        "os": "Linux",
+        "python": "3.10.21",
+        "sqlite": "3.40.1",
+        "started_utc": "2026-12-02T13:46:18.348841+00:00",
+        "suite_exit": 0,
+        "tree": "e200086f81cf763f03fe38e51a2d0f964c4bce6d",
+        "venv_without_pip": true,
+        "working_tree_clean": true
+      },
+      "execution": {
+        "environment": {
+          "architecture": "x86_64",
+          "python": "3.10.21",
+          "sqlite": "3.40.1",
+          "system": "Linux"
+        },
+        "results": {
+          "classes": {
+            "exit": 0,
+            "seconds": 14.76,
+            "summary_sha256": "4fa6e78d7ed634269918cb04df310b331f830284d6c4e3f8110244f7482a4759"
+          },
+          "demo": {
+            "exit": 0,
+            "seconds": 3.68
+          },
+          "files": {
+            "exit": 0,
+            "seconds": 45.89,
+            "summary_sha256": "45298e9f4f78be41fe7bc71b2bb1acec997201731113c67c22b4d216c81d9d7e"
+          },
+          "git": {
+            "exit": 0,
+            "seconds": 93.62,
+            "summary_sha256": "5e3a414df8219772831e94acde3a0a73e9027c3b8390694c1972c469399cda64"
+          },
+          "gtfs": {
+            "exit": 0,
+            "seconds": 172.47,
+            "summary_sha256": "96e5bd400a855495abe99886e31861985a85d92b851e95b2b111a7ee26ca9181"
+          },
+          "parser": {
+            "exit": 0,
+            "seconds": 46.68,
+            "summary_sha256": "ef48fde4af59e9719e0e70bd94bc70e3e0d57eb55742581cda0e3b42fbc0cbc5"
+          },
+          "policy": {
+            "exit": 0,
+            "seconds": 188.8,
+            "summary_sha256": "45b909207f84277fbb86a2dc0c5a18e8f49eea886f17eeb5658c24d450be1342"
+          },
+          "quickstart": {
+            "exit": 0,
+            "seconds": 6.61,
+            "summary_sha256": "5cd36faaf4d5bf31ef804e6629569b69ac1f4c731608f4585d829eddda231d13"
+          },
+          "r016": {
+            "exit": 0,
+            "seconds": 276.42,
+            "summary_sha256": "2e6767f531d2f140e993b6536bc7c3198f67739532f2b701fc041de60f16d8a7"
+          },
+          "r017": {
+            "exit": 0,
+            "seconds": 128.68,
+            "summary_sha256": "5580d60fbf61c070820bf673b1c78dbe1d7c272f447996760658e89f18d02142"
+          },
+          "r018-joint": {
+            "exit": 0
+          },
+          "sql": {
+            "exit": 0,
+            "seconds": 82.81,
+            "summary_sha256": "815cf5192b2eafea91a39d459e8b33dfd49aa1904fa2f5d0d100bda5dec2f8a2"
+          },
+          "unit": {
+            "exit": 0,
+            "seconds": 1.18
+          },
+          "values": {
+            "exit": 0,
+            "seconds": 17.76,
+            "summary_sha256": "ce2f697ba6d3fa80557fd8f751e30a9c2d5709bed11edf2684e4394222bc039b"
+          }
+        },
+        "started_utc": "2026-12-02T13:46:18.511397+00:00"
+      },
+      "test_methods": {
+        "demo": 14,
+        "unit": 10
+      }
+    },
+    "macos-3.10.11": {
+      "checkout": {
+        "arch": "x86_64",
+        "commit": "29348a355f4d55704816a50278938eaf3c1c8d54",
+        "final_integrity": "Publication verified: 1012 SHA-256 entries.",
+        "git": "git version 2.50.1 (Apple Git-155)",
+        "initial_integrity": "Publication verified: 1012 SHA-256 entries.",
+        "kernel": "25.6.0",
+        "manifest_sha256": "aff08becfcb2c69f10b939f91a86eb72da7230b3f36f57ce464100423b90134f",
+        "os": "Darwin",
+        "python": "3.10.11",
+        "sqlite": "3.40.1",
+        "started_utc": "2026-12-02T13:47:50.314150+00:00",
+        "suite_exit": 0,
+        "tree": "e200086f81cf763f03fe38e51a2d0f964c4bce6d",
+        "venv_without_pip": true,
+        "working_tree_clean": true
+      },
+      "execution": {
+        "environment": {
+          "architecture": "x86_64",
+          "python": "3.10.11",
+          "sqlite": "3.40.1",
+          "system": "Darwin"
+        },
+        "results": {
+          "classes": {
+            "exit": 0,
+            "seconds": 12.3,
+            "summary_sha256": "4fa6e78d7ed634269918cb04df310b331f830284d6c4e3f8110244f7482a4759"
+          },
+          "demo": {
+            "exit": 0,
+            "seconds": 4.1
+          },
+          "files": {
+            "exit": 0,
+            "seconds": 55.48,
+            "summary_sha256": "45298e9f4f78be41fe7bc71b2bb1acec997201731113c67c22b4d216c81d9d7e"
+          },
+          "git": {
+            "exit": 0,
+            "seconds": 164.13,
+            "summary_sha256": "5e3a414df8219772831e94acde3a0a73e9027c3b8390694c1972c469399cda64"
+          },
+          "gtfs": {
+            "exit": 0,
+            "seconds": 195.49,
+            "summary_sha256": "96e5bd400a855495abe99886e31861985a85d92b851e95b2b111a7ee26ca9181"
+          },
+          "parser": {
+            "exit": 0,
+            "seconds": 46.15,
+            "summary_sha256": "ef48fde4af59e9719e0e70bd94bc70e3e0d57eb55742581cda0e3b42fbc0cbc5"
+          },
+          "policy": {
+            "exit": 0,
+            "seconds": 125.25,
+            "summary_sha256": "45b909207f84277fbb86a2dc0c5a18e8f49eea886f17eeb5658c24d450be1342"
+          },
+          "quickstart": {
+            "exit": 0,
+            "seconds": 4.07,
+            "summary_sha256": "5cd36faaf4d5bf31ef804e6629569b69ac1f4c731608f4585d829eddda231d13"
+          },
+          "r016": {
+            "exit": 0,
+            "seconds": 226.51,
+            "summary_sha256": "2e6767f531d2f140e993b6536bc7c3198f67739532f2b701fc041de60f16d8a7"
+          },
+          "r017": {
+            "exit": 0,
+            "seconds": 105.14,
+            "summary_sha256": "5580d60fbf61c070820bf673b1c78dbe1d7c272f447996760658e89f18d02142"
+          },
+          "r018-joint": {
+            "exit": 0
+          },
+          "sql": {
+            "exit": 0,
+            "seconds": 63.7,
+            "summary_sha256": "815cf5192b2eafea91a39d459e8b33dfd49aa1904fa2f5d0d100bda5dec2f8a2"
+          },
+          "unit": {
+            "exit": 0,
+            "seconds": 1.23
+          },
+          "values": {
+            "exit": 0,
+            "seconds": 14.7,
+            "summary_sha256": "ce2f697ba6d3fa80557fd8f751e30a9c2d5709bed11edf2684e4394222bc039b"
+          }
+        },
+        "started_utc": "2026-12-02T13:47:50.413842+00:00"
+      },
+      "test_methods": {
+        "demo": 14,
+        "unit": 10
+      }
+    },
+    "macos-3.12.10": {
+      "checkout": {
+        "arch": "x86_64",
+        "commit": "29348a355f4d55704816a50278938eaf3c1c8d54",
+        "final_integrity": "Publication verified: 1012 SHA-256 entries.",
+        "git": "git version 2.50.1 (Apple Git-155)",
+        "initial_integrity": "Publication verified: 1012 SHA-256 entries.",
+        "kernel": "25.6.0",
+        "manifest_sha256": "aff08becfcb2c69f10b939f91a86eb72da7230b3f36f57ce464100423b90134f",
+        "os": "Darwin",
+        "python": "3.12.10",
+        "sqlite": "3.47.1",
+        "started_utc": "2026-12-02T13:59:49.873865+00:00",
+        "suite_exit": 0,
+        "tree": "e200086f81cf763f03fe38e51a2d0f964c4bce6d",
+        "venv_without_pip": true,
+        "working_tree_clean": true
+      },
+      "execution": {
+        "environment": {
+          "architecture": "x86_64",
+          "python": "3.12.10",
+          "sqlite": "3.47.1",
+          "system": "Darwin"
+        },
+        "results": {
+          "classes": {
+            "exit": 0,
+            "seconds": 16.05,
+            "summary_sha256": "4fa6e78d7ed634269918cb04df310b331f830284d6c4e3f8110244f7482a4759"
+          },
+          "demo": {
+            "exit": 0,
+            "seconds": 3.87
+          },
+          "files": {
+            "exit": 0,
+            "seconds": 54.78,
+            "summary_sha256": "45298e9f4f78be41fe7bc71b2bb1acec997201731113c67c22b4d216c81d9d7e"
+          },
+          "git": {
+            "exit": 0,
+            "seconds": 161.24,
+            "summary_sha256": "5e3a414df8219772831e94acde3a0a73e9027c3b8390694c1972c469399cda64"
+          },
+          "gtfs": {
+            "exit": 0,
+            "seconds": 172.06,
+            "summary_sha256": "96e5bd400a855495abe99886e31861985a85d92b851e95b2b111a7ee26ca9181"
+          },
+          "parser": {
+            "exit": 0,
+            "seconds": 38.45,
+            "summary_sha256": "ef48fde4af59e9719e0e70bd94bc70e3e0d57eb55742581cda0e3b42fbc0cbc5"
+          },
+          "policy": {
+            "exit": 0,
+            "seconds": 160.53,
+            "summary_sha256": "45b909207f84277fbb86a2dc0c5a18e8f49eea886f17eeb5658c24d450be1342"
+          },
+          "quickstart": {
+            "exit": 0,
+            "seconds": 5.99,
+            "summary_sha256": "5cd36faaf4d5bf31ef804e6629569b69ac1f4c731608f4585d829eddda231d13"
+          },
+          "r016": {
+            "exit": 0,
+            "seconds": 255.46,
+            "summary_sha256": "2e6767f531d2f140e993b6536bc7c3198f67739532f2b701fc041de60f16d8a7"
+          },
+          "r017": {
+            "exit": 0,
+            "seconds": 120.61,
+            "summary_sha256": "5580d60fbf61c070820bf673b1c78dbe1d7c272f447996760658e89f18d02142"
+          },
+          "r018-joint": {
+            "exit": 0
+          },
+          "sql": {
+            "exit": 0,
+            "seconds": 69.22,
+            "summary_sha256": "815cf5192b2eafea91a39d459e8b33dfd49aa1904fa2f5d0d100bda5dec2f8a2"
+          },
+          "unit": {
+            "exit": 0,
+            "seconds": 1.29
+          },
+          "values": {
+            "exit": 0,
+            "seconds": 19.53,
+            "summary_sha256": "ce2f697ba6d3fa80557fd8f751e30a9c2d5709bed11edf2684e4394222bc039b"
+          }
+        },
+        "started_utc": "2026-12-02T13:59:50.000828+00:00"
+      },
+      "test_methods": {
+        "demo": 14,
+        "unit": 10
+      }
+    },
+    "macos-3.12.16": {
+      "checkout": {
+        "arch": "x86_64",
+        "commit": "29348a355f4d55704816a50278938eaf3c1c8d54",
+        "final_integrity": "Publication verified: 1012 SHA-256 entries.",
+        "git": "git version 2.50.1 (Apple Git-155)",
+        "initial_integrity": "Publication verified: 1012 SHA-256 entries.",
+        "kernel": "25.6.0",
+        "manifest_sha256": "aff08becfcb2c69f10b939f91a86eb72da7230b3f36f57ce464100423b90134f",
+        "os": "Darwin",
+        "python": "3.12.16",
+        "sqlite": "3.53.1",
+        "started_utc": "2026-12-02T13:48:20.699928+00:00",
+        "suite_exit": 0,
+        "tree": "e200086f81cf763f03fe38e51a2d0f964c4bce6d",
+        "venv_without_pip": true,
+        "working_tree_clean": true
+      },
+      "execution": {
+        "environment": {
+          "architecture": "x86_64",
+          "python": "3.12.16",
+          "sqlite": "3.53.1",
+          "system": "Darwin"
+        },
+        "results": {
+          "classes": {
+            "exit": 0,
+            "seconds": 20.18,
+            "summary_sha256": "4fa6e78d7ed634269918cb04df310b331f830284d6c4e3f8110244f7482a4759"
+          },
+          "demo": {
+            "exit": 0,
+            "seconds": 9.28
+          },
+          "files": {
+            "exit": 0,
+            "seconds": 46.5,
+            "summary_sha256": "45298e9f4f78be41fe7bc71b2bb1acec997201731113c67c22b4d216c81d9d7e"
+          },
+          "git": {
+            "exit": 0,
+            "seconds": 174.29,
+            "summary_sha256": "5e3a414df8219772831e94acde3a0a73e9027c3b8390694c1972c469399cda64"
+          },
+          "gtfs": {
+            "exit": 0,
+            "seconds": 173.28,
+            "summary_sha256": "96e5bd400a855495abe99886e31861985a85d92b851e95b2b111a7ee26ca9181"
+          },
+          "parser": {
+            "exit": 0,
+            "seconds": 39.46,
+            "summary_sha256": "ef48fde4af59e9719e0e70bd94bc70e3e0d57eb55742581cda0e3b42fbc0cbc5"
+          },
+          "policy": {
+            "exit": 0,
+            "seconds": 125.05,
+            "summary_sha256": "45b909207f84277fbb86a2dc0c5a18e8f49eea886f17eeb5658c24d450be1342"
+          },
+          "quickstart": {
+            "exit": 0,
+            "seconds": 9.6,
+            "summary_sha256": "5cd36faaf4d5bf31ef804e6629569b69ac1f4c731608f4585d829eddda231d13"
+          },
+          "r016": {
+            "exit": 0,
+            "seconds": 213.55,
+            "summary_sha256": "2e6767f531d2f140e993b6536bc7c3198f67739532f2b701fc041de60f16d8a7"
+          },
+          "r017": {
+            "exit": 0,
+            "seconds": 100.69,
+            "summary_sha256": "5580d60fbf61c070820bf673b1c78dbe1d7c272f447996760658e89f18d02142"
+          },
+          "r018-joint": {
+            "exit": 0
+          },
+          "sql": {
+            "exit": 0,
+            "seconds": 60.14,
+            "summary_sha256": "815cf5192b2eafea91a39d459e8b33dfd49aa1904fa2f5d0d100bda5dec2f8a2"
+          },
+          "unit": {
+            "exit": 0,
+            "seconds": 1.57
+          },
+          "values": {
+            "exit": 0,
+            "seconds": 23.73,
+            "summary_sha256": "ce2f697ba6d3fa80557fd8f751e30a9c2d5709bed11edf2684e4394222bc039b"
+          }
+        },
+        "started_utc": "2026-12-02T13:48:20.803719+00:00"
+      },
+      "test_methods": {
+        "demo": 14,
+        "unit": 10
+      }
+    }
+  }
+}

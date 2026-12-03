@@ -1,0 +1,40 @@
+{
+  "controls": "Direct physical parser per request and a simple cache that erases redundant fractional trailing zeros for just this literal grammar. No training labels from P1 given to baselines. Include initial request and all held requests in independent costs, count all P1 TARGET reads including canaries, subsets and retrospective audits. Compare semantically correct end results and distinguish a paid reference, a witnessed historical error and an unchecked cache use. More than one spelling does not imply identical arbitrary outputs.",
+  "fault": "One separate run uses the real argparse with an explicitly changed decimal converter at the first audited new padding, making the numeric output different while acceptance stays the same. Require durable contradiction, no rewriting past deliveries and no additional unsafe delivery under an old certificate. Additional recovery tests interrupt after early delivery, after remote commit, and at unchecked result publication; retry without duplicate or phantom verification.",
+  "panels": {
+    "blad": {
+      "audit_every": 3,
+      "initial": "separate negative scientific",
+      "magnitudes": [
+        60,
+        63
+      ],
+      "second": "attached positive decimal",
+      "trained_bits": [
+        "separate",
+        "negative",
+        "exponent"
+      ]
+    },
+    "liczba": {
+      "audit_every": 3,
+      "initial": "+40",
+      "magnitudes": [
+        40,
+        43,
+        47
+      ],
+      "second": "-43",
+      "trained_bits": [
+        "magnitude",
+        "negative"
+      ]
+    }
+  },
+  "parent": "0acc38c81534076d9cc5c11ef3f9fbf3e5a11e9c833666c2963845f838509a93",
+  "parser": "7cc582dcb3b76e2c957f78a3f74e9809d6c311d6aab7bcaa2c9954d0cbff5f30",
+  "result": "Equality of tagged complete payload: finite IEEE-754 binary64 (hex, including signed zero), or argparse.ArgumentError with argument name and message. Only an equivalent stored full result can be supplied by a repaired rule. The complement may contain many distinct values and errors.",
+  "samples": "Padding is the number of zeros after the decimal point; it changes the actual argv. Calibrate at 1 and 5 zeros. Numeric panel holds lengths 2,3,4, all magnitudes and both signs, fixed attached decimal. Error panel holds lengths 2,3,4 with all eight syntax flag combinations at magnitude 60. In each panel include an extra change outside the validated representatives and an out-of-G1 request. All forecasts use the running controller. Validate independent fresh argv and actual parser response offline.",
+  "scope": "One trusted host, finite inputs, one exact neutral equality class anchored to E1 per run. Recheck historical R012 evidence and legacy executable parity. Unit under the audit is the parser value/error API, not unexposed Python stack or CLI stderr. Chronology from durable process logs. No patentability or universal gain inference.",
+  "title": "P1_WARTOSC_R013"
+}

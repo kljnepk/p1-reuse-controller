@@ -4,14 +4,19 @@ permissions:
   contents: read
 jobs:
   test:
+    # The rules for main require this check name for the original matrix entries.
+    name: test (${{ matrix.os }}, ${{ matrix.python }})
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         include:
-          - {os: ubuntu-24.04, python: "3.10"}
-          - {os: ubuntu-24.04, python: "3.13"}
-          - {os: macos-15, python: "3.12"}
+          - {os: ubuntu-24.04, arch: x64, python: "3.10"}
+          - {os: ubuntu-24.04, arch: x64, python: "3.13"}
+          - {os: ubuntu-24.04-arm, arch: arm64, python: "3.10"}
+          - {os: macos-15, arch: arm64, python: "3.12"}
+          - {os: macos-26-intel, arch: x64, python: "3.12"}
+          - {os: macos-26, arch: arm64, python: "3.12"}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -19,5 +24,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: ${{ matrix.python }}
+          architecture: ${{ matrix.arch }}
+      - name: Verify native CPU architecture
+        run: python -I -B -S .github/scripts/check_runner.py ${{ matrix.arch }}
       - name: Test the controller and reproduce the checked-in evidence
         run: python -B -m unittest discover -s tests -v

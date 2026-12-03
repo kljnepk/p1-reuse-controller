@@ -1,0 +1,6 @@
+{
+  "kind": "Proba uzupelniajaca po wykonaniu trzech pierwotnych profili",
+  "configuration": "Wez konfiguracje ordinary i zmien tylko audit_every z 1 na 3. Pozostaw ten sam konwerter i jego wyjatek 40.000.",
+  "order": ["nauka-short", "nauka-long", "zdrowa-2", "wyjatek-long-z3 (zatrzymaj po wylaczeniu galezi)", "zdrowa-3 (pelna odpowiedz w czasie zatrzymania)", "wznow wyjatek", "zdrowa-4", "uszkodzona-po"],
+  "acceptance": "Obie klasy przechodza rzeczywista nauke. Porownaj pelny wynik dla kazdego klienta z osobnym uruchomieniem parsera. Podczas naprawy i po niej wymagaj poprawnych odpowiedzi z zachowanego dowodu zdrowej klasy oraz braku jakiegokolwiek uruchomienia badanego parsera dla obu dokladnych list argv przez caly test. Policz wszystkie wywolania uczace i kontrolne, zachowaj bledny skutek w uszkodzonej klasie."
+}

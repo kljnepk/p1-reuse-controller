@@ -1,0 +1,371 @@
+{
+  "blocks": [
+    {
+      "id": "N128_R3",
+      "order": [
+        "FULL",
+        "MEMO",
+        "CP2"
+      ],
+      "repeat": 3,
+      "rows_per_stage": 128,
+      "seed": 20261120
+    },
+    {
+      "id": "N131072_R1",
+      "order": [
+        "FULL",
+        "CP2",
+        "MEMO"
+      ],
+      "repeat": 1,
+      "rows_per_stage": 131072,
+      "seed": 20261118
+    },
+    {
+      "id": "N131072_R4",
+      "order": [
+        "CP2",
+        "FULL",
+        "MEMO"
+      ],
+      "repeat": 4,
+      "rows_per_stage": 131072,
+      "seed": 20261121
+    },
+    {
+      "id": "N128_R5",
+      "order": [
+        "CP2",
+        "FULL",
+        "MEMO"
+      ],
+      "repeat": 5,
+      "rows_per_stage": 128,
+      "seed": 20261122
+    },
+    {
+      "id": "N0_R0",
+      "order": [
+        "CP2",
+        "MEMO",
+        "FULL"
+      ],
+      "repeat": 0,
+      "rows_per_stage": 0,
+      "seed": 20261117
+    },
+    {
+      "id": "N32768_R2",
+      "order": [
+        "FULL",
+        "MEMO",
+        "CP2"
+      ],
+      "repeat": 2,
+      "rows_per_stage": 32768,
+      "seed": 20261119
+    },
+    {
+      "id": "N128_R1",
+      "order": [
+        "MEMO",
+        "FULL",
+        "CP2"
+      ],
+      "repeat": 1,
+      "rows_per_stage": 128,
+      "seed": 20261118
+    },
+    {
+      "id": "N128_R4",
+      "order": [
+        "MEMO",
+        "CP2",
+        "FULL"
+      ],
+      "repeat": 4,
+      "rows_per_stage": 128,
+      "seed": 20261121
+    },
+    {
+      "id": "N131072_R0",
+      "order": [
+        "CP2",
+        "MEMO",
+        "FULL"
+      ],
+      "repeat": 0,
+      "rows_per_stage": 131072,
+      "seed": 20261117
+    },
+    {
+      "id": "N2048_R1",
+      "order": [
+        "CP2",
+        "MEMO",
+        "FULL"
+      ],
+      "repeat": 1,
+      "rows_per_stage": 2048,
+      "seed": 20261118
+    },
+    {
+      "id": "N2048_R0",
+      "order": [
+        "MEMO",
+        "FULL",
+        "CP2"
+      ],
+      "repeat": 0,
+      "rows_per_stage": 2048,
+      "seed": 20261117
+    },
+    {
+      "id": "N128_R2",
+      "order": [
+        "CP2",
+        "MEMO",
+        "FULL"
+      ],
+      "repeat": 2,
+      "rows_per_stage": 128,
+      "seed": 20261119
+    },
+    {
+      "id": "N2048_R3",
+      "order": [
+        "CP2",
+        "FULL",
+        "MEMO"
+      ],
+      "repeat": 3,
+      "rows_per_stage": 2048,
+      "seed": 20261120
+    },
+    {
+      "id": "N2048_R2",
+      "order": [
+        "FULL",
+        "MEMO",
+        "CP2"
+      ],
+      "repeat": 2,
+      "rows_per_stage": 2048,
+      "seed": 20261119
+    },
+    {
+      "id": "N0_R1",
+      "order": [
+        "CP2",
+        "FULL",
+        "MEMO"
+      ],
+      "repeat": 1,
+      "rows_per_stage": 0,
+      "seed": 20261118
+    },
+    {
+      "id": "N2048_R4",
+      "order": [
+        "MEMO",
+        "CP2",
+        "FULL"
+      ],
+      "repeat": 4,
+      "rows_per_stage": 2048,
+      "seed": 20261121
+    },
+    {
+      "id": "N0_R2",
+      "order": [
+        "MEMO",
+        "FULL",
+        "CP2"
+      ],
+      "repeat": 2,
+      "rows_per_stage": 0,
+      "seed": 20261119
+    },
+    {
+      "id": "N0_R4",
+      "order": [
+        "FULL",
+        "CP2",
+        "MEMO"
+      ],
+      "repeat": 4,
+      "rows_per_stage": 0,
+      "seed": 20261121
+    },
+    {
+      "id": "N0_R3",
+      "order": [
+        "MEMO",
+        "CP2",
+        "FULL"
+      ],
+      "repeat": 3,
+      "rows_per_stage": 0,
+      "seed": 20261120
+    },
+    {
+      "id": "N131072_R3",
+      "order": [
+        "MEMO",
+        "CP2",
+        "FULL"
+      ],
+      "repeat": 3,
+      "rows_per_stage": 131072,
+      "seed": 20261120
+    },
+    {
+      "id": "N128_R0",
+      "order": [
+        "FULL",
+        "CP2",
+        "MEMO"
+      ],
+      "repeat": 0,
+      "rows_per_stage": 128,
+      "seed": 20261117
+    },
+    {
+      "id": "N32768_R3",
+      "order": [
+        "MEMO",
+        "CP2",
+        "FULL"
+      ],
+      "repeat": 3,
+      "rows_per_stage": 32768,
+      "seed": 20261120
+    },
+    {
+      "id": "N32768_R5",
+      "order": [
+        "CP2",
+        "MEMO",
+        "FULL"
+      ],
+      "repeat": 5,
+      "rows_per_stage": 32768,
+      "seed": 20261122
+    },
+    {
+      "id": "N32768_R4",
+      "order": [
+        "FULL",
+        "CP2",
+        "MEMO"
+      ],
+      "repeat": 4,
+      "rows_per_stage": 32768,
+      "seed": 20261121
+    },
+    {
+      "id": "N32768_R1",
+      "order": [
+        "MEMO",
+        "FULL",
+        "CP2"
+      ],
+      "repeat": 1,
+      "rows_per_stage": 32768,
+      "seed": 20261118
+    },
+    {
+      "id": "N32768_R0",
+      "order": [
+        "CP2",
+        "FULL",
+        "MEMO"
+      ],
+      "repeat": 0,
+      "rows_per_stage": 32768,
+      "seed": 20261117
+    },
+    {
+      "id": "N0_R5",
+      "order": [
+        "FULL",
+        "MEMO",
+        "CP2"
+      ],
+      "repeat": 5,
+      "rows_per_stage": 0,
+      "seed": 20261122
+    },
+    {
+      "id": "N2048_R5",
+      "order": [
+        "FULL",
+        "CP2",
+        "MEMO"
+      ],
+      "repeat": 5,
+      "rows_per_stage": 2048,
+      "seed": 20261122
+    },
+    {
+      "id": "N131072_R2",
+      "order": [
+        "MEMO",
+        "FULL",
+        "CP2"
+      ],
+      "repeat": 2,
+      "rows_per_stage": 131072,
+      "seed": 20261119
+    },
+    {
+      "id": "N131072_R5",
+      "order": [
+        "FULL",
+        "MEMO",
+        "CP2"
+      ],
+      "repeat": 5,
+      "rows_per_stage": 131072,
+      "seed": 20261122
+    }
+  ],
+  "correctness": "all 17 labels and prepared outputs, plus resulting hypothesis family must match; checkpoint/version refusal gates tested separately",
+  "full_raw_aggregations_per_episode": {
+    "CP2": 4,
+    "FULL": 34,
+    "MEMO": 2
+  },
+  "http_per_episode": {
+    "CP2": 81,
+    "FULL": 51,
+    "MEMO": 51
+  },
+  "id": "P1_C82_DIAGNOSTIC_REPLAY_COMPONENT_R001_20261117",
+  "levels_rows_per_stage": [
+    0,
+    128,
+    2048,
+    32768,
+    131072
+  ],
+  "limitations": [
+    "KNOWN_SINGLE_NATIVE_DIAGNOSTIC_FIXTURE",
+    "SYNTHETIC_CALIBRATION_WORKLOAD",
+    "STATIONARY_CONTEXT_DURING_TIMING",
+    "HOT_OS_FILE_CACHE_ALLOWED",
+    "COMPONENT_ABLATION_NOT_COMPLETE_C81_RUNTIME",
+    "MEMO_COMPARATOR_HAS_DECLARED_STAGE_DEPENDENCIES",
+    "NO_NOVEL_GENERALIZATION_OR_MARKET_WORKLOAD_CLAIM"
+  ],
+  "methods": [
+    "FULL",
+    "CP2",
+    "MEMO"
+  ],
+  "repeats": 6,
+  "scope": "ORIGINAL_E1_PLUS_PHYSICAL_E2_PLUS_15_NATIVE_SUBSET_TRIALS_PLUS_UNCHANGED_SYNTHESIS",
+  "target_calls_per_episode": 17,
+  "timing": "serial paired blocks; include reference preparation, checkpoint/cache writes, replay, client ledger, and synthesis; exclude process startup and corpus generation; no injected delays"
+}

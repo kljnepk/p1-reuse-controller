@@ -1,0 +1,49 @@
+{
+  "asc_order": "R006 SALT and sha256 then trip_id, within each raw length",
+  "base_ranks": [
+    1,
+    2,
+    3
+  ],
+  "evaluation": "An empirical benefit requires a correct pre-first-read decision on a genuinely new point, no excess wrong effects in its specified comparison, and an improvement on the stated metric. Zero early uses or no contradiction is reported as measured. No time measurement.",
+  "feed_sha256": "ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287",
+  "hypothesis": "A repaired branch must use a relation on at least two distinct fields and limit every later authorization to the jointly validated representative values and execution context. No transfer of a rule to a different represented trip merely because the model predicts its label.",
+  "independent_group_protocol": "identical public R009 audit dwa_pola contract and 4 input requests within each group; complete before reading labels; retain a group even if the original two labels agree",
+  "independent_group_question": "pickup",
+  "methods": [
+    "R009",
+    "R010",
+    "INDEX"
+  ],
+  "metrics": [
+    "CSV-verified final answers",
+    "committed initial errors",
+    "committed post-repair errors",
+    "correct and incorrect YCHILD commits before first TARGET read of the exact requested point",
+    "all TARGET origins per arm including setup, diagnosis and monitoring"
+  ],
+  "profiles": [
+    "jedno_pole",
+    "dwa_pola",
+    "dwa_pola_zakres",
+    "stare_postoje",
+    "stary_filtr",
+    "kontrast",
+    "relacja",
+    "limit7",
+    "nowe_10_12",
+    "nowe_13_15"
+  ],
+  "unused_rank_groups": [
+    [
+      10,
+      11,
+      12
+    ],
+    [
+      13,
+      14,
+      15
+    ]
+  ]
+}

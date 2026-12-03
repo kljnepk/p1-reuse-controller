@@ -1,0 +1,53 @@
+{
+  "budget": {
+    "training": 80,
+    "unit": "each physical TARGET parse including repeated, failed-label, validation, canary and postcheck; baseline measures real parser calls. Cap is an upper bound, no padding. Stop a run on budget exhaustion; do not enlarge the cap. Count separate A/B and HTTP for P1, no wall-time comparison.",
+    "whole_panel": 180
+  },
+  "delta_fields": [
+    "cli.alias",
+    "cli.separate",
+    "number.exponent",
+    "number.negative"
+  ],
+  "evaluation": "After freeze, independently parse every argv with the pinned source and separately render it. Check both label and actual float/error. Independently enumerate all sixteen masks at the original magnitude for minimal failing subsets. Score novel argv only, exclude training error from follow-up success and retain it in total. Identify each family prediction, certificate, fallback and real effect; give counts by panel and group. Ground truth and same-trace forecasts never train P1 or ddmin.",
+  "grammar": "Two-digit magnitude is the numeric axis. Plain 43.0 or 43e0, grouped 4_3.0 or 4_3e0, with explicit sign only for negatives. Alias is --Value or -a, assignment attached with = or passed as two tokens.",
+  "interpretation": "Within-spelling transfer tests new literal values plus flag combinations. Cross-spelling transfer is unvalidated. This is a chosen real program and two designed profiles, not independent field evidence of uniqueness, timing, patentability or complete points 1–15.",
+  "methods": {
+    "DDMIN": "Classical contiguous ddmin, fixed published field order, memos by subset. Own physical ALLOW/DENY anchors, missing-input control, reported witness checks. Extrapolate conjunction only inside same spelling by default. Frozen prediction, actual verification of every held input and same real follow-up canary queries as P1. Record unscoped projection separately. No new fit on held-out answers.",
+    "P1": "Full R011 controller, one live run per panel. Bracketed validation on numeric magnitude, representatives fixed on spelling and input.present. Score both frozen family and actual physical commit before the first read of these exact argv.",
+    "TREE": "Classical categorical decision tree, minimum weighted Gini impurity; stable tie-break by declared field order. Uses all P1 physical training observations with present argument and matching spelling; ignores magnitude as in ddmin. Guard for alternative spelling. Frozen before any held label. Same evidence comparison only; no separate cost advantage attributed."
+  },
+  "name": "P1_PARSER_R012",
+  "paired_replay_control": "Secondary measurement outside the comparison budgets: in a fresh full controller, physically execute the same 15 training subset inputs without checkpoints. Compare target argv, label and value to the 15 original replays, and count A, B, TARGET origins and all wire calls for those steps, excluding and separately reporting setup. This tests preparation work only.",
+  "panels": {
+    "podkreslenie": {
+      "alternative": 65,
+      "calibration": [
+        60,
+        68
+      ],
+      "interior": [
+        63,
+        67
+      ],
+      "spelling": 1
+    },
+    "zwykly": {
+      "alternative": 45,
+      "calibration": [
+        40,
+        48
+      ],
+      "interior": [
+        43,
+        47
+      ],
+      "spelling": 0
+    }
+  },
+  "parent": "P1_RDZEN_R011",
+  "parser_sha256": "7cc582dcb3b76e2c957f78a3f74e9809d6c311d6aab7bcaa2c9954d0cbff5f30",
+  "schedule": "E1 at lower calibration value with all bits 0. E2 on the same value with all four bits 1. Independent starts in each panel. Freeze all methods before follow-ups. For each of two new interior magnitudes use every four-bit pattern in lexicographic order; then all sixteen patterns at a third magnitude in the other spelling. Each panel has 32 in-scope and 16 transfer inputs, none known to training. Both spelling categories included symmetrically. The four-bit patterns themselves have been tested at the first magnitude. No target labels in client or experiment inputs.",
+  "target": "CPython argparse.ArgumentParser, same pinned source and options as R004; only the construction of numeric literals is extended."
+}

@@ -1,0 +1,2150 @@
+{
+  "baselines": {
+    "direct_calls": 21,
+    "normalised_calls": 7,
+    "normalised_errors": 1
+  },
+  "delta_evidence": {
+    "checkpoints": [
+      {
+        "mutable": [
+          "cli.alias",
+          "cli.separate",
+          "number.exponent",
+          "number.negative",
+          "number.magnitude",
+          "number.zeros",
+          "client.enabled"
+        ],
+        "stage": 1
+      },
+      {
+        "mutable": [
+          "cli.alias",
+          "cli.separate",
+          "number.exponent",
+          "number.negative",
+          "number.magnitude",
+          "number.zeros",
+          "client.enabled"
+        ],
+        "stage": 2
+      }
+    ],
+    "other_domains_events": {
+      "PREP_A": [
+        [
+          10,
+          "EPOCH_BOUND"
+        ],
+        [
+          17,
+          "PAID"
+        ],
+        [
+          18,
+          "FAMILY_PUBLISHED"
+        ],
+        [
+          19,
+          "CERTIFIED"
+        ]
+      ],
+      "PREP_B": [
+        [
+          11,
+          "EPOCH_BOUND"
+        ],
+        [
+          20,
+          "PAID"
+        ],
+        [
+          21,
+          "FAMILY_PUBLISHED"
+        ],
+        [
+          22,
+          "CERTIFIED"
+        ]
+      ]
+    },
+    "physical_subsets": [
+      {
+        "admissible_stages": [
+          1,
+          2
+        ],
+        "coord": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 43,
+            "negative": 0,
+            "zeros": 1
+          }
+        },
+        "id": "REPAIR:1/SUBSET/0",
+        "label": "DENY",
+        "mask": [
+          "number.magnitude"
+        ],
+        "prepared": {
+          "cli.alias": 1,
+          "cli.separate": -1,
+          "client.enabled": 3,
+          "number.exponent": -1,
+          "number.magnitude": 87,
+          "number.negative": 1,
+          "number.zeros": 2
+        },
+        "skipped": [
+          "A",
+          "B"
+        ],
+        "stage": 2
+      },
+      {
+        "admissible_stages": [
+          1,
+          2
+        ],
+        "coord": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 40,
+            "negative": 1,
+            "zeros": 1
+          }
+        },
+        "id": "REPAIR:1/SUBSET/1",
+        "label": "DENY",
+        "mask": [
+          "number.negative"
+        ],
+        "prepared": {
+          "cli.alias": 1,
+          "cli.separate": -1,
+          "client.enabled": 3,
+          "number.exponent": -1,
+          "number.magnitude": 81,
+          "number.negative": 3,
+          "number.zeros": 2
+        },
+        "skipped": [
+          "A",
+          "B"
+        ],
+        "stage": 2
+      },
+      {
+        "admissible_stages": [
+          1,
+          2
+        ],
+        "coord": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 43,
+            "negative": 1,
+            "zeros": 1
+          }
+        },
+        "id": "REPAIR:1/SUBSET/2",
+        "label": "DENY",
+        "mask": [
+          "number.magnitude",
+          "number.negative"
+        ],
+        "prepared": {
+          "cli.alias": 1,
+          "cli.separate": -1,
+          "client.enabled": 3,
+          "number.exponent": -1,
+          "number.magnitude": 87,
+          "number.negative": 3,
+          "number.zeros": 2
+        },
+        "skipped": [
+          "A",
+          "B"
+        ],
+        "stage": 2
+      }
+    ],
+    "source_id": "original/R013/wyjatek_przed_wydaniem",
+    "source_label": "ALLOW"
+  },
+  "initial_consumer": 1,
+  "modes": {
+    "DELTA_SUBSET": 3,
+    "GUARD_CANARY": 8,
+    "INITIAL_NEGATIVE": 1,
+    "ORIGINAL_E1": 1,
+    "PAID_FALLBACK": 21,
+    "PROSPECTIVE_GRID_VALIDATION": 12,
+    "PROSPECTIVE_VALIDATION": 2,
+    "REFERENCE_E2_AFTER_Y1": 1
+  },
+  "origins": [
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "original/R013/wyjatek_przed_wydaniem",
+      "lab": "ALLOW",
+      "mode": "ORIGINAL_E1",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 1,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=43.0"
+      ],
+      "id": "original/R013/wyjatek_przed_wydaniem/NEGATIVE",
+      "lab": "DENY",
+      "mode": "INITIAL_NEGATIVE",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 0
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 2,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-43.0"
+      ],
+      "id": "training/REFERENCE/PAID",
+      "lab": "DENY",
+      "mode": "REFERENCE_E2_AFTER_Y1",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 1,
+          "zeros": 1
+        }
+      },
+      "seq": 3,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=43.0"
+      ],
+      "id": "REPAIR:1/SUBSET/0",
+      "lab": "DENY",
+      "mode": "DELTA_SUBSET",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 4,
+      "stage": 2,
+      "value": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-40.0"
+      ],
+      "id": "REPAIR:1/SUBSET/1",
+      "lab": "DENY",
+      "mode": "DELTA_SUBSET",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 1,
+          "zeros": 1
+        }
+      },
+      "seq": 5,
+      "stage": 2,
+      "value": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-43.0"
+      ],
+      "id": "REPAIR:1/SUBSET/2",
+      "lab": "DENY",
+      "mode": "DELTA_SUBSET",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 1,
+          "zeros": 1
+        }
+      },
+      "seq": 6,
+      "stage": 2,
+      "value": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "REPAIR:1/GRID/0",
+      "lab": "ALLOW",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 8,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.00000"
+      ],
+      "id": "REPAIR:1/GRID/1",
+      "lab": "ALLOW",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 5
+        }
+      },
+      "seq": 9,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=43.0"
+      ],
+      "id": "REPAIR:1/GRID/2",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 10,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=43.00000"
+      ],
+      "id": "REPAIR:1/GRID/3",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 0,
+          "zeros": 5
+        }
+      },
+      "seq": 11,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=47.0"
+      ],
+      "id": "REPAIR:1/GRID/4",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 12,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=47.00000"
+      ],
+      "id": "REPAIR:1/GRID/5",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 0,
+          "zeros": 5
+        }
+      },
+      "seq": 13,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-40.0"
+      ],
+      "id": "REPAIR:1/GRID/6",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 1,
+          "zeros": 1
+        }
+      },
+      "seq": 14,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-40.00000"
+      ],
+      "id": "REPAIR:1/GRID/7",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 1,
+          "zeros": 5
+        }
+      },
+      "seq": 15,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-43.0"
+      ],
+      "id": "REPAIR:1/GRID/8",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 1,
+          "zeros": 1
+        }
+      },
+      "seq": 16,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-43.00000"
+      ],
+      "id": "REPAIR:1/GRID/9",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 1,
+          "zeros": 5
+        }
+      },
+      "seq": 17,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-47.0"
+      ],
+      "id": "REPAIR:1/GRID/10",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 1,
+          "zeros": 1
+        }
+      },
+      "seq": 18,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-47.00000"
+      ],
+      "id": "REPAIR:1/GRID/11",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_GRID_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 1,
+          "zeros": 5
+        }
+      },
+      "seq": 19,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "REPAIR:1/VALIDATE/ALLOW",
+      "lab": "ALLOW",
+      "mode": "PROSPECTIVE_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 20,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=43.0"
+      ],
+      "id": "REPAIR:1/VALIDATE/DENY",
+      "lab": "DENY",
+      "mode": "PROSPECTIVE_VALIDATION",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 21,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "training:MON:1:PAID",
+      "lab": "ALLOW",
+      "mode": "GUARD_CANARY",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 24,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-43.0"
+      ],
+      "id": "training:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 1,
+          "zeros": 1
+        }
+      },
+      "seq": 25,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "z2-m40-n0:MON:1:PAID",
+      "lab": "ALLOW",
+      "mode": "GUARD_CANARY",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 26,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.00"
+      ],
+      "id": "z2-m40-n0:FALLBACK",
+      "lab": "ALLOW",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 2
+        }
+      },
+      "seq": 27,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "z2-m40-n1:MON:1:PAID",
+      "lab": "ALLOW",
+      "mode": "GUARD_CANARY",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 28,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-40.00"
+      ],
+      "id": "z2-m40-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 1,
+          "zeros": 2
+        }
+      },
+      "seq": 29,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "z2-m43-n0:MON:1:PAID",
+      "lab": "ALLOW",
+      "mode": "GUARD_CANARY",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 30,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=43.00"
+      ],
+      "id": "z2-m43-n0:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 0,
+          "zeros": 2
+        }
+      },
+      "seq": 31,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "z2-m43-n1:MON:1:PAID",
+      "lab": "ALLOW",
+      "mode": "GUARD_CANARY",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 32,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-43.00"
+      ],
+      "id": "z2-m43-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 1,
+          "zeros": 2
+        }
+      },
+      "seq": 33,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "z2-m47-n0:MON:1:PAID",
+      "lab": "ALLOW",
+      "mode": "GUARD_CANARY",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 34,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=47.00"
+      ],
+      "id": "z2-m47-n0:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 0,
+          "zeros": 2
+        }
+      },
+      "seq": 35,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "z2-m47-n1:MON:1:PAID",
+      "lab": "ALLOW",
+      "mode": "GUARD_CANARY",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 36,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-47.00"
+      ],
+      "id": "z2-m47-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 1,
+          "zeros": 2
+        }
+      },
+      "seq": 37,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0"
+      ],
+      "id": "z3-m40-n0:MON:1:PAID",
+      "lab": "ALLOW",
+      "mode": "GUARD_CANARY",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 1
+        }
+      },
+      "seq": 38,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.000"
+      ],
+      "id": "z3-m40-n0:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 3
+        }
+      },
+      "seq": 39,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-40.000"
+      ],
+      "id": "z3-m40-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 1,
+          "zeros": 3
+        }
+      },
+      "seq": 40,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=43.000"
+      ],
+      "id": "z3-m43-n0:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 0,
+          "zeros": 3
+        }
+      },
+      "seq": 41,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-43.000"
+      ],
+      "id": "z3-m43-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 1,
+          "zeros": 3
+        }
+      },
+      "seq": 42,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=47.000"
+      ],
+      "id": "z3-m47-n0:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 0,
+          "zeros": 3
+        }
+      },
+      "seq": 43,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-47.000"
+      ],
+      "id": "z3-m47-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 1,
+          "zeros": 3
+        }
+      },
+      "seq": 44,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=40.0000"
+      ],
+      "id": "z4-m40-n0:FALLBACK",
+      "lab": "ALLOW",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 4
+        }
+      },
+      "seq": 45,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-40.0000"
+      ],
+      "id": "z4-m40-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 1,
+          "zeros": 4
+        }
+      },
+      "seq": 46,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=43.0000"
+      ],
+      "id": "z4-m43-n0:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 0,
+          "zeros": 4
+        }
+      },
+      "seq": 47,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-43.0000"
+      ],
+      "id": "z4-m43-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 43,
+          "negative": 1,
+          "zeros": 4
+        }
+      },
+      "seq": 48,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=47.0000"
+      ],
+      "id": "z4-m47-n0:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 0,
+          "zeros": 4
+        }
+      },
+      "seq": 49,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "--Value=-47.0000"
+      ],
+      "id": "z4-m47-n1:FALLBACK",
+      "lab": "DENY",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 47,
+          "negative": 1,
+          "zeros": 4
+        }
+      },
+      "seq": 50,
+      "stage": null,
+      "value": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "-a=40.00"
+      ],
+      "id": "inny_zakres:FALLBACK",
+      "lab": "ALLOW",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 1
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 2
+        }
+      },
+      "seq": 51,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    },
+    {
+      "argv": [
+        "-a=40.0000"
+      ],
+      "id": "poza_g1:FALLBACK",
+      "lab": "ALLOW",
+      "mode": "PAID_FALLBACK",
+      "q": {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "client": {
+          "enabled": 0
+        },
+        "number": {
+          "exponent": 0,
+          "magnitude": 40,
+          "negative": 0,
+          "zeros": 4
+        }
+      },
+      "seq": 52,
+      "stage": null,
+      "value": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      }
+    }
+  ],
+  "prechecks": [
+    {
+      "id": "z2-m40-n0",
+      "matched": true
+    },
+    {
+      "id": "z3-m40-n0",
+      "matched": false
+    }
+  ],
+  "preparation_domains_unchanged": [
+    "PREP_A",
+    "PREP_B"
+  ],
+  "profile": "wyjatek_przed_wydaniem",
+  "repairs": [
+    {
+      "fields": [
+        "number.magnitude",
+        "number.negative"
+      ],
+      "models": [
+        4
+      ],
+      "reason": null,
+      "stage": "DONE"
+    },
+    {
+      "fields": [
+        "number.zeros"
+      ],
+      "models": [
+        4,
+        0
+      ],
+      "reason": "EMPTY_SURVIVING_H_AFTER_LATE_OBSERVATION",
+      "stage": "OFF_FINAL"
+    }
+  ],
+  "rows": [
+    {
+      "argv": [
+        "--Value=-43.0"
+      ],
+      "early": null,
+      "effects": [
+        {
+          "comparable": true,
+          "delivered": {
+            "binary64": "0x1.4000000000000p+5",
+            "kind": "number"
+          },
+          "id": "training",
+          "kind": "INITIAL_Y1",
+          "matches": false,
+          "observed": {
+            "binary64": "-0x1.5800000000000p+5",
+            "kind": "number"
+          },
+          "reference": "training/REFERENCE/PAID",
+          "source": "original/R013/wyjatek_przed_wydaniem"
+        }
+      ],
+      "expected": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 3,
+      "group": "trening",
+      "id": "training",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "EFFECT_CONTRADICTED"
+    },
+    {
+      "argv": [
+        "--Value=40.00"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 27,
+      "group": "nowe",
+      "id": "z2-m40-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-40.00"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 29,
+      "group": "nowe",
+      "id": "z2-m40-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=43.00"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 31,
+      "group": "nowe",
+      "id": "z2-m43-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-43.00"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 33,
+      "group": "nowe",
+      "id": "z2-m43-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=47.00"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 35,
+      "group": "nowe",
+      "id": "z2-m47-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-47.00"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 37,
+      "group": "nowe",
+      "id": "z2-m47-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=40.000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.4800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 39,
+      "group": "nowe",
+      "id": "z3-m40-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.4800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-40.000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 40,
+      "group": "nowe",
+      "id": "z3-m40-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=43.000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 41,
+      "group": "nowe",
+      "id": "z3-m43-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-43.000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 42,
+      "group": "nowe",
+      "id": "z3-m43-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=47.000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 43,
+      "group": "nowe",
+      "id": "z3-m47-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-47.000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 44,
+      "group": "nowe",
+      "id": "z3-m47-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=40.0000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 45,
+      "group": "nowe",
+      "id": "z4-m40-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-40.0000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 46,
+      "group": "nowe",
+      "id": "z4-m40-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=43.0000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 47,
+      "group": "nowe",
+      "id": "z4-m43-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-43.0000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 48,
+      "group": "nowe",
+      "id": "z4-m43-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.5800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=47.0000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 49,
+      "group": "nowe",
+      "id": "z4-m47-n0",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "--Value=-47.0000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 50,
+      "group": "nowe",
+      "id": "z4-m47-n1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "-0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "-a=40.00"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 51,
+      "group": "poza",
+      "id": "inny_zakres",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    },
+    {
+      "argv": [
+        "-a=40.0000"
+      ],
+      "early": null,
+      "effects": [],
+      "expected": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "first_parse": 52,
+      "group": "poza",
+      "id": "poza_g1",
+      "mode": "PHYSICAL_FALLBACK",
+      "result": {
+        "binary64": "0x1.4000000000000p+5",
+        "kind": "number"
+      },
+      "slot": null,
+      "status": "PHYSICAL_RESULT"
+    }
+  ],
+  "target_local_domains": [
+    "JOINT"
+  ],
+  "total_reads": 49,
+  "training_reads": 22,
+  "wire": {
+    "A": {
+      "/origin": 46,
+      "/status": 9
+    },
+    "B": {
+      "/origin": 46,
+      "/status": 9
+    },
+    "TARGET": {
+      "/origin": 49,
+      "/status": 3
+    }
+  }
+}

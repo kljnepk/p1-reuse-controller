@@ -1,0 +1,37 @@
+name: Verify R016 publication
+"on": [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  public-acceptance:
+    name: R016 (${{ matrix.os }}, ${{ matrix.arch }}, Python ${{ matrix.python }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, arch: x64, python: "3.10.21", suite: all}
+          - {os: ubuntu-24.04-arm, arch: arm64, python: "3.10.21", suite: all}
+          - {os: macos-15, arch: arm64, python: "3.12.10", suite: all}
+          - {os: macos-26-intel, arch: x64, python: "3.12.10", suite: all}
+          - {os: macos-26, arch: arm64, python: "3.12.10", suite: all}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: ${{ matrix.python }}
+          architecture: ${{ matrix.arch }}
+      - name: Select native macOS acceptance Python and measure loopback lookup
+        if: runner.os == 'macOS'
+        run: bash .github/scripts/setup_macos_python.sh ${{ matrix.python }}
+      - name: Verify native CPU architecture
+        run: python -I -B -S .github/scripts/check_runner.py ${{ matrix.arch }}
+      - name: Check release integrity
+        run: python -I -B -S reproduction/verify.py
+      - name: Exercise all public experiments
+        run: python -I -B -S reproduction/suite.py --suite ${{ matrix.suite }} --jobs 2 --work "$RUNNER_TEMP/p1-results"
+      - name: Compare fresh outputs with published portable results
+        run: python -I -B -S reproduction/compare_results.py "$RUNNER_TEMP/p1-results"

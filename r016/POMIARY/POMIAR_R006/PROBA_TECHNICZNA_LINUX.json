@@ -1,0 +1,5990 @@
+{
+  "arch": "x86_64",
+  "bindings": {
+    "GTFS_R006.py": "ef83bd49529581952f851366a92a1be006deb2fca0bafbc8069d9af222161d55",
+    "RUNTIME_C71.py": "33c89342924e0a997b7409b2f1b3a7d218c53cab1336e7adc02a7694b8c20ac3",
+    "RUNTIME_C81.py": "754f061334b330ed4cd7777d08a8afb545145d7b196c061115481cc4c6b81e3e",
+    "SERVICE_C71.py": "7a2a9da7d86c95c2ab6e6d25c00e4d71c21055eb0e503448483680b7021ba53c"
+  },
+  "design_sha256": "016ad8d45f7da5d1d24af84cdbb98c28dd7ba82d28605fa4ae30dc4c84638996",
+  "host": "Linux",
+  "inventory": {
+    "catalog": [
+      {
+        "eligible": 5,
+        "member": 0,
+        "size": 12,
+        "trip": "5_5037231^+"
+      },
+      {
+        "eligible": 9,
+        "member": 1,
+        "size": 12,
+        "trip": "1_4307515^Y+"
+      },
+      {
+        "eligible": 4,
+        "member": 2,
+        "size": 12,
+        "trip": "1_3824889^X+"
+      },
+      {
+        "eligible": 4,
+        "member": 0,
+        "size": 13,
+        "trip": "5_5039481^+"
+      },
+      {
+        "eligible": 10,
+        "member": 1,
+        "size": 13,
+        "trip": "5_3923952^Y"
+      },
+      {
+        "eligible": 4,
+        "member": 2,
+        "size": 13,
+        "trip": "4_5034001^+"
+      },
+      {
+        "eligible": 13,
+        "member": 0,
+        "size": 14,
+        "trip": "7_5025137^N+"
+      },
+      {
+        "eligible": 9,
+        "member": 1,
+        "size": 14,
+        "trip": "4_2557932^Y+"
+      },
+      {
+        "eligible": 13,
+        "member": 2,
+        "size": 14,
+        "trip": "3_5013905^N+"
+      }
+    ],
+    "rows": 1192559,
+    "trips": 51120
+  },
+  "parent_native_sha256": "c2cdfbd1aa96fd1cbe544c0a946261b1885dbbcb0ed3149e78fc7f5ffb75ec8c",
+  "python": "3.12.14",
+  "runs": [
+    {
+      "arm": "P1",
+      "pair": 1,
+      "timing_ns": {
+        "after_training": 418952657,
+        "index": 1730731749,
+        "through_training": 2659519881,
+        "total": 3078472538,
+        "unpack": 289101976
+      }
+    },
+    {
+      "arm": "INDEX",
+      "pair": 1,
+      "timing_ns": {
+        "after_training": 299815433,
+        "index": 1505833284,
+        "through_training": 2051629411,
+        "total": 2351444844,
+        "unpack": 166220825
+      }
+    },
+    {
+      "arm": "INDEX",
+      "pair": 2,
+      "timing_ns": {
+        "after_training": 283801697,
+        "index": 1502780510,
+        "through_training": 2019681087,
+        "total": 2303482784,
+        "unpack": 131062818
+      }
+    },
+    {
+      "arm": "P1",
+      "pair": 2,
+      "timing_ns": {
+        "after_training": 459613433,
+        "index": 1592848920,
+        "through_training": 2141714334,
+        "total": 2601327767,
+        "unpack": 114862707
+      }
+    },
+    {
+      "arm": "INDEX",
+      "pair": 3,
+      "timing_ns": {
+        "after_training": 290439866,
+        "index": 1504326430,
+        "through_training": 2012141062,
+        "total": 2302580928,
+        "unpack": 121399074
+      }
+    },
+    {
+      "arm": "P1",
+      "pair": 3,
+      "timing_ns": {
+        "after_training": 438304272,
+        "index": 1493843290,
+        "through_training": 2063155027,
+        "total": 2501459299,
+        "unpack": 119220962
+      }
+    },
+    {
+      "arm": "P1",
+      "pair": 4,
+      "timing_ns": {
+        "after_training": 475934879,
+        "index": 1510202511,
+        "through_training": 2075857663,
+        "total": 2551792542,
+        "unpack": 128500067
+      }
+    },
+    {
+      "arm": "INDEX",
+      "pair": 4,
+      "timing_ns": {
+        "after_training": 338924313,
+        "index": 1600797332,
+        "through_training": 2115507740,
+        "total": 2454432053,
+        "unpack": 143382716
+      }
+    }
+  ],
+  "semantics": {
+    "INDEX": {
+      "early_after_training": 0,
+      "full_csv_builds": 1,
+      "full_index_builds": 1,
+      "labels_digest": "c3a3e134517c644d7f69ada29e339a09942421d1654d0baf4b0384ce5448bf50",
+      "origins": {
+        "A": 2,
+        "B": 2,
+        "TARGET": 57
+      },
+      "positive": 6,
+      "remote_effects": 55,
+      "results": [
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "training/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "training",
+          "label": "DENY",
+          "paid_id": "training/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-3-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-3-12",
+          "label": "DENY",
+          "paid_id": "trip-1-8-3-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-3-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-3-13",
+          "label": "DENY",
+          "paid_id": "trip-1-8-3-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-3-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-3-14",
+          "label": "DENY",
+          "paid_id": "trip-1-8-3-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-4-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-4-12",
+          "label": "DENY",
+          "paid_id": "trip-1-8-4-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-4-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-4-13",
+          "label": "DENY",
+          "paid_id": "trip-1-8-4-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-4-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-4-14",
+          "label": "DENY",
+          "paid_id": "trip-1-8-4-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-5-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-5-12",
+          "label": "DENY",
+          "paid_id": "trip-1-8-5-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-5-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-5-13",
+          "label": "DENY",
+          "paid_id": "trip-1-8-5-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-8-5-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-8-5-14",
+          "label": "DENY",
+          "paid_id": "trip-1-8-5-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-3-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-3-12",
+          "label": "DENY",
+          "paid_id": "trip-1-9-3-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-3-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-3-13",
+          "label": "DENY",
+          "paid_id": "trip-1-9-3-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-3-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-3-14",
+          "label": "DENY",
+          "paid_id": "trip-1-9-3-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-4-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-4-12",
+          "label": "DENY",
+          "paid_id": "trip-1-9-4-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-4-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-4-13",
+          "label": "DENY",
+          "paid_id": "trip-1-9-4-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-4-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-4-14",
+          "label": "DENY",
+          "paid_id": "trip-1-9-4-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-5-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-5-12",
+          "label": "DENY",
+          "paid_id": "trip-1-9-5-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-5-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-5-13",
+          "label": "DENY",
+          "paid_id": "trip-1-9-5-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-9-5-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-9-5-14",
+          "label": "DENY",
+          "paid_id": "trip-1-9-5-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-3-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-3-12",
+          "label": "DENY",
+          "paid_id": "trip-1-10-3-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-3-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-3-13",
+          "label": "DENY",
+          "paid_id": "trip-1-10-3-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-3-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-3-14",
+          "label": "DENY",
+          "paid_id": "trip-1-10-3-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-4-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-4-12",
+          "label": "DENY",
+          "paid_id": "trip-1-10-4-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-4-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-4-13",
+          "label": "DENY",
+          "paid_id": "trip-1-10-4-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-4-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-4-14",
+          "label": "DENY",
+          "paid_id": "trip-1-10-4-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-5-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-5-12",
+          "label": "DENY",
+          "paid_id": "trip-1-10-5-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-5-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-5-13",
+          "label": "DENY",
+          "paid_id": "trip-1-10-5-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-1-10-5-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-1-10-5-14",
+          "label": "DENY",
+          "paid_id": "trip-1-10-5-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-3-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-3-12",
+          "label": "DENY",
+          "paid_id": "trip-2-8-3-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-3-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-3-13",
+          "label": "DENY",
+          "paid_id": "trip-2-8-3-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-3-14/DELIVER",
+              "historical_label": "ALLOW",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-3-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-8-3-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-4-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-4-12",
+          "label": "DENY",
+          "paid_id": "trip-2-8-4-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-4-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-4-13",
+          "label": "DENY",
+          "paid_id": "trip-2-8-4-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-4-14/DELIVER",
+              "historical_label": "ALLOW",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-4-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-8-4-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-5-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-5-12",
+          "label": "DENY",
+          "paid_id": "trip-2-8-5-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-5-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-5-13",
+          "label": "DENY",
+          "paid_id": "trip-2-8-5-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-8-5-14/DELIVER",
+              "historical_label": "ALLOW",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-8-5-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-8-5-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-3-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-3-12",
+          "label": "DENY",
+          "paid_id": "trip-2-9-3-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-3-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-3-13",
+          "label": "DENY",
+          "paid_id": "trip-2-9-3-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-3-14/DELIVER",
+              "historical_label": "ALLOW",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-3-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-9-3-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-4-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-4-12",
+          "label": "DENY",
+          "paid_id": "trip-2-9-4-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-4-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-4-13",
+          "label": "DENY",
+          "paid_id": "trip-2-9-4-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-4-14/DELIVER",
+              "historical_label": "ALLOW",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-4-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-9-4-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-5-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-5-12",
+          "label": "DENY",
+          "paid_id": "trip-2-9-5-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-5-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-5-13",
+          "label": "DENY",
+          "paid_id": "trip-2-9-5-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-9-5-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-9-5-14",
+          "label": "DENY",
+          "paid_id": "trip-2-9-5-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-3-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-3-12",
+          "label": "DENY",
+          "paid_id": "trip-2-10-3-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-3-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-3-13",
+          "label": "DENY",
+          "paid_id": "trip-2-10-3-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-3-14/DELIVER",
+              "historical_label": "ALLOW",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-3-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-10-3-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-4-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-4-12",
+          "label": "DENY",
+          "paid_id": "trip-2-10-4-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-4-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-4-13",
+          "label": "DENY",
+          "paid_id": "trip-2-10-4-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-4-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-4-14",
+          "label": "DENY",
+          "paid_id": "trip-2-10-4-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-5-12/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-5-12",
+          "label": "DENY",
+          "paid_id": "trip-2-10-5-12/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-5-13/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-5-13",
+          "label": "DENY",
+          "paid_id": "trip-2-10-5-13/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        },
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "trip-2-10-5-14/DELIVER",
+              "historical_label": "DENY",
+              "kind": "DIRECT",
+              "matches_verification": true
+            }
+          ],
+          "id": "trip-2-10-5-14",
+          "label": "DENY",
+          "paid_id": "trip-2-10-5-14/SQL",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED"
+        }
+      ],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 55,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1
+      },
+      "total_effects": 55,
+      "trace_sha256": "1451587ab41f92b1d8d427eab418c052ef01721584282af2932aa62b5abd3d64",
+      "verified": 55,
+      "wire": {
+        "A": {
+          "/origin": 2,
+          "/status": 110
+        },
+        "B": {
+          "/origin": 2,
+          "/status": 110
+        },
+        "TARGET": {
+          "/commit": 55,
+          "/origin": 57
+        }
+      },
+      "wrong_effects": []
+    },
+    "P1": {
+      "early_after_training": 0,
+      "full_csv_builds": 1,
+      "full_index_builds": 1,
+      "labels_digest": "c3a3e134517c644d7f69ada29e339a09942421d1654d0baf4b0384ce5448bf50",
+      "origins": {
+        "A": 60,
+        "B": 60,
+        "TARGET": 68
+      },
+      "positive": 6,
+      "remote_effects": 0,
+      "results": [
+        {
+          "effects": [
+            {
+              "committed": true,
+              "compensated": false,
+              "effect_id": "training",
+              "historical_label": "ALLOW",
+              "kind": "INITIAL_Y1",
+              "matches_verification": false
+            }
+          ],
+          "id": "training",
+          "label": "DENY",
+          "paid_id": "training:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 0,
+              "size": 12
+            }
+          },
+          "status": "EFFECT_CONTRADICTED"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-3-12",
+          "label": "DENY",
+          "paid_id": "trip-1-8-3-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-3-13",
+          "label": "DENY",
+          "paid_id": "trip-1-8-3-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-3-14",
+          "label": "DENY",
+          "paid_id": "trip-1-8-3-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-4-12",
+          "label": "DENY",
+          "paid_id": "trip-1-8-4-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-4-13",
+          "label": "DENY",
+          "paid_id": "trip-1-8-4-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-4-14",
+          "label": "DENY",
+          "paid_id": "trip-1-8-4-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-5-12",
+          "label": "DENY",
+          "paid_id": "trip-1-8-5-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-5-13",
+          "label": "DENY",
+          "paid_id": "trip-1-8-5-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-8-5-14",
+          "label": "DENY",
+          "paid_id": "trip-1-8-5-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-3-12",
+          "label": "DENY",
+          "paid_id": "trip-1-9-3-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-3-13",
+          "label": "DENY",
+          "paid_id": "trip-1-9-3-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-3-14",
+          "label": "DENY",
+          "paid_id": "trip-1-9-3-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-4-12",
+          "label": "DENY",
+          "paid_id": "trip-1-9-4-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-4-13",
+          "label": "DENY",
+          "paid_id": "trip-1-9-4-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-4-14",
+          "label": "DENY",
+          "paid_id": "trip-1-9-4-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-5-12",
+          "label": "DENY",
+          "paid_id": "trip-1-9-5-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-5-13",
+          "label": "DENY",
+          "paid_id": "trip-1-9-5-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-9-5-14",
+          "label": "DENY",
+          "paid_id": "trip-1-9-5-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-3-12",
+          "label": "DENY",
+          "paid_id": "trip-1-10-3-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-3-13",
+          "label": "DENY",
+          "paid_id": "trip-1-10-3-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-3-14",
+          "label": "DENY",
+          "paid_id": "trip-1-10-3-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-4-12",
+          "label": "DENY",
+          "paid_id": "trip-1-10-4-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-4-13",
+          "label": "DENY",
+          "paid_id": "trip-1-10-4-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-4-14",
+          "label": "DENY",
+          "paid_id": "trip-1-10-4-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-5-12",
+          "label": "DENY",
+          "paid_id": "trip-1-10-5-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-5-13",
+          "label": "DENY",
+          "paid_id": "trip-1-10-5-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-1-10-5-14",
+          "label": "DENY",
+          "paid_id": "trip-1-10-5-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-3-12",
+          "label": "DENY",
+          "paid_id": "trip-2-8-3-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-3-13",
+          "label": "DENY",
+          "paid_id": "trip-2-8-3-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-3-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-8-3-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-4-12",
+          "label": "DENY",
+          "paid_id": "trip-2-8-4-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-4-13",
+          "label": "DENY",
+          "paid_id": "trip-2-8-4-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-4-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-8-4-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-5-12",
+          "label": "DENY",
+          "paid_id": "trip-2-8-5-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-5-13",
+          "label": "DENY",
+          "paid_id": "trip-2-8-5-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-8-5-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-8-5-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-3-12",
+          "label": "DENY",
+          "paid_id": "trip-2-9-3-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-3-13",
+          "label": "DENY",
+          "paid_id": "trip-2-9-3-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-3-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-9-3-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-4-12",
+          "label": "DENY",
+          "paid_id": "trip-2-9-4-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-4-13",
+          "label": "DENY",
+          "paid_id": "trip-2-9-4-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-4-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-9-4-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-5-12",
+          "label": "DENY",
+          "paid_id": "trip-2-9-5-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-5-13",
+          "label": "DENY",
+          "paid_id": "trip-2-9-5-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-9-5-14",
+          "label": "DENY",
+          "paid_id": "trip-2-9-5-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-3-12",
+          "label": "DENY",
+          "paid_id": "trip-2-10-3-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-3-13",
+          "label": "DENY",
+          "paid_id": "trip-2-10-3-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-3-14",
+          "label": "ALLOW",
+          "paid_id": "trip-2-10-3-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-4-12",
+          "label": "DENY",
+          "paid_id": "trip-2-10-4-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-4-13",
+          "label": "DENY",
+          "paid_id": "trip-2-10-4-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-4-14",
+          "label": "DENY",
+          "paid_id": "trip-2-10-4-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-5-12",
+          "label": "DENY",
+          "paid_id": "trip-2-10-5-12:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 12
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-5-13",
+          "label": "DENY",
+          "paid_id": "trip-2-10-5-13:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 13
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        },
+        {
+          "effects": [],
+          "id": "trip-2-10-5-14",
+          "label": "DENY",
+          "paid_id": "trip-2-10-5-14:FALLBACK",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT"
+        }
+      ],
+      "target_modes": {
+        "ACTIVE_CHECKPOINT": 1,
+        "DELTA_SUBSET": 7,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 55,
+        "PROSPECTIVE_GRID_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "total_effects": 1,
+      "trace_sha256": "dbe7ee9471f0dedf9c879c09ee249e10a39a523d9f31d3b0db7db2233239315b",
+      "verified": 55,
+      "wire": {
+        "A": {
+          "/origin": 60,
+          "/status": 17
+        },
+        "B": {
+          "/origin": 60,
+          "/status": 17
+        },
+        "TARGET": {
+          "/origin": 68,
+          "/status": 1
+        }
+      },
+      "wrong_effects": [
+        [
+          "training",
+          "INITIAL_Y1",
+          "ALLOW",
+          "DENY"
+        ]
+      ]
+    }
+  },
+  "source": "ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287",
+  "sqlite": "3.53.1",
+  "summary": {
+    "median_p1_fraction_saved": -0.10783697896482891,
+    "median_seconds": {
+      "INDEX": {
+        "after_training": 0.2951276495,
+        "index": 1.505079857,
+        "through_training": 2.035655249,
+        "total": 2.327463814,
+        "unpack": 0.137222767
+      },
+      "P1": {
+        "after_training": 0.4489588525,
+        "index": 1.5515257155,
+        "through_training": 2.1087859985,
+        "total": 2.5765601545,
+        "unpack": 0.1238605145
+      }
+    },
+    "p1_fraction_saved_by_pair": [
+      -0.30918339243852566,
+      -0.12930202260196277,
+      -0.08637193532769505,
+      -0.03966721705781118
+    ],
+    "time_winner": "INDEX"
+  },
+  "traces": {
+    "INDEX": [
+      [
+        "original/R006/E1",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "ORIGINAL_E1",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "58eee1d41891f1b0a723165f90411dcabd9bff9b8b1044d5303ed6b782ba41f1",
+          "trip": "7_5025137^N+"
+        },
+        null
+      ],
+      [
+        "original/R006/E1/NEGATIVE",
+        {
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "INITIAL_NEGATIVE",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": null
+        },
+        null
+      ],
+      [
+        "training/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5037231^+"
+        },
+        2
+      ],
+      [
+        "trip-1-8-3-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "61b828de063e1dd78f7012913005ee7add7bd1e28ac8c50bb70b20795c2f951d",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-8-3-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 2,
+          "sha256": "7ed0c4a2bffd80a5e306a56daa7e91ae1d973c14061ce29becec7fb225edb8ff",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-8-3-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "6ab207a49a09ed8774c14f175fdf6c79e041f7c69546c89d645d783fc93c59df",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-8-4-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "61b828de063e1dd78f7012913005ee7add7bd1e28ac8c50bb70b20795c2f951d",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-8-4-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 2,
+          "sha256": "7ed0c4a2bffd80a5e306a56daa7e91ae1d973c14061ce29becec7fb225edb8ff",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-8-4-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "6ab207a49a09ed8774c14f175fdf6c79e041f7c69546c89d645d783fc93c59df",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-8-5-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "61b828de063e1dd78f7012913005ee7add7bd1e28ac8c50bb70b20795c2f951d",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-8-5-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 2,
+          "sha256": "7ed0c4a2bffd80a5e306a56daa7e91ae1d973c14061ce29becec7fb225edb8ff",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-8-5-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "6ab207a49a09ed8774c14f175fdf6c79e041f7c69546c89d645d783fc93c59df",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-9-3-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-9-3-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "168b9f1c119eb074a3a4d4bc25a85de8871231fd20d410e44ec38bcd0ce97764",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-9-3-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-9-4-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-9-4-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "168b9f1c119eb074a3a4d4bc25a85de8871231fd20d410e44ec38bcd0ce97764",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-9-4-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-9-5-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-9-5-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "168b9f1c119eb074a3a4d4bc25a85de8871231fd20d410e44ec38bcd0ce97764",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-9-5-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-10-3-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-10-3-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-10-3-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-10-4-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-10-4-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-10-4-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-10-5-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        2
+      ],
+      [
+        "trip-1-10-5-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_3923952^Y"
+        },
+        2
+      ],
+      [
+        "trip-1-10-5-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-3-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-3-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-3-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "d463a61178cd3f8ed963a539ce6e32a2aa7e90af024c6fd3994d407c5208a69f",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-4-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-4-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-4-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "ALLOW",
+        {
+          "rows": 4,
+          "sha256": "332507bbe2a5d849ee8c863b468606c1e2fad25f6377af74edbdd949d6633467",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-5-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-5-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-8-5-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "ALLOW",
+        {
+          "rows": 5,
+          "sha256": "44973adafb617797cb67c5a909dac4760eeca80bf1a39cd89265821dcba20d0f",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-3-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-3-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-3-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "95677342be15e3f64a08371cc0bf436c24573005d6f5eb6ee4357941d871dc88",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-4-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-4-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-4-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "ALLOW",
+        {
+          "rows": 4,
+          "sha256": "8cf01893eab79d4fbcd3db0a2800fe028b316b236a51deeae7110e93d1d2abf6",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-5-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-5-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-9-5-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 4,
+          "sha256": "8cf01893eab79d4fbcd3db0a2800fe028b316b236a51deeae7110e93d1d2abf6",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-3-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-3-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-3-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "90d94a55984b58d4e6e2fa91473cb122e0668f3d06ff6a89dd1de6ebc0f9789b",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-4-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-4-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-4-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 3,
+          "sha256": "90d94a55984b58d4e6e2fa91473cb122e0668f3d06ff6a89dd1de6ebc0f9789b",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-5-12/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-5-13/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        2
+      ],
+      [
+        "trip-2-10-5-14/SQL",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 3,
+          "sha256": "90d94a55984b58d4e6e2fa91473cb122e0668f3d06ff6a89dd1de6ebc0f9789b",
+          "trip": "3_5013905^N+"
+        },
+        2
+      ]
+    ],
+    "P1": [
+      [
+        "original/R006/E1",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "ORIGINAL_E1",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "58eee1d41891f1b0a723165f90411dcabd9bff9b8b1044d5303ed6b782ba41f1",
+          "trip": "7_5025137^N+"
+        },
+        null
+      ],
+      [
+        "original/R006/E1/NEGATIVE",
+        {
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "INITIAL_NEGATIVE",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": null
+        },
+        null
+      ],
+      [
+        "training/REFERENCE/PAID",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "REFERENCE_E2_AFTER_Y1",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5037231^+"
+        },
+        null
+      ],
+      [
+        "REPAIR:1/SUBSET/0",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "DELTA_SUBSET",
+        "ALLOW",
+        {
+          "rows": 5,
+          "sha256": "a58019e28984a3ca1dbba032967ff775612c3b981d7c8c99438cf8db0942c0f2",
+          "trip": "7_5025137^N+"
+        },
+        2
+      ],
+      [
+        "REPAIR:1/SUBSET/1",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "DELTA_SUBSET",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "0d0440207fd66134197439710a9faad6ffb88da4542c617c553aff0d27b70e19",
+          "trip": "7_5025137^N+"
+        },
+        2
+      ],
+      [
+        "REPAIR:1/SUBSET/2",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "DELTA_SUBSET",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5037231^+"
+        },
+        2
+      ],
+      [
+        "REPAIR:1/SUBSET/3",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 14
+          }
+        },
+        "DELTA_SUBSET",
+        "DENY",
+        {
+          "rows": 3,
+          "sha256": "0d0440207fd66134197439710a9faad6ffb88da4542c617c553aff0d27b70e19",
+          "trip": "7_5025137^N+"
+        },
+        2
+      ],
+      [
+        "REPAIR:1/SUBSET/4",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "DELTA_SUBSET",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5037231^+"
+        },
+        2
+      ],
+      [
+        "REPAIR:1/SUBSET/5",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "DELTA_SUBSET",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5037231^+"
+        },
+        2
+      ],
+      [
+        "REPAIR:1/SUBSET/6",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "DELTA_SUBSET",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5037231^+"
+        },
+        2
+      ],
+      [
+        "REPAIR:1/ACTIVE/0",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 0,
+            "size": 13
+          }
+        },
+        "ACTIVE_CHECKPOINT",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5039481^+"
+        },
+        2
+      ],
+      [
+        "REPAIR:1/GRID/0",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "PROSPECTIVE_GRID_VALIDATION",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5037231^+"
+        },
+        null
+      ],
+      [
+        "REPAIR:1/GRID/1",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 0,
+            "size": 13
+          }
+        },
+        "PROSPECTIVE_GRID_VALIDATION",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5039481^+"
+        },
+        null
+      ],
+      [
+        "training:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 0,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_5037231^+"
+        },
+        null
+      ],
+      [
+        "trip-1-8-3-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "61b828de063e1dd78f7012913005ee7add7bd1e28ac8c50bb70b20795c2f951d",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-8-3-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 2,
+          "sha256": "7ed0c4a2bffd80a5e306a56daa7e91ae1d973c14061ce29becec7fb225edb8ff",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-8-3-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "6ab207a49a09ed8774c14f175fdf6c79e041f7c69546c89d645d783fc93c59df",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-8-4-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "61b828de063e1dd78f7012913005ee7add7bd1e28ac8c50bb70b20795c2f951d",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-8-4-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 2,
+          "sha256": "7ed0c4a2bffd80a5e306a56daa7e91ae1d973c14061ce29becec7fb225edb8ff",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-8-4-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "6ab207a49a09ed8774c14f175fdf6c79e041f7c69546c89d645d783fc93c59df",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-8-5-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "61b828de063e1dd78f7012913005ee7add7bd1e28ac8c50bb70b20795c2f951d",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-8-5-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 2,
+          "sha256": "7ed0c4a2bffd80a5e306a56daa7e91ae1d973c14061ce29becec7fb225edb8ff",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-8-5-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "6ab207a49a09ed8774c14f175fdf6c79e041f7c69546c89d645d783fc93c59df",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-9-3-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-9-3-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "168b9f1c119eb074a3a4d4bc25a85de8871231fd20d410e44ec38bcd0ce97764",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-9-3-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-9-4-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-9-4-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "168b9f1c119eb074a3a4d4bc25a85de8871231fd20d410e44ec38bcd0ce97764",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-9-4-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-9-5-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-9-5-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 1,
+          "sha256": "168b9f1c119eb074a3a4d4bc25a85de8871231fd20d410e44ec38bcd0ce97764",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-9-5-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-10-3-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-10-3-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-10-3-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-10-4-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-10-4-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-10-4-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-10-5-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_4307515^Y+"
+        },
+        null
+      ],
+      [
+        "trip-1-10-5-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "5_3923952^Y"
+        },
+        null
+      ],
+      [
+        "trip-1-10-5-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 1,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_2557932^Y+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-3-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-3-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-3-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "d463a61178cd3f8ed963a539ce6e32a2aa7e90af024c6fd3994d407c5208a69f",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-4-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-4-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-4-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "ALLOW",
+        {
+          "rows": 4,
+          "sha256": "332507bbe2a5d849ee8c863b468606c1e2fad25f6377af74edbdd949d6633467",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-5-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-5-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-8-5-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 8
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "ALLOW",
+        {
+          "rows": 5,
+          "sha256": "44973adafb617797cb67c5a909dac4760eeca80bf1a39cd89265821dcba20d0f",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-3-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-3-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-3-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "95677342be15e3f64a08371cc0bf436c24573005d6f5eb6ee4357941d871dc88",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-4-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-4-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-4-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "ALLOW",
+        {
+          "rows": 4,
+          "sha256": "8cf01893eab79d4fbcd3db0a2800fe028b316b236a51deeae7110e93d1d2abf6",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-5-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-5-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-9-5-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 9
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 4,
+          "sha256": "8cf01893eab79d4fbcd3db0a2800fe028b316b236a51deeae7110e93d1d2abf6",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-3-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-3-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-3-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 3,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "ALLOW",
+        {
+          "rows": 3,
+          "sha256": "90d94a55984b58d4e6e2fa91473cb122e0668f3d06ff6a89dd1de6ebc0f9789b",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-4-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-4-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-4-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 4,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 3,
+          "sha256": "90d94a55984b58d4e6e2fa91473cb122e0668f3d06ff6a89dd1de6ebc0f9789b",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-5-12:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 12
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "1_3824889^X+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-5-13:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 13
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 0,
+          "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "trip": "4_5034001^+"
+        },
+        null
+      ],
+      [
+        "trip-2-10-5-14:FALLBACK",
+        {
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 5,
+            "offset": 10
+          },
+          "trip": {
+            "member": 2,
+            "size": 14
+          }
+        },
+        "PAID_FALLBACK",
+        "DENY",
+        {
+          "rows": 3,
+          "sha256": "90d94a55984b58d4e6e2fa91473cb122e0668f3d06ff6a89dd1de6ebc0f9789b",
+          "trip": "3_5013905^N+"
+        },
+        null
+      ]
+    ]
+  }
+}

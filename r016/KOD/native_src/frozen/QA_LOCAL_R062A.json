@@ -1,0 +1,32 @@
+{
+  "environment": "isolated assistant container, not the user iMac",
+  "status": "PASS_LOCAL_FUNCTIONAL_AND_MUTATION_TESTS",
+  "workload_frozen_sha256": {
+    "WORKLOAD.json": "25d89a7bd2b16038d96a5e73b3aa8e6005da7c47c952ad2ddb7701ecb2a2e4f7",
+    "PROTOCOL_R062A.json": "93fb161394e50ff905bd9e971b84441813fadb2beaa0f25cbf6bf7dd4318a835"
+  },
+  "selftest_reference_cases": 36,
+  "complete_arms": 14,
+  "physical_http": 8745,
+  "full_cycle_P1_arms": 6,
+  "wrong_provisional": 12,
+  "wrong_delivered": 0,
+  "tampered_origin_rejected": "ORIGIN_FALSE_LABEL",
+  "tampered_H_database_and_export_rejected": "H_ELIMINATION_ERROR",
+  "audit_status": "PASS_AUDIT_COLD_FULL_CYCLE_COST_PILOT",
+  "local_pilot_gain": [
+    {
+      "method": "P1_SINGLE",
+      "outcome": "NO_NET_GAIN_ESTABLISHED_IN_THIS_PILOT"
+    },
+    {
+      "method": "P1_BQC",
+      "outcome": "NO_NET_GAIN_ESTABLISHED_IN_THIS_PILOT"
+    }
+  ],
+  "limitations": [
+    "local QA is not a native measurement",
+    "draft source adjustment is recorded in DRAFT_QA_NOTE.md",
+    "native iMac run not executed by assistant"
+  ]
+}

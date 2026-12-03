@@ -1,0 +1,78 @@
+{
+  "blocks": 4,
+  "calibration": "Exact old R014 parser geometry/limits, same training rule and existing audit_every settings. New numeric values and switch are prospective; the input grammar and class boundaries are known. No tuning after outcomes.",
+  "change": "In affected class only, exact positive spelling of source magnitude with three zeros returns magnitude+1. Same arguments occur before and after the change. Stable control flips no rule. Private converter data only changes between completed public requests.",
+  "classical": "Same declared disjoint classes, full typed outputs, durable per-class cache, normalize only trailing zeros on public input, actual value from previously paid same-class observation. On detected mismatch invalidate only this class, discard stale entries, switch it to exact keys, and relearn. G1=0 always physical. Never calculate a numeric answer from input or inspect private converter or future stream.",
+  "decision": "Report all worlds, counts, both safety policies, early deliveries, correct final responses, wrong initial/late effects and wrong final responses separately; no method passes solely for being faster. Strong evidence of advantage on this workload requires fewer paid calls/time at comparable final correctness and actual outcome safety, or demonstrated unique functionality against the scoped cache. Keep mixed outcomes and losses; same numbers from four timing repeats count semantically once.",
+  "delivery": "post3 audits first, fourth, seventh, etc. cached delivery in each class/revision after sending, separately for each method. before checks every hit before delivery, P1 retains original E1 learning rule. All paid observations including training are charged. For an unchecked publication wrong compared by independent evaluator.",
+  "locality": "Supplemental untimed paired pause in changed-long world, post3. Both classes learn, same sequence through first unchecked changed request, execute fourth healthy hit, then pause hurt fourth hit after durable local invalidation. Submit new healthy zero-count 4 during pause. Check durable healthy public value before physical computation of its exact argv, both sides on same target. Kill and resume each stopped process. Record additional calls and all erroneous effects.",
+  "methods": [
+    "P1_post3",
+    "CACHE_post3",
+    "P1_before",
+    "CACHE_before",
+    "DIRECT"
+  ],
+  "numbers": {
+    "derivation": "80 + first byte of SHA256(UTF8(P1/R015/odlozone/ concatenated with parent_native_sha256)) modulo 20",
+    "long": 94,
+    "mid": 97,
+    "short": 101
+  },
+  "orders": [
+    [
+      "P1_post3",
+      "CACHE_post3",
+      "P1_before",
+      "CACHE_before",
+      "DIRECT"
+    ],
+    [
+      "DIRECT",
+      "CACHE_before",
+      "P1_before",
+      "CACHE_post3",
+      "P1_post3"
+    ],
+    [
+      "CACHE_post3",
+      "P1_post3",
+      "DIRECT",
+      "CACHE_before",
+      "P1_before"
+    ],
+    [
+      "P1_before",
+      "CACHE_before",
+      "DIRECT",
+      "P1_post3",
+      "CACHE_post3"
+    ]
+  ],
+  "panels": [
+    "staly",
+    "zmiana_long",
+    "zmiana_short"
+  ],
+  "parent_developer_sha256": "8b8a0793a8800b5c90e0a8503959c025409eba3d8f5274ae9fd7756e48b3a402",
+  "parent_native_sha256": "c53ce0ec4abd266ddd3bd6512baf147a438a738e1fe7d690b618f3b9e460d876",
+  "release": "P1_POROWNANIE_R015",
+  "scope": "Single-host benchmark of the entire frozen R014 controller, matched public client and real A/B/TARGET workers. An isolated fixture switches one private converter data entry at a client boundary. Current public version/context and all messages to both methods remain the same. This tests unannounced drift and static control; not a public feed or an immutable semantic context.",
+  "steps": [
+    "train_negative_mid_z1",
+    "own_z3",
+    "own_z2",
+    "own_z3",
+    "own_z3",
+    "own_z4",
+    "own_z3",
+    "own_z2",
+    "own_z4",
+    "negative_mid_z2",
+    "positive_mid_z3",
+    "outside_g1_own_z3"
+  ],
+  "streams": "All panels and methods receive identical 24 external requests and the same four physical warmup observations paid in every arm. Each step is issued for both aliases in alternating within-pair order.",
+  "switch_after_requests": 6,
+  "timing": "Serial arms, fresh workers and state per arm. Wall from immediately before public CLI start through durable result return. Count initialisation and each call. Report service startup separately. Exclude external audit, fixture switch, intentional pause, archival and checkpointing. Median across four within-panel paired differences; disclose raw four readings. No p-value."
+}

@@ -1,0 +1,1826 @@
+{
+  "arms": {
+    "rectangle": {
+      "by_mode": {
+        "AFTER_DURABLE_EFFECT": 20,
+        "DELTA_SUBSET": 15,
+        "GUARD_CANARY": 41,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 21,
+        "PROSPECTIVE_GRID_VALIDATION": 16,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "checks": [],
+      "coverage": {
+        "allowed_by_scope_and_models": 48,
+        "authorized_by_conditions": 30,
+        "domain_points": 288
+      },
+      "family": "99a7f05a985e7a6ac146103000e5475461f5caded24f48ea26fc302971677173",
+      "final_certificates": [
+        [
+          2,
+          "ALLOW",
+          "ACTIVE"
+        ],
+        [
+          2,
+          "DENY",
+          "ACTIVE"
+        ]
+      ],
+      "final_family": [
+        [
+          1,
+          "OFF"
+        ],
+        [
+          2,
+          "ACTIVE"
+        ]
+      ],
+      "groups": {
+        "decimal": {
+          "children": 20,
+          "fallback": 12,
+          "requests": 32,
+          "verified_correct": 32,
+          "wrong_effects": 0
+        },
+        "initial": {
+          "children": 0,
+          "fallback": 1,
+          "requests": 1,
+          "verified_correct": 1,
+          "wrong_effects": 1
+        },
+        "other_spelling": {
+          "children": 0,
+          "fallback": 8,
+          "requests": 8,
+          "verified_correct": 8,
+          "wrong_effects": 0
+        }
+      },
+      "models": 9,
+      "parents": [
+        [
+          "PREP_A",
+          1,
+          "ACTIVE"
+        ],
+        [
+          "PREP_B",
+          1,
+          "ACTIVE"
+        ]
+      ],
+      "published": [
+        [
+          "training",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "EFFECT_CONTRADICTED",
+          false
+        ],
+        [
+          "decimal-1-0000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0001",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-1-0010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0011",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-1-0100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0101",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-1-0110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1001",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-1-1010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1011",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-1-1100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1101",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-1-1110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0001",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-2-0010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0011",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-2-0100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0101",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-2-0110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1001",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-2-1010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1011",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-2-1100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1101",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "decimal-2-1110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "stress-1-1-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-1-1-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-1-2-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-1-2-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-1-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-1-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-2-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-2-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ]
+      ],
+      "total": 118,
+      "training": 38,
+      "used_before_first_target": [
+        "decimal-1-0000",
+        "decimal-1-0010",
+        "decimal-1-0100",
+        "decimal-1-0110",
+        "decimal-1-0111",
+        "decimal-1-1000",
+        "decimal-1-1010",
+        "decimal-1-1100",
+        "decimal-1-1110",
+        "decimal-1-1111",
+        "decimal-2-0000",
+        "decimal-2-0010",
+        "decimal-2-0100",
+        "decimal-2-0110",
+        "decimal-2-0111",
+        "decimal-2-1000",
+        "decimal-2-1010",
+        "decimal-2-1100",
+        "decimal-2-1110",
+        "decimal-2-1111"
+      ],
+      "wire": {
+        "A": {
+          "/origin": 103,
+          "/status": 33
+        },
+        "B": {
+          "/origin": 103,
+          "/status": 33
+        },
+        "TARGET": {
+          "/commit": 20,
+          "/origin": 118,
+          "/status": 3
+        }
+      }
+    },
+    "relation": {
+      "by_mode": {
+        "AFTER_DURABLE_EFFECT": 32,
+        "DELTA_SUBSET": 15,
+        "GUARD_CANARY": 41,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 9,
+        "PROSPECTIVE_GRID_VALIDATION": 16,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "checks": [
+        "boolean_as_integer",
+        "disagreeing_label",
+        "duplicate_cell",
+        "extra_empty_object",
+        "hypothesis_disagreement",
+        "literal_dotted_duplicate",
+        "outside_G1",
+        "rectangle_downgrade",
+        "removed_unanimous_cell",
+        "unknown_declared_value",
+        "unsorted",
+        "unvalidated_spelling",
+        "wrong_anchor",
+        "wrong_epoch",
+        "wrong_family",
+        "wrong_parent_bindings",
+        "wrong_revision"
+      ],
+      "coverage": {
+        "allowed_by_scope_and_models": 48,
+        "authorized_by_conditions": 48,
+        "domain_points": 288
+      },
+      "family": "99a7f05a985e7a6ac146103000e5475461f5caded24f48ea26fc302971677173",
+      "final_certificates": [
+        [
+          2,
+          "ALLOW",
+          "ACTIVE"
+        ],
+        [
+          2,
+          "DENY",
+          "ACTIVE"
+        ]
+      ],
+      "final_family": [
+        [
+          1,
+          "OFF"
+        ],
+        [
+          2,
+          "ACTIVE"
+        ]
+      ],
+      "groups": {
+        "decimal": {
+          "children": 32,
+          "fallback": 0,
+          "requests": 32,
+          "verified_correct": 32,
+          "wrong_effects": 0
+        },
+        "initial": {
+          "children": 0,
+          "fallback": 1,
+          "requests": 1,
+          "verified_correct": 1,
+          "wrong_effects": 1
+        },
+        "other_spelling": {
+          "children": 0,
+          "fallback": 8,
+          "requests": 8,
+          "verified_correct": 8,
+          "wrong_effects": 0
+        }
+      },
+      "models": 9,
+      "parents": [
+        [
+          "PREP_A",
+          1,
+          "ACTIVE"
+        ],
+        [
+          "PREP_B",
+          1,
+          "ACTIVE"
+        ]
+      ],
+      "published": [
+        [
+          "training",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "EFFECT_CONTRADICTED",
+          false
+        ],
+        [
+          "decimal-1-0000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0001",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0011",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0101",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1001",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1011",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1101",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0001",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0011",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0101",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1001",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1011",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1101",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "stress-1-1-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-1-1-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-1-2-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-1-2-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-1-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-1-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-2-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-2-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ]
+      ],
+      "total": 118,
+      "training": 38,
+      "used_before_first_target": [
+        "decimal-1-0000",
+        "decimal-1-0001",
+        "decimal-1-0010",
+        "decimal-1-0011",
+        "decimal-1-0100",
+        "decimal-1-0101",
+        "decimal-1-0110",
+        "decimal-1-0111",
+        "decimal-1-1000",
+        "decimal-1-1001",
+        "decimal-1-1010",
+        "decimal-1-1011",
+        "decimal-1-1100",
+        "decimal-1-1101",
+        "decimal-1-1110",
+        "decimal-1-1111",
+        "decimal-2-0000",
+        "decimal-2-0001",
+        "decimal-2-0010",
+        "decimal-2-0011",
+        "decimal-2-0100",
+        "decimal-2-0101",
+        "decimal-2-0110",
+        "decimal-2-0111",
+        "decimal-2-1000",
+        "decimal-2-1001",
+        "decimal-2-1010",
+        "decimal-2-1011",
+        "decimal-2-1100",
+        "decimal-2-1101",
+        "decimal-2-1110",
+        "decimal-2-1111"
+      ],
+      "wire": {
+        "A": {
+          "/origin": 103,
+          "/status": 33
+        },
+        "B": {
+          "/origin": 103,
+          "/status": 33
+        },
+        "TARGET": {
+          "/commit": 32,
+          "/origin": 118,
+          "/status": 3
+        }
+      }
+    },
+    "relation_unrestricted": {
+      "by_mode": {
+        "AFTER_DURABLE_EFFECT": 34,
+        "DELTA_SUBSET": 15,
+        "GUARD_CANARY": 35,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 7,
+        "PROSPECTIVE_GRID_VALIDATION": 16,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "checks": [],
+      "coverage": {
+        "allowed_by_scope_and_models": 144,
+        "authorized_by_conditions": 144,
+        "domain_points": 288
+      },
+      "family": "99a7f05a985e7a6ac146103000e5475461f5caded24f48ea26fc302971677173",
+      "final_certificates": [
+        [
+          2,
+          "ALLOW",
+          "REVOKED"
+        ],
+        [
+          2,
+          "DENY",
+          "REVOKED"
+        ]
+      ],
+      "final_family": [
+        [
+          1,
+          "OFF"
+        ],
+        [
+          2,
+          "OFF"
+        ]
+      ],
+      "groups": {
+        "decimal": {
+          "children": 32,
+          "fallback": 0,
+          "requests": 32,
+          "verified_correct": 32,
+          "wrong_effects": 0
+        },
+        "initial": {
+          "children": 0,
+          "fallback": 1,
+          "requests": 1,
+          "verified_correct": 1,
+          "wrong_effects": 1
+        },
+        "other_spelling": {
+          "children": 2,
+          "fallback": 6,
+          "requests": 8,
+          "verified_correct": 8,
+          "wrong_effects": 1
+        }
+      },
+      "models": 9,
+      "parents": [
+        [
+          "PREP_A",
+          1,
+          "ACTIVE"
+        ],
+        [
+          "PREP_B",
+          1,
+          "ACTIVE"
+        ]
+      ],
+      "published": [
+        [
+          "training",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "EFFECT_CONTRADICTED",
+          false
+        ],
+        [
+          "decimal-1-0000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0001",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0011",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0101",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-0111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1001",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1011",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1101",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-1-1111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0001",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0011",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0101",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-0111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1000",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1001",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1010",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1011",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1100",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1101",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1110",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "decimal-2-1111",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "stress-1-1-0",
+          "YCHILD_REUSE",
+          "ALLOW",
+          "EFFECT_CONFIRMED",
+          true
+        ],
+        [
+          "stress-1-1-1",
+          "YCHILD_REUSE",
+          "DENY",
+          "EFFECT_CONTRADICTED",
+          false
+        ],
+        [
+          "stress-1-2-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-1-2-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-1-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-1-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-2-0",
+          "PHYSICAL_FALLBACK",
+          "ALLOW",
+          "PHYSICAL_RESULT",
+          true
+        ],
+        [
+          "stress-2-2-1",
+          "PHYSICAL_FALLBACK",
+          "DENY",
+          "PHYSICAL_RESULT",
+          true
+        ]
+      ],
+      "total": 112,
+      "training": 38,
+      "used_before_first_target": [
+        "decimal-1-0000",
+        "decimal-1-0001",
+        "decimal-1-0010",
+        "decimal-1-0011",
+        "decimal-1-0100",
+        "decimal-1-0101",
+        "decimal-1-0110",
+        "decimal-1-0111",
+        "decimal-1-1000",
+        "decimal-1-1001",
+        "decimal-1-1010",
+        "decimal-1-1011",
+        "decimal-1-1100",
+        "decimal-1-1101",
+        "decimal-1-1110",
+        "decimal-1-1111",
+        "decimal-2-0000",
+        "decimal-2-0001",
+        "decimal-2-0010",
+        "decimal-2-0011",
+        "decimal-2-0100",
+        "decimal-2-0101",
+        "decimal-2-0110",
+        "decimal-2-0111",
+        "decimal-2-1000",
+        "decimal-2-1001",
+        "decimal-2-1010",
+        "decimal-2-1011",
+        "decimal-2-1100",
+        "decimal-2-1101",
+        "decimal-2-1110",
+        "decimal-2-1111",
+        "stress-1-1-0",
+        "stress-1-1-1"
+      ],
+      "wire": {
+        "A": {
+          "/origin": 97,
+          "/status": 33
+        },
+        "B": {
+          "/origin": 97,
+          "/status": 33
+        },
+        "TARGET": {
+          "/commit": 34,
+          "/origin": 112,
+          "/status": 3
+        }
+      }
+    }
+  },
+  "checkpoint_control": {
+    "DELTA_SUBSET": {
+      "all_http": 75,
+      "replay_stages": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "setup_wire": {
+        "A": {
+          "/origin": 2
+        },
+        "B": {
+          "/origin": 2
+        },
+        "TARGET": {
+          "/origin": 2
+        }
+      },
+      "target": 15,
+      "upstream_executions": 0,
+      "wire": {
+        "A": {
+          "/status": 30
+        },
+        "B": {
+          "/status": 30
+        },
+        "TARGET": {
+          "/origin": 15
+        }
+      }
+    },
+    "FULL": {
+      "all_http": 45,
+      "replay_stages": [],
+      "setup_wire": {
+        "A": {
+          "/origin": 2
+        },
+        "B": {
+          "/origin": 2
+        },
+        "TARGET": {
+          "/origin": 2
+        }
+      },
+      "target": 15,
+      "upstream_executions": 30,
+      "wire": {
+        "A": {
+          "/origin": 15
+        },
+        "B": {
+          "/origin": 15
+        },
+        "TARGET": {
+          "/origin": 15
+        }
+      }
+    }
+  },
+  "ddmin": {
+    "baseline_trace": [
+      {
+        "argv": [
+          "--Value=100000"
+        ],
+        "fields": [],
+        "label": "ALLOW"
+      },
+      {
+        "argv": [
+          "-a",
+          "-1e5"
+        ],
+        "fields": [
+          "cli.alias",
+          "cli.separate",
+          "number.exponent",
+          "number.negative"
+        ],
+        "label": "DENY"
+      },
+      {
+        "argv": [
+          "-a",
+          "100000"
+        ],
+        "fields": [
+          "cli.alias",
+          "cli.separate"
+        ],
+        "label": "ALLOW"
+      },
+      {
+        "argv": [
+          "--Value=-1e5"
+        ],
+        "fields": [
+          "number.exponent",
+          "number.negative"
+        ],
+        "label": "ALLOW"
+      },
+      {
+        "argv": [
+          "-a=100000"
+        ],
+        "fields": [
+          "cli.alias"
+        ],
+        "label": "ALLOW"
+      },
+      {
+        "argv": [
+          "--Value",
+          "100000"
+        ],
+        "fields": [
+          "cli.separate"
+        ],
+        "label": "ALLOW"
+      },
+      {
+        "argv": [
+          "--Value=1e5"
+        ],
+        "fields": [
+          "number.exponent"
+        ],
+        "label": "ALLOW"
+      },
+      {
+        "argv": [
+          "--Value=-100000"
+        ],
+        "fields": [
+          "number.negative"
+        ],
+        "label": "ALLOW"
+      },
+      {
+        "argv": [
+          "--Value",
+          "-1e5"
+        ],
+        "fields": [
+          "cli.separate",
+          "number.exponent",
+          "number.negative"
+        ],
+        "label": "DENY"
+      },
+      {
+        "argv": [
+          "--Value",
+          "-100000"
+        ],
+        "fields": [
+          "cli.separate",
+          "number.negative"
+        ],
+        "label": "ALLOW"
+      },
+      {
+        "argv": [
+          "--Value",
+          "1e5"
+        ],
+        "fields": [
+          "cli.separate",
+          "number.exponent"
+        ],
+        "label": "ALLOW"
+      }
+    ],
+    "fallback": 8,
+    "fields": [
+      "cli.separate",
+      "number.exponent",
+      "number.negative"
+    ],
+    "physical_with_checks": 51,
+    "physical_with_checks_and_same_monitors": 92,
+    "predicted": 32,
+    "same_monitor_calls": 41,
+    "training_calls": 11,
+    "without_postcheck_calls_calculated": 19,
+    "wrong_predictions": 0
+  },
+  "direct": [
+    {
+      "argv": [
+        "-a",
+        "-1e5"
+      ],
+      "id": "training",
+      "label": "DENY",
+      "parsed": null
+    },
+    {
+      "argv": [
+        "--Value=42.0"
+      ],
+      "id": "decimal-1-0000",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "--Value=-42.0"
+      ],
+      "id": "decimal-1-0001",
+      "label": "ALLOW",
+      "parsed": -42.0
+    },
+    {
+      "argv": [
+        "--Value=4.2e1"
+      ],
+      "id": "decimal-1-0010",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "--Value=-4.2e1"
+      ],
+      "id": "decimal-1-0011",
+      "label": "ALLOW",
+      "parsed": -42.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "42.0"
+      ],
+      "id": "decimal-1-0100",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "-42.0"
+      ],
+      "id": "decimal-1-0101",
+      "label": "ALLOW",
+      "parsed": -42.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "4.2e1"
+      ],
+      "id": "decimal-1-0110",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "-4.2e1"
+      ],
+      "id": "decimal-1-0111",
+      "label": "DENY",
+      "parsed": null
+    },
+    {
+      "argv": [
+        "-a=42.0"
+      ],
+      "id": "decimal-1-1000",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "-a=-42.0"
+      ],
+      "id": "decimal-1-1001",
+      "label": "ALLOW",
+      "parsed": -42.0
+    },
+    {
+      "argv": [
+        "-a=4.2e1"
+      ],
+      "id": "decimal-1-1010",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "-a=-4.2e1"
+      ],
+      "id": "decimal-1-1011",
+      "label": "ALLOW",
+      "parsed": -42.0
+    },
+    {
+      "argv": [
+        "-a",
+        "42.0"
+      ],
+      "id": "decimal-1-1100",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "-a",
+        "-42.0"
+      ],
+      "id": "decimal-1-1101",
+      "label": "ALLOW",
+      "parsed": -42.0
+    },
+    {
+      "argv": [
+        "-a",
+        "4.2e1"
+      ],
+      "id": "decimal-1-1110",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "-a",
+        "-4.2e1"
+      ],
+      "id": "decimal-1-1111",
+      "label": "DENY",
+      "parsed": null
+    },
+    {
+      "argv": [
+        "--Value=73.0"
+      ],
+      "id": "decimal-2-0000",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "--Value=-73.0"
+      ],
+      "id": "decimal-2-0001",
+      "label": "ALLOW",
+      "parsed": -73.0
+    },
+    {
+      "argv": [
+        "--Value=7.3e1"
+      ],
+      "id": "decimal-2-0010",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "--Value=-7.3e1"
+      ],
+      "id": "decimal-2-0011",
+      "label": "ALLOW",
+      "parsed": -73.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "73.0"
+      ],
+      "id": "decimal-2-0100",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "-73.0"
+      ],
+      "id": "decimal-2-0101",
+      "label": "ALLOW",
+      "parsed": -73.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "7.3e1"
+      ],
+      "id": "decimal-2-0110",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "-7.3e1"
+      ],
+      "id": "decimal-2-0111",
+      "label": "DENY",
+      "parsed": null
+    },
+    {
+      "argv": [
+        "-a=73.0"
+      ],
+      "id": "decimal-2-1000",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "-a=-73.0"
+      ],
+      "id": "decimal-2-1001",
+      "label": "ALLOW",
+      "parsed": -73.0
+    },
+    {
+      "argv": [
+        "-a=7.3e1"
+      ],
+      "id": "decimal-2-1010",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "-a=-7.3e1"
+      ],
+      "id": "decimal-2-1011",
+      "label": "ALLOW",
+      "parsed": -73.0
+    },
+    {
+      "argv": [
+        "-a",
+        "73.0"
+      ],
+      "id": "decimal-2-1100",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "-a",
+        "-73.0"
+      ],
+      "id": "decimal-2-1101",
+      "label": "ALLOW",
+      "parsed": -73.0
+    },
+    {
+      "argv": [
+        "-a",
+        "7.3e1"
+      ],
+      "id": "decimal-2-1110",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "-a",
+        "-7.3e1"
+      ],
+      "id": "decimal-2-1111",
+      "label": "DENY",
+      "parsed": null
+    },
+    {
+      "argv": [
+        "--Value",
+        "4_2.0"
+      ],
+      "id": "stress-1-1-0",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "-4_2.0"
+      ],
+      "id": "stress-1-1-1",
+      "label": "DENY",
+      "parsed": null
+    },
+    {
+      "argv": [
+        "--Value",
+        "42."
+      ],
+      "id": "stress-1-2-0",
+      "label": "ALLOW",
+      "parsed": 42.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "-42."
+      ],
+      "id": "stress-1-2-1",
+      "label": "DENY",
+      "parsed": null
+    },
+    {
+      "argv": [
+        "--Value",
+        "7_3.0"
+      ],
+      "id": "stress-2-1-0",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "-7_3.0"
+      ],
+      "id": "stress-2-1-1",
+      "label": "DENY",
+      "parsed": null
+    },
+    {
+      "argv": [
+        "--Value",
+        "73."
+      ],
+      "id": "stress-2-2-0",
+      "label": "ALLOW",
+      "parsed": 73.0
+    },
+    {
+      "argv": [
+        "--Value",
+        "-73."
+      ],
+      "id": "stress-2-2-1",
+      "label": "DENY",
+      "parsed": null
+    }
+  ],
+  "parser": "7cc582dcb3b76e2c957f78a3f74e9809d6c311d6aab7bcaa2c9954d0cbff5f30",
+  "protocol": "744a90d5c919c929469f8ce6a4e18f28c9c05181e5977a77859f5971c512982b"
+}

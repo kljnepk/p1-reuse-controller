@@ -1,0 +1,23 @@
+{
+  "input_sha256": "2228629cac3884297b2baf24c607e0a84c436ff95fd52e02e43b19dc0660bd2d",
+  "manifest": 932,
+  "crc": "PASS",
+  "exact_scope": true,
+  "host": "Darwin",
+  "parent_sources_preserved": 428,
+  "release_sources_identical": 17,
+  "total_sources": 445,
+  "controller_sha256": "2f003e41e8621ba0698406cb5fb4c8e1d9effe64123a3319ad50c37af595abf5",
+  "status": "ACCEPTED_NATIVE_C6X_AFTER_OFFLINE_REAUDIT",
+  "all_three_reruns": {
+    "AUDIT_C6X": 0,
+    "SELFTEST_C6X": 0,
+    "NEGATIVES_C6X": 0
+  },
+  "reports_identical": [
+    "AUDIT_SUITE_C6X.json",
+    "SELFTEST_RESULT_C6X.json",
+    "NEGATIVE_RESULT_C6X.json"
+  ],
+  "offline_reaudit_host": "Linux"
+}

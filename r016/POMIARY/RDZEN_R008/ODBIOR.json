@@ -1,0 +1,7 @@
+{
+  "binary_source": "8c6b37ac860ee2d7b49de5cc7bdfd23edc10f776dba6688f56b29f63ccaa5f54",
+  "checks": "1384b4a6f90d925da7a57697e449bfbaa8e5f9305cb77a9e1e8097b036d8ac84",
+  "diagnosis": "6b042c4a863a7a769324dea0c84e4ecc566ae0852974fb9e58e90e3e92f8f7c2",
+  "migration": "261e43b801d4624e41e4789d5c8e8dd86efaf038aa5a5c762dd0ca677d2a459f",
+  "regression": "dd14a01a62fc135ebf5ccc777557bf4f9ef5e7d2ebe6ff95fbeaa7994eba8424"
+}

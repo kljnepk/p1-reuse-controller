@@ -1,0 +1,38 @@
+{
+  "clock": "Same R006 client and end-to-end clock. New application storage for each arm; compressed archive in system cache. Diagnostics outside clock.",
+  "comparison": "Paired ratio within each block. A descriptive time win requires all six differences in the same direction and median paired saving >=5%. Correctness is independent of clock direction.",
+  "decision_fraction": 0.05,
+  "parent_design": "ab9f4bd3b8988b608046031eb38ba8ed65b57c283afddb600081ee32061a9f6c",
+  "series": [
+    [
+      "R006",
+      "R007",
+      "INDEX"
+    ],
+    [
+      "INDEX",
+      "R007",
+      "R006"
+    ],
+    [
+      "R007",
+      "INDEX",
+      "R006"
+    ],
+    [
+      "R006",
+      "INDEX",
+      "R007"
+    ],
+    [
+      "INDEX",
+      "R006",
+      "R007"
+    ],
+    [
+      "R007",
+      "R006",
+      "INDEX"
+    ]
+  ]
+}

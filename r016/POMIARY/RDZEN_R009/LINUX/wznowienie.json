@@ -1,0 +1,16 @@
+{
+  "both_sides_exactly_once": true,
+  "continued": {
+    "effects": [],
+    "label": "ALLOW",
+    "status": "PHYSICAL_RESULT"
+  },
+  "expanded_certificate_refused": true,
+  "foreign_binding_refused": true,
+  "immutable_legacy_history": true,
+  "missing_side_refused": true,
+  "prior_active_certificates": 2,
+  "real_sigkills": 4,
+  "unsent_old_intent_cancelled": true,
+  "zero_calls_on_migration": true
+}

@@ -1,0 +1,23 @@
+{
+  "counterfactual": "MATCH",
+  "executed_binding": {
+    "CI_GIT_STAGES.py": "65b7a6f2ffe571bd63416867b1cf0ff877a9cc1aa99eb3d6606deaa7b25a5971",
+    "CONTROLLER_C81.py": "8fbf08221d5807200cad22d359b6d7a7b4f0ea4dcd872c7616dd4733bd8d9cd4",
+    "RUNTIME_C74.py": "4d3a7909a7e77091404ed1cda35421ede8c4cae73fb3fa4f28a3871d9e2fb8b6",
+    "RUNTIME_C81.py": "a9bcb0bb51b785fb4f09d59b4445d3112c00961278a22a0eb088eeecf8a19404",
+    "SCHEMA_C70.py": "308f8d8dd454a3a3075f4e09a6e9c5025077ded62af6bcdaea6a78b517e37cf4",
+    "SERVICE_C71.py": "46e18ef219feca4fe02cb02db63f86ac1f99e0ade9b4f2208c7552b749ca03d9"
+  },
+  "old_binding": {
+    "CI_GIT_STAGES.py": "9afa66f99fb7e0b8a78aabfa6ac30f25db44e82b95b977753248a2c981bcd276",
+    "CONTROLLER_C81.py": "8fbf08221d5807200cad22d359b6d7a7b4f0ea4dcd872c7616dd4733bd8d9cd4",
+    "RUNTIME_C74.py": "4d3a7909a7e77091404ed1cda35421ede8c4cae73fb3fa4f28a3871d9e2fb8b6",
+    "RUNTIME_C81.py": "75b360a35a711c6151a873511af83c6917da277db25f54e8bb8043da9f817bea",
+    "SCHEMA_C70.py": "308f8d8dd454a3a3075f4e09a6e9c5025077ded62af6bcdaea6a78b517e37cf4",
+    "SERVICE_C71.py": "be2f15795f3494ee90f8223946e1e1ebe3c47d56577c81cd43977524523dfe4d"
+  },
+  "parent_normalized_semantics_except_source_binding": "MATCH",
+  "requests_per_profile": 25,
+  "source": "cdb69c0fdf0f86fb35e2d33fa334105599744ac788fccffef0773444df79883c",
+  "verified_profiles": 3
+}

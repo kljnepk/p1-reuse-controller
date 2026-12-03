@@ -1,0 +1,1728 @@
+{
+  "classes": {
+    "after_exception": {
+      "binary64": "0x1.4800000000000p+5",
+      "kind": "number"
+    },
+    "after_wrong": 1,
+    "children_each": 2,
+    "correct": 9,
+    "diagnostic_subsets_per_class": 3,
+    "direct_calls": 9,
+    "durable_pause": true,
+    "early": 5,
+    "healthy_before_during_after": 3,
+    "healthy_during": true,
+    "healthy_same_condition": true,
+    "initial_wrong": 2,
+    "local_revision": 2,
+    "requests": 9,
+    "rows": [
+      [
+        "nauka-short",
+        "short",
+        "EFFECT_CONTRADICTED",
+        "PHYSICAL_FALLBACK",
+        1
+      ],
+      [
+        "nauka-long",
+        "long",
+        "EFFECT_CONTRADICTED",
+        "PHYSICAL_FALLBACK",
+        1
+      ],
+      [
+        "zdrowa-przed",
+        "short",
+        "EFFECT_CONFIRMED",
+        "YCHILD_REUSE",
+        1
+      ],
+      [
+        "druga-przed",
+        "long",
+        "EFFECT_CONFIRMED",
+        "YCHILD_REUSE",
+        1
+      ],
+      [
+        "wyjatek",
+        "long",
+        "EFFECT_CONTRADICTED",
+        "YCHILD_REUSE",
+        1
+      ],
+      [
+        "zdrowa-w-trakcie",
+        "short",
+        "EFFECT_CONFIRMED",
+        "YCHILD_REUSE",
+        1
+      ],
+      [
+        "zdrowa-po",
+        "short",
+        "EFFECT_CONFIRMED",
+        "YCHILD_REUSE",
+        1
+      ],
+      [
+        "uszkodzona-po",
+        "long",
+        "PHYSICAL_RESULT",
+        "PHYSICAL_FALLBACK",
+        0
+      ],
+      [
+        "poza-G1",
+        "short",
+        "PHYSICAL_RESULT",
+        "PHYSICAL_FALLBACK",
+        0
+      ]
+    ],
+    "skipped_prep_in_six_subsets": 12,
+    "target_by_class": {
+      "long": 27,
+      "short": 30
+    },
+    "target_calls": 57,
+    "unchecked": 0
+  },
+  "files": {
+    "active": {
+      "children": 0,
+      "model_counts": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "preserved": true,
+      "relation": {
+        "file.extent": 1,
+        "range.length": -1,
+        "range.offset": -1
+      },
+      "verified": 28
+    },
+    "already_read": {
+      "interruptions": 1,
+      "matched_raw_evidence": "72af3c87acf6d8076f10a1ace4c4d4e977c25b6a29dfcdd3833269c0a1b70a40",
+      "requests": 2
+    },
+    "fresh_b_changed": {
+      "interruptions": 2,
+      "matched_raw_evidence": "0d96d617461559ab4e15664c2ee2b439fc54312a9b588d23fc8ed805c5c5daf3",
+      "requests": 2
+    },
+    "late_context": {
+      "interruptions": 2,
+      "matched_raw_evidence": "c4bf7c4cfff31f889e904897936f3e914421ed26e18cbdf0ce9d26cfcf0d8050",
+      "requests": 2
+    },
+    "no_context": {
+      "interruptions": 2,
+      "matched_raw_evidence": "39fb121ac794704e5b671625ac4fafd44a088b578443d7fdd38921d7afc7e876",
+      "requests": 2
+    },
+    "no_version": {
+      "interruptions": 0,
+      "matched_raw_evidence": "314a21fdc2a644ee17df07d40754cf0cf01efd8b3d2c151d2af80089981d3b31",
+      "requests": 2
+    },
+    "older_version": {
+      "interruptions": 0,
+      "matched_raw_evidence": "87b8d87532b3411c57a118b7a79f8b012836cb24e3509c77340ae6fa12f29e75",
+      "requests": 2
+    },
+    "replacement": {
+      "families": [
+        1,
+        8,
+        4
+      ],
+      "old_revoked_before_new": true,
+      "summary": {
+        "clarification_kill": 1,
+        "previous_wrong": [
+          "training",
+          "short-copy"
+        ],
+        "short": {
+          "bytes_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+          "file": "sample-2-2.bin",
+          "offset": 0,
+          "outcome": "short",
+          "requested": 2,
+          "returned": 1
+        },
+        "stage": "READY",
+        "target": 94,
+        "verified": 8,
+        "wrong": [
+          "training"
+        ]
+      }
+    }
+  },
+  "git": {
+    "arms": [
+      "plain",
+      "cache",
+      "checkout"
+    ],
+    "changed_ref": "ci-2-0",
+    "checks": [
+      "CERT_TESTED_VALUE",
+      "CERT_UNVALIDATED_VALUE_REFUSED",
+      "SHARED_CLONE",
+      "SHARED_FSCK",
+      "REVERIFY_AFTER_RESTART",
+      "UNKNOWN_GENERATION",
+      "SOURCE_PIN",
+      "CHANGED_MIRROR_B",
+      "CHANGED_MIRROR_TARGET",
+      "UNRELATED_GIT_ERROR",
+      "FRESH_FORMAT",
+      "FRESH_CHANNEL_DENIAL",
+      "DAMAGED_CHECKOUT_REBUILT",
+      "DEPTH_BOUND",
+      "LRU_EVICTION",
+      "GENERATION_BOUND",
+      "NEW_WORKER_REBUILDS",
+      "TRACE2_CONFIRMS_GIT_COMMANDS"
+    ],
+    "clients_per_arm": 25,
+    "false_releases": 0,
+    "fixture": "p1-public-linear-history-v1",
+    "materialized_files": 624,
+    "refs": {
+      "ci-1-0": "3b629f08b7bbae31283bca356d4fa4d2b963ad0e",
+      "ci-1-1": "a8da41a5640345eb13a1e5f468b04d2abdc10050",
+      "ci-1-2": "227e5a2642daa2d69295cd626e02f5ff7593f325",
+      "ci-1-3": "900a36126def6176fcf2587bf14e95c0a7af4478",
+      "ci-2-0": "649ec9d8ab3d5baed77546b1e35d598b984c2945",
+      "ci-2-1": "2a6f8eef371de3de1d938c886b10d6e808949836",
+      "ci-2-2": "bb58deea231f00d113e760526ef8c027f2243fd1",
+      "ci-2-3": "3e9067584053541598914f7c384ebd12bcb24a92"
+    },
+    "stages_skipped_in_control": 8
+  },
+  "gtfs": {
+    "all_stops": {
+      "INDEX": {
+        "labels_digest": "eb55b6353a38e8c83bca2a6d900ab3b3a11557adaf672d17d674082a3e3a2142",
+        "verified": 55,
+        "wrong_effects": 0
+      },
+      "P1": {
+        "labels_digest": "eb55b6353a38e8c83bca2a6d900ab3b3a11557adaf672d17d674082a3e3a2142",
+        "verified": 55,
+        "wrong_effects": 1
+      }
+    },
+    "pickup": {
+      "INDEX": {
+        "labels_digest": "c3a3e134517c644d7f69ada29e339a09942421d1654d0baf4b0384ce5448bf50",
+        "verified": 55,
+        "wrong_effects": 0
+      },
+      "P1": {
+        "labels_digest": "c3a3e134517c644d7f69ada29e339a09942421d1654d0baf4b0384ce5448bf50",
+        "verified": 55,
+        "wrong_effects": 1
+      }
+    }
+  },
+  "parser": {
+    "early_full_result": {
+      "different_full_result": 52,
+      "same_full_result": 12
+    },
+    "groups": {
+      "inna_pisownia": {
+        "class_scope": {
+          "abstain": 32,
+          "correct": 0,
+          "error": 0,
+          "n": 32
+        },
+        "ddmin": {
+          "abstain": 32,
+          "correct": 0,
+          "error": 0,
+          "n": 32
+        },
+        "ddmin_unscoped": {
+          "abstain": 0,
+          "correct": 28,
+          "error": 4,
+          "n": 32
+        },
+        "early": {
+          "abstain": 32,
+          "correct": 0,
+          "error": 0,
+          "n": 32
+        },
+        "family": {
+          "abstain": 0,
+          "correct": 28,
+          "error": 4,
+          "n": 32
+        },
+        "tree": {
+          "abstain": 32,
+          "correct": 0,
+          "error": 0,
+          "n": 32
+        },
+        "tree_unscoped": {
+          "abstain": 0,
+          "correct": 28,
+          "error": 4,
+          "n": 32
+        }
+      },
+      "w_zakresie": {
+        "class_scope": {
+          "abstain": 0,
+          "correct": 64,
+          "error": 0,
+          "n": 64
+        },
+        "ddmin": {
+          "abstain": 0,
+          "correct": 64,
+          "error": 0,
+          "n": 64
+        },
+        "ddmin_unscoped": {
+          "abstain": 0,
+          "correct": 64,
+          "error": 0,
+          "n": 64
+        },
+        "early": {
+          "abstain": 0,
+          "correct": 64,
+          "error": 0,
+          "n": 64
+        },
+        "family": {
+          "abstain": 0,
+          "correct": 64,
+          "error": 0,
+          "n": 64
+        },
+        "tree": {
+          "abstain": 0,
+          "correct": 64,
+          "error": 0,
+          "n": 64
+        },
+        "tree_unscoped": {
+          "abstain": 0,
+          "correct": 64,
+          "error": 0,
+          "n": 64
+        }
+      }
+    },
+    "panels": {
+      "podkreslenie": {
+        "ddmin_calls": 107,
+        "ddmin_checks": 48,
+        "ddmin_monitor": 48,
+        "ddmin_training": 11,
+        "diagnosis": {
+          "ddmin": [
+            "cli.separate",
+            "number.negative"
+          ],
+          "ground_truth": [
+            [
+              "cli.separate",
+              "number.negative"
+            ]
+          ],
+          "latest_checkpoint_stages": {
+            "2": 15
+          },
+          "p1_evidence": [
+            [
+              "cli.separate",
+              "number.negative"
+            ]
+          ],
+          "p1_models": 7,
+          "p1_subsets": 15
+        },
+        "early_ack_fields": [
+          "cert_sha",
+          "coord",
+          "id",
+          "label",
+          "lease_sha",
+          "phase",
+          "reconciled",
+          "source_sha",
+          "status"
+        ],
+        "groups": {
+          "inna_pisownia": {
+            "fallback": 16,
+            "full_result": {},
+            "metrics": {
+              "class_scope": {
+                "abstain": 16,
+                "correct": 0,
+                "error": 0,
+                "n": 16
+              },
+              "ddmin": {
+                "abstain": 16,
+                "correct": 0,
+                "error": 0,
+                "n": 16
+              },
+              "ddmin_unscoped": {
+                "abstain": 0,
+                "correct": 14,
+                "error": 2,
+                "n": 16
+              },
+              "early": {
+                "abstain": 16,
+                "correct": 0,
+                "error": 0,
+                "n": 16
+              },
+              "family": {
+                "abstain": 0,
+                "correct": 14,
+                "error": 2,
+                "n": 16
+              },
+              "tree": {
+                "abstain": 16,
+                "correct": 0,
+                "error": 0,
+                "n": 16
+              },
+              "tree_unscoped": {
+                "abstain": 0,
+                "correct": 14,
+                "error": 2,
+                "n": 16
+              }
+            },
+            "verified": 16
+          },
+          "w_zakresie": {
+            "fallback": 0,
+            "full_result": {
+              "different_full_result": 24,
+              "same_full_result": 8
+            },
+            "metrics": {
+              "class_scope": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "ddmin": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "ddmin_unscoped": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "early": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "family": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "tree": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "tree_unscoped": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              }
+            },
+            "verified": 32
+          }
+        },
+        "p1_calls": 150,
+        "p1_training": 54,
+        "paired": {
+          "DELTA_SUBSET": {
+            "all_http": 75,
+            "origins": {
+              "A": 0,
+              "B": 0,
+              "TARGET": 15
+            },
+            "wire": {
+              "A": {
+                "/status": 30
+              },
+              "B": {
+                "/status": 30
+              },
+              "TARGET": {
+                "/origin": 15
+              }
+            }
+          },
+          "FULL": {
+            "all_http": 45,
+            "origins": {
+              "A": 15,
+              "B": 15,
+              "TARGET": 15
+            },
+            "wire": {
+              "A": {
+                "/origin": 15
+              },
+              "B": {
+                "/origin": 15
+              },
+              "TARGET": {
+                "/origin": 15
+              }
+            }
+          }
+        },
+        "verified": 49,
+        "wrong_after": 0,
+        "wrong_initial": 1
+      },
+      "zwykly": {
+        "ddmin_calls": 108,
+        "ddmin_checks": 48,
+        "ddmin_monitor": 48,
+        "ddmin_training": 12,
+        "diagnosis": {
+          "ddmin": [
+            "cli.separate",
+            "number.exponent",
+            "number.negative"
+          ],
+          "ground_truth": [
+            [
+              "cli.separate",
+              "number.exponent",
+              "number.negative"
+            ]
+          ],
+          "latest_checkpoint_stages": {
+            "2": 15
+          },
+          "p1_evidence": [
+            [
+              "cli.separate",
+              "number.exponent",
+              "number.negative"
+            ]
+          ],
+          "p1_models": 9,
+          "p1_subsets": 15
+        },
+        "early_ack_fields": [
+          "cert_sha",
+          "coord",
+          "id",
+          "label",
+          "lease_sha",
+          "phase",
+          "reconciled",
+          "source_sha",
+          "status"
+        ],
+        "groups": {
+          "inna_pisownia": {
+            "fallback": 16,
+            "full_result": {},
+            "metrics": {
+              "class_scope": {
+                "abstain": 16,
+                "correct": 0,
+                "error": 0,
+                "n": 16
+              },
+              "ddmin": {
+                "abstain": 16,
+                "correct": 0,
+                "error": 0,
+                "n": 16
+              },
+              "ddmin_unscoped": {
+                "abstain": 0,
+                "correct": 14,
+                "error": 2,
+                "n": 16
+              },
+              "early": {
+                "abstain": 16,
+                "correct": 0,
+                "error": 0,
+                "n": 16
+              },
+              "family": {
+                "abstain": 0,
+                "correct": 14,
+                "error": 2,
+                "n": 16
+              },
+              "tree": {
+                "abstain": 16,
+                "correct": 0,
+                "error": 0,
+                "n": 16
+              },
+              "tree_unscoped": {
+                "abstain": 0,
+                "correct": 14,
+                "error": 2,
+                "n": 16
+              }
+            },
+            "verified": 16
+          },
+          "w_zakresie": {
+            "fallback": 0,
+            "full_result": {
+              "different_full_result": 28,
+              "same_full_result": 4
+            },
+            "metrics": {
+              "class_scope": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "ddmin": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "ddmin_unscoped": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "early": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "family": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "tree": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              },
+              "tree_unscoped": {
+                "abstain": 0,
+                "correct": 32,
+                "error": 0,
+                "n": 32
+              }
+            },
+            "verified": 32
+          }
+        },
+        "p1_calls": 150,
+        "p1_training": 54,
+        "paired": {
+          "DELTA_SUBSET": {
+            "all_http": 75,
+            "origins": {
+              "A": 0,
+              "B": 0,
+              "TARGET": 15
+            },
+            "wire": {
+              "A": {
+                "/status": 30
+              },
+              "B": {
+                "/status": 30
+              },
+              "TARGET": {
+                "/origin": 15
+              }
+            }
+          },
+          "FULL": {
+            "all_http": 45,
+            "origins": {
+              "A": 15,
+              "B": 15,
+              "TARGET": 15
+            },
+            "wire": {
+              "A": {
+                "/origin": 15
+              },
+              "B": {
+                "/origin": 15
+              },
+              "TARGET": {
+                "/origin": 15
+              }
+            }
+          }
+        },
+        "verified": 49,
+        "wrong_after": 0,
+        "wrong_initial": 1
+      }
+    },
+    "same_interventions": {
+      "DELTA_SUBSET": {
+        "http": 150,
+        "prep_a": 0,
+        "prep_b": 0,
+        "target": 30
+      },
+      "FULL": {
+        "http": 90,
+        "prep_a": 30,
+        "prep_b": 30,
+        "target": 30
+      }
+    },
+    "totals": {
+      "ddmin_calls": 215,
+      "ddmin_training": 23,
+      "p1_calls": 300,
+      "p1_training": 108,
+      "verified": 98,
+      "wrong_after": 0,
+      "wrong_initial": 2
+    }
+  },
+  "policy": {
+    "dostep": {
+      "CACHE_fresh_seen": {
+        "after_restore": 94.0,
+        "available": true,
+        "delivered": 94.0,
+        "failed_reads": 0,
+        "fresh_executions": 0,
+        "prior_exact": 0,
+        "request": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 94,
+            "negative": 0,
+            "zeros": 3
+          }
+        },
+        "returned_status": "normalized",
+        "sends": 1,
+        "warm_origins": 8,
+        "wire": [
+          [
+            "/cache-commit",
+            200,
+            "cache/q03-long",
+            null,
+            {
+              "cli": {
+                "alias": 0,
+                "separate": 0
+              },
+              "client": {
+                "enabled": 1
+              },
+              "number": {
+                "exponent": 0,
+                "magnitude": 94,
+                "negative": 0,
+                "zeros": 3
+              }
+            }
+          ]
+        ]
+      },
+      "DIRECT": {
+        "after_restore": 94.0,
+        "available": false,
+        "delivered": null,
+        "failed_reads": 1,
+        "fresh_executions": 0,
+        "prior_exact": 0,
+        "request": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 94,
+            "negative": 0,
+            "zeros": 3
+          }
+        },
+        "returned_status": null,
+        "sends": 0,
+        "warm_origins": 10,
+        "wire": [
+          [
+            "/origin",
+            409,
+            "q03-long/READ",
+            "R015_CLASSIC_READ",
+            {
+              "cli": {
+                "alias": 0,
+                "separate": 0
+              },
+              "client": {
+                "enabled": 1
+              },
+              "number": {
+                "exponent": 0,
+                "magnitude": 94,
+                "negative": 0,
+                "zeros": 3
+              }
+            }
+          ]
+        ]
+      },
+      "P1_before": {
+        "after_restore": 94.0,
+        "available": false,
+        "delivered": null,
+        "failed_reads": 1,
+        "fresh_executions": 0,
+        "prior_exact": 0,
+        "request": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 94,
+            "negative": 0,
+            "zeros": 3
+          }
+        },
+        "returned_status": null,
+        "sends": 0,
+        "warm_origins": 52,
+        "wire": [
+          [
+            "/origin",
+            409,
+            "client/6d37d2f8ac1e82ee2988f56315462da12705ebd2af57d71c16ac40aa83bc18ef:MON:1:PAID",
+            "GUARD_CANARY",
+            {
+              "cli": {
+                "alias": 0,
+                "separate": 0
+              },
+              "client": {
+                "enabled": 1
+              },
+              "number": {
+                "exponent": 0,
+                "magnitude": 94,
+                "negative": 0,
+                "zeros": 1
+              }
+            }
+          ]
+        ]
+      },
+      "P1_post3": {
+        "after_restore": 94.0,
+        "available": false,
+        "delivered": null,
+        "failed_reads": 1,
+        "fresh_executions": 0,
+        "prior_exact": 0,
+        "request": {
+          "cli": {
+            "alias": 0,
+            "separate": 0
+          },
+          "client": {
+            "enabled": 1
+          },
+          "number": {
+            "exponent": 0,
+            "magnitude": 94,
+            "negative": 0,
+            "zeros": 3
+          }
+        },
+        "returned_status": null,
+        "sends": 0,
+        "warm_origins": 50,
+        "wire": [
+          [
+            "/origin",
+            409,
+            "client/6d37d2f8ac1e82ee2988f56315462da12705ebd2af57d71c16ac40aa83bc18ef:MON:1:PAID",
+            "GUARD_CANARY",
+            {
+              "cli": {
+                "alias": 0,
+                "separate": 0
+              },
+              "client": {
+                "enabled": 1
+              },
+              "number": {
+                "exponent": 0,
+                "magnitude": 94,
+                "negative": 0,
+                "zeros": 1
+              }
+            }
+          ]
+        ]
+      }
+    },
+    "polityka": {
+      "staly/DIRECT": {
+        "correct": 24,
+        "first_client": "q03-long",
+        "first_value": 94.0,
+        "initial": [],
+        "later": [],
+        "reads_for_first": 1,
+        "target": 28,
+        "wrong": []
+      },
+      "staly/P1_post3": {
+        "correct": 24,
+        "first_client": "q03-long",
+        "first_value": 94.0,
+        "initial": [
+          "q00-long",
+          "q00-short"
+        ],
+        "later": [],
+        "reads_for_first": 0,
+        "target": 80,
+        "wrong": []
+      },
+      "zmiana_long/CACHE_fresh_seen": {
+        "correct": 23,
+        "first_client": "q03-long",
+        "first_value": 94.0,
+        "initial": [],
+        "later": [
+          "q03-long",
+          "q04-long"
+        ],
+        "reads_for_first": 0,
+        "target": 22,
+        "wrong": [
+          "q03-long"
+        ]
+      },
+      "zmiana_long/DIRECT": {
+        "correct": 24,
+        "first_client": "q03-long",
+        "first_value": 95.0,
+        "initial": [],
+        "later": [],
+        "reads_for_first": 1,
+        "target": 28,
+        "wrong": []
+      },
+      "zmiana_long/P1_before": {
+        "correct": 24,
+        "first_client": "q03-long",
+        "first_value": 95.0,
+        "initial": [
+          "q00-long",
+          "q00-short"
+        ],
+        "later": [],
+        "reads_for_first": 1,
+        "target": 80,
+        "wrong": []
+      },
+      "zmiana_long/P1_post3": {
+        "correct": 23,
+        "first_client": "q03-long",
+        "first_value": 94.0,
+        "initial": [
+          "q00-long",
+          "q00-short"
+        ],
+        "later": [
+          "q03-long",
+          "q04-long"
+        ],
+        "reads_for_first": 0,
+        "target": 75,
+        "wrong": [
+          "q03-long"
+        ]
+      }
+    }
+  },
+  "quickstart": {
+    "coordinate": {
+      "cli": {
+        "alias": 0,
+        "separate": 0
+      },
+      "client": {
+        "enabled": 1
+      },
+      "number": {
+        "exponent": 0,
+        "magnitude": 40,
+        "negative": 0,
+        "zeros": 2
+      }
+    },
+    "durable_read": true,
+    "reference": {
+      "binary64": "0x1.4000000000000p+5",
+      "kind": "number"
+    },
+    "request_id": "first-public-client",
+    "retry_extra_wire_events": 0,
+    "scope": "long",
+    "value": {
+      "binary64": "0x1.4000000000000p+5",
+      "kind": "number"
+    }
+  },
+  "r016": {
+    "dwie_klasy": {
+      "after_wrong": 1,
+      "correct": 9,
+      "healthy_during": true,
+      "initial_wrong": 2,
+      "requests": 9,
+      "target_calls": 57
+    },
+    "inna_wersja": {
+      "comparable": false,
+      "repairs_from_incomparable": 0,
+      "sigkills": 1,
+      "verified": 413
+    },
+    "kolejny_klient": {
+      "ODCZYT": {
+        "correct": 9,
+        "initial": 0,
+        "late": 0,
+        "next_value": 413.0,
+        "target": 13,
+        "wrong": []
+      },
+      "R015": {
+        "correct": 8,
+        "initial": 2,
+        "late": 1,
+        "next_value": 412.0,
+        "target": 54,
+        "wrong": [
+          "nowy"
+        ]
+      },
+      "R016": {
+        "correct": 9,
+        "initial": 2,
+        "late": 0,
+        "next_value": 413.0,
+        "target": 54,
+        "wrong": []
+      }
+    },
+    "kontrola_przed": {
+      "all_http": 270,
+      "branches": {
+        "long": [
+          "DONE",
+          "OFF_FINAL"
+        ],
+        "short": [
+          "DONE"
+        ]
+      },
+      "correct": 24,
+      "early": 0,
+      "initial": 2,
+      "known_checks": 0,
+      "late": 0,
+      "mismatches": [],
+      "requests": 24,
+      "target": 80
+    },
+    "opcja_dluga": {
+      "all_http": 265,
+      "branches": {
+        "long": [
+          "DONE",
+          "OFF_FINAL"
+        ],
+        "short": [
+          "DONE"
+        ]
+      },
+      "correct": 24,
+      "early": 7,
+      "initial": 2,
+      "known_checks": 4,
+      "late": 0,
+      "mismatches": [
+        "q03-long"
+      ],
+      "requests": 24,
+      "target": 76
+    },
+    "opcja_krotka": {
+      "all_http": 265,
+      "branches": {
+        "long": [
+          "DONE"
+        ],
+        "short": [
+          "DONE",
+          "OFF_FINAL"
+        ]
+      },
+      "correct": 24,
+      "early": 7,
+      "initial": 2,
+      "known_checks": 4,
+      "late": 0,
+      "mismatches": [
+        "q03-short"
+      ],
+      "requests": 24,
+      "target": 76
+    },
+    "pierwszy_raz": {
+      "all_http": 265,
+      "branches": {
+        "long": [
+          "DONE",
+          "OFF_FINAL"
+        ],
+        "short": [
+          "DONE"
+        ]
+      },
+      "correct": 23,
+      "early": 8,
+      "initial": 2,
+      "known_checks": 2,
+      "late": 2,
+      "mismatches": [],
+      "requests": 24,
+      "target": 75
+    },
+    "staly": {
+      "all_http": 286,
+      "branches": {
+        "long": [
+          "DONE"
+        ],
+        "short": [
+          "DONE"
+        ]
+      },
+      "correct": 24,
+      "early": 10,
+      "initial": 2,
+      "known_checks": 6,
+      "late": 0,
+      "mismatches": [],
+      "requests": 24,
+      "target": 82
+    },
+    "typ_bledu": {
+      "requests": 27,
+      "target": 80
+    },
+    "wznowienie": {
+      "client_fallback_reads": 1,
+      "healthy": 405,
+      "healthy_exact": 0,
+      "previous": 412,
+      "repeat_calls": 0,
+      "saved_history": 6,
+      "sigkills": 3,
+      "verified": 413
+    }
+  },
+  "r017": {
+    "odpowiedz": {
+      "correct_answer": {
+        "binary64": "0x1.7800000000000p+5",
+        "kind": "number"
+      },
+      "correct_final": 7,
+      "direct_calls": 7,
+      "exact_parser_omitted": 2,
+      "initial_wrong": 2,
+      "later_wrong": 1,
+      "local_sigkills": 1,
+      "omitted_during_neighbour_pause": 1,
+      "requests": 7,
+      "target_calls": 51
+    },
+    "ordinary": {
+      "after_exception": {
+        "binary64": "0x1.4800000000000p+5",
+        "kind": "number"
+      },
+      "after_wrong": 1,
+      "children_each": 2,
+      "correct": 9,
+      "diagnostic_subsets_per_class": 3,
+      "direct_calls": 9,
+      "durable_pause": true,
+      "early": 5,
+      "healthy_before_during_after": 3,
+      "healthy_during": true,
+      "healthy_same_condition": true,
+      "initial_wrong": 2,
+      "local_revision": 2,
+      "requests": 9,
+      "rows": [
+        [
+          "nauka-short",
+          "short",
+          "EFFECT_CONTRADICTED",
+          "PHYSICAL_FALLBACK",
+          1
+        ],
+        [
+          "nauka-long",
+          "long",
+          "EFFECT_CONTRADICTED",
+          "PHYSICAL_FALLBACK",
+          1
+        ],
+        [
+          "zdrowa-przed",
+          "short",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "druga-przed",
+          "long",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "wyjatek",
+          "long",
+          "EFFECT_CONTRADICTED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "zdrowa-w-trakcie",
+          "short",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "zdrowa-po",
+          "short",
+          "EFFECT_CONFIRMED",
+          "YCHILD_REUSE",
+          1
+        ],
+        [
+          "uszkodzona-po",
+          "long",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ],
+        [
+          "poza-G1",
+          "short",
+          "PHYSICAL_RESULT",
+          "PHYSICAL_FALLBACK",
+          0
+        ]
+      ],
+      "skipped_prep_in_six_subsets": 12,
+      "target_by_class": {
+        "long": 27,
+        "short": 30
+      },
+      "target_calls": 57,
+      "unchecked": 0
+    },
+    "pliki": {
+      "active": {
+        "children": 0,
+        "model_counts": [
+          8,
+          4,
+          2,
+          1
+        ],
+        "preserved": true,
+        "relation": {
+          "file.extent": 1,
+          "range.length": -1,
+          "range.offset": -1
+        },
+        "verified": 28
+      },
+      "already_read": {
+        "interruptions": 1,
+        "matched_raw_evidence": "72af3c87acf6d8076f10a1ace4c4d4e977c25b6a29dfcdd3833269c0a1b70a40",
+        "requests": 2
+      },
+      "fresh_b_changed": {
+        "interruptions": 2,
+        "matched_raw_evidence": "0d96d617461559ab4e15664c2ee2b439fc54312a9b588d23fc8ed805c5c5daf3",
+        "requests": 2
+      },
+      "late_context": {
+        "interruptions": 2,
+        "matched_raw_evidence": "c4bf7c4cfff31f889e904897936f3e914421ed26e18cbdf0ce9d26cfcf0d8050",
+        "requests": 2
+      },
+      "no_context": {
+        "interruptions": 2,
+        "matched_raw_evidence": "39fb121ac794704e5b671625ac4fafd44a088b578443d7fdd38921d7afc7e876",
+        "requests": 2
+      },
+      "no_version": {
+        "interruptions": 0,
+        "matched_raw_evidence": "314a21fdc2a644ee17df07d40754cf0cf01efd8b3d2c151d2af80089981d3b31",
+        "requests": 2
+      },
+      "older_version": {
+        "interruptions": 0,
+        "matched_raw_evidence": "87b8d87532b3411c57a118b7a79f8b012836cb24e3509c77340ae6fa12f29e75",
+        "requests": 2
+      },
+      "replacement": {
+        "families": [
+          1,
+          8,
+          4
+        ],
+        "old_revoked_before_new": true,
+        "summary": {
+          "clarification_kill": 1,
+          "previous_wrong": [
+            "training",
+            "short-copy"
+          ],
+          "short": {
+            "bytes_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "file": "sample-2-2.bin",
+            "offset": 0,
+            "outcome": "short",
+            "requested": 2,
+            "returned": 1
+          },
+          "stage": "READY",
+          "target": 94,
+          "verified": 8,
+          "wrong": [
+            "training"
+          ]
+        }
+      }
+    },
+    "proby": {
+      "counts": [
+        8,
+        4,
+        2,
+        1
+      ],
+      "physical_probes": 3,
+      "terms": {
+        "file.extent": 1,
+        "range.length": -1,
+        "range.offset": -1
+      }
+    },
+    "punkty": {
+      "after_models": 4,
+      "clarification_sigkill": 1,
+      "effects_at_disagreement": 0,
+      "new_children": 2,
+      "old_children_revoked": 2,
+      "order": [
+        "revoked",
+        "published",
+        "certified"
+      ],
+      "physical_label": "ALLOW",
+      "prior_models": 8,
+      "verified_file_outputs": 8,
+      "votes": {
+        "ALLOW": 4,
+        "DENY": 4
+      }
+    },
+    "sciezka": {
+      "cached_value": 47.0,
+      "delta": [
+        "number.magnitude",
+        "number.negative"
+      ],
+      "early_effects_at_pause": 1,
+      "models": 4,
+      "neighbour_preserved": true,
+      "omitted_exact": 1,
+      "outside_g1_satisfied": true,
+      "outside_value": 47.0,
+      "own_reads_at_pause": 0,
+      "paid_evidence": 19,
+      "subsets": 3
+    }
+  },
+  "sql": {
+    "expanded": {
+      "classic_active": {
+        "heldout": {
+          "abstain": 0,
+          "correct": 198,
+          "total": 198,
+          "wrong": 0
+        },
+        "models": 1,
+        "queries": 10,
+        "trace": [
+          [
+            [
+              1,
+              1,
+              7
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              3,
+              3,
+              3
+            ],
+            "DENY"
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            "DENY"
+          ],
+          [
+            [
+              2,
+              3,
+              7
+            ],
+            "DENY"
+          ],
+          [
+            [
+              3,
+              1,
+              7
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              1,
+              1,
+              5
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              3,
+              1,
+              3
+            ],
+            "DENY"
+          ],
+          [
+            [
+              2,
+              1,
+              5
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              1,
+              1,
+              3
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              3,
+              1,
+              5
+            ],
+            "ALLOW"
+          ]
+        ]
+      },
+      "summary": {
+        "P1_rule": {
+          "abstain": 0,
+          "correct": 198,
+          "total": 198,
+          "wrong": 0
+        },
+        "affine": {
+          "abstain": 0,
+          "correct": 198,
+          "total": 198,
+          "wrong": 0
+        },
+        "early": 27,
+        "exact": {
+          "abstain": 198,
+          "correct": 0,
+          "total": 198,
+          "wrong": 0
+        },
+        "in_scope": 27,
+        "initial": 1,
+        "models": [
+          [
+            [
+              1,
+              2,
+              -1
+            ],
+            0
+          ]
+        ],
+        "negatives": 147,
+        "origin_total": 125,
+        "origin_train": 71,
+        "positives": 51,
+        "reference_models": 1,
+        "stages": "DONE",
+        "subsets": 7,
+        "wrong_early": 0
+      }
+    },
+    "simple": {
+      "classic_active": {
+        "heldout": {
+          "abstain": 0,
+          "correct": 198,
+          "total": 198,
+          "wrong": 0
+        },
+        "models": 3,
+        "queries": 11,
+        "trace": [
+          [
+            [
+              1,
+              1,
+              7
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              3,
+              3,
+              3
+            ],
+            "DENY"
+          ],
+          [
+            [
+              1,
+              3,
+              5
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              1,
+              2,
+              3
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              3,
+              1,
+              3
+            ],
+            "DENY"
+          ],
+          [
+            [
+              3,
+              1,
+              5
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              2,
+              2,
+              3
+            ],
+            "DENY"
+          ],
+          [
+            [
+              1,
+              3,
+              3
+            ],
+            "DENY"
+          ],
+          [
+            [
+              2,
+              3,
+              5
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              2,
+              1,
+              3
+            ],
+            "ALLOW"
+          ],
+          [
+            [
+              3,
+              3,
+              5
+            ],
+            "DENY"
+          ]
+        ]
+      },
+      "summary": {
+        "P1_rule": {
+          "abstain": 0,
+          "correct": 198,
+          "total": 198,
+          "wrong": 0
+        },
+        "affine": {
+          "abstain": 0,
+          "correct": 198,
+          "total": 198,
+          "wrong": 0
+        },
+        "early": 27,
+        "exact": {
+          "abstain": 198,
+          "correct": 0,
+          "total": 198,
+          "wrong": 0
+        },
+        "in_scope": 27,
+        "initial": 1,
+        "models": [
+          [
+            [
+              1,
+              1,
+              -1
+            ],
+            0
+          ]
+        ],
+        "negatives": 93,
+        "origin_total": 125,
+        "origin_train": 71,
+        "positives": 105,
+        "reference_models": 3,
+        "stages": "DONE",
+        "subsets": 7,
+        "wrong_early": 0
+      }
+    }
+  },
+  "values": {
+    "requests": 27,
+    "target_calls": 80
+  }
+}

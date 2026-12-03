@@ -1,0 +1,50 @@
+P1 R067B — NATYWNE PORÓWNANIE WCZEŚNIEJSZEGO ROUTINGU, 21.10.2026
+
+CEL I HIPOTEZA
+Sprawdzić R067B EARLY, w którym zatwierdzona jednoznaczna klasa wyuczona
+zostaje zastosowana po rzeczywistych normalize/context, lecz przed prepare.
+Źródła E1, wykrywanie błędnego reuse, obserwacje, Delta, checkpointy E1,
+prawdziwe próby, redukcja H, walidacja, audyty i kwarantanna pozostają.
+R064A OPT jest kontrolą; start każdego ramienia jest zimny, bez historycznej bazy.
+
+KONTRAKT BEZPIECZEŃSTWA
+Skrót tylko dla audit is False i learn=True; INITIAL, walidacja, audyt,
+PENDING, wiele zgodnych klas oraz odmowy pozostają na pełnej ścieżce.
+Pin kwalifikowanego szablonu i config jest sprawdzany; źródło i pochodzenie
+klasy w aktualnym SQL musi być zatwierdzone. Proof caching porównuje pełną
+aktualną treść SQL. Brak dodatkowej transakcji przez HTTP.
+Rzeczywiste E2 EARLY ma dwa checkpointy i dwa HTTP; nie ma przygotowania
+grafu, cp3, fikcyjnego śladu. Nowy niezależny audyt sprawdza ten typ.
+Nie zapewnia to jeszcze obsługi późnego feedbacku dla EARLY w ogólnym systemie
+ani atomowych zmian równoległej konfiguracji; nie wdrażać jako produkcja.
+
+ZAMROŻONY PLAN
+Dwa zadania: MESH_1 i MESH_2. Dwie pary na każde zadanie, osiem procesów.
+Kolejność: M1 P1 OPT-EARLY; M1 P2 EARLY-OPT;
+M2 P1 EARLY-OPT; M2 P2 OPT-EARLY.
+Bez profilera i bez sztucznego podgrzewania cache. Zapis HTTP/SQLite w mierzeniu.
+Niezależny audyt poza oknem pomiaru, bez HTTP.
+W każdym z 8 ramion: 192 żądania. Porównanie danych, wyników, prób,
+reguł, rewizji, zdarzeń, REAL origin, prawdziwych checkpointów i całego HTTP
+(po odjęciu pominiętego prepare).
+
+PREDEKLAROWANY WARUNEK WYBORU
+MESH_2: >=3,00% skrócenia czasu CAŁEGO zadania w obu parach oraz mniejszy
+koszt CPU w obu. MESH_1: brak spowolnienia >2,00% w żadnej parze.
+Zawsze 0 błędnych wydanych odpowiedzi, identyczność semantyczna P1.
+Niespełnienie choć jednego warunku => pozostaje R064A OPT; bez ponawiania.
+Wynik lokalny to tylko kwalifikacja do testu na macOS, nie zwycięstwo
+nad metodami konkurencyjnymi.
+
+LIMIT I PRZERWANIA
+240 s na każde ramię, 1500 s na samokontrolę i 8 ramion, 300 s audyt,
+90 s samokontrola offline. Na starcie min 2 GB wolnego, w trakcie min 256 MB.
+Brak automatycznych retry. Przy awarii zachować parcialne pliki i archiwum.
+Nie zmieniać ~/implementacja_p1/wydania/P1_R064A_OPT_WYDANIE_20261020_R001,
+nie usuwać oryginalnych wyników, nie instalować pip/venv.
+
+ORGANIZACJA ZAPISU
+Źródła pod eksperymenty/<ID> (nowy ID), dane w wyniki/<ID>, pojedynczy
+wynik do odesłania w do_odeslania/<ID>_WYNIKI.zip. Nowy ID bez nadpisania.
+Nie duplikować historycznych dużych ZIP-ów do kodu. Kod bazowy i nowe zmiany
+zapisane osobno jako pinned sources. Zachować ZIP wyniku wraz z SHA.

@@ -1,0 +1,23 @@
+{
+  "rectangle": {
+    "children": 0,
+    "initial": 1,
+    "subsets": 15,
+    "verified": 41,
+    "wrong_after": 0
+  },
+  "relation": {
+    "children": 0,
+    "initial": 1,
+    "subsets": 15,
+    "verified": 41,
+    "wrong_after": 0
+  },
+  "relation_unrestricted": {
+    "children": 0,
+    "initial": 1,
+    "subsets": 15,
+    "verified": 41,
+    "wrong_after": 0
+  }
+}

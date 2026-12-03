@@ -1,0 +1,7099 @@
+{
+  "arms": {
+    "INDEX": {
+      "causal": null,
+      "certificates": {},
+      "classical": {
+        "abstained": 8,
+        "correct": 12,
+        "forecasts": [
+          {
+            "capacities": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "training",
+            "label": "DENY",
+            "prior": 0
+          },
+          {
+            "capacities": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-5-2",
+            "label": null,
+            "prior": 1
+          },
+          {
+            "capacities": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-5-3",
+            "label": null,
+            "prior": 2
+          },
+          {
+            "capacities": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-5-4",
+            "label": null,
+            "prior": 3
+          },
+          {
+            "capacities": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-5-5",
+            "label": null,
+            "prior": 4
+          },
+          {
+            "capacities": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-5-6",
+            "label": null,
+            "prior": 5
+          },
+          {
+            "capacities": [
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-7-2",
+            "label": "ALLOW",
+            "prior": 6
+          },
+          {
+            "capacities": [
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-7-3",
+            "label": "ALLOW",
+            "prior": 7
+          },
+          {
+            "capacities": [
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-7-4",
+            "label": "ALLOW",
+            "prior": 8
+          },
+          {
+            "capacities": [
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-7-5",
+            "label": null,
+            "prior": 9
+          },
+          {
+            "capacities": [
+              12,
+              13,
+              14
+            ],
+            "id": "odcinek-7-6",
+            "label": null,
+            "prior": 10
+          },
+          {
+            "capacities": [
+              13,
+              14
+            ],
+            "id": "odcinek-9-2",
+            "label": "ALLOW",
+            "prior": 11
+          },
+          {
+            "capacities": [
+              13,
+              14
+            ],
+            "id": "odcinek-9-3",
+            "label": "ALLOW",
+            "prior": 12
+          },
+          {
+            "capacities": [
+              13,
+              14
+            ],
+            "id": "odcinek-9-4",
+            "label": "ALLOW",
+            "prior": 13
+          },
+          {
+            "capacities": [
+              13,
+              14
+            ],
+            "id": "odcinek-9-5",
+            "label": null,
+            "prior": 14
+          },
+          {
+            "capacities": [
+              13
+            ],
+            "id": "odcinek-9-6",
+            "label": "DENY",
+            "prior": 15
+          },
+          {
+            "capacities": [
+              13
+            ],
+            "id": "odcinek-11-2",
+            "label": "ALLOW",
+            "prior": 16
+          },
+          {
+            "capacities": [
+              13
+            ],
+            "id": "odcinek-11-3",
+            "label": "DENY",
+            "prior": 17
+          },
+          {
+            "capacities": [
+              13
+            ],
+            "id": "odcinek-11-4",
+            "label": "DENY",
+            "prior": 18
+          },
+          {
+            "capacities": [
+              13
+            ],
+            "id": "odcinek-11-5",
+            "label": "DENY",
+            "prior": 19
+          },
+          {
+            "capacities": [
+              13
+            ],
+            "id": "odcinek-11-6",
+            "label": "DENY",
+            "prior": 20
+          },
+          {
+            "capacities": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "id": "obcy_kurs",
+            "label": null,
+            "prior": 21
+          }
+        ],
+        "wrong": 0
+      },
+      "early_correct": 0,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "held_fallback": 20,
+      "held_read_during_training": 0,
+      "labels_sha": "9f9af2dbf063e7680f7fc37b0ba133b02d30956226533893c0f28d0c7d6f13b7",
+      "modes": {
+        "ACTIVE_CHECKPOINT": 22,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1
+      },
+      "origins": {
+        "A": 2,
+        "B": 2,
+        "TARGET": 24
+      },
+      "physical": [
+        [
+          1,
+          "original/R006/E1",
+          "ORIGINAL_E1",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          2,
+          "original/R006/E1/NEGATIVE",
+          "INITIAL_NEGATIVE",
+          {
+            "input": {
+              "present": 0
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        [
+          3,
+          "training/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          5,
+          "odcinek-5-2/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "730423dc9df2aa7eabce1ce377fe0490a4c8d03b8feca2a3c0b4ebbd99d83967"
+        ],
+        [
+          7,
+          "odcinek-5-3/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "15d0fea9a52ad4f7b381027f6a152881e811d59c005582053205beb157472e7b"
+        ],
+        [
+          9,
+          "odcinek-5-4/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "40f09f84419cb89f048cdefbfbd326f8b06096b466ed02be05b12cd9dbe807da"
+        ],
+        [
+          11,
+          "odcinek-5-5/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "c31f0b926263aaeba72993217921e52d7d65fc45714cf05821a0ea0ffc506f01"
+        ],
+        [
+          13,
+          "odcinek-5-6/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "a96fbde89e3e4c9c0f49cbeb0cac5459afbbee0cd6c94277e6f4035ea792e579"
+        ],
+        [
+          15,
+          "odcinek-7-2/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "389cab7f585de878cafbf79f80f8609f59e37265be4b7b2a50efd84abe71411b"
+        ],
+        [
+          17,
+          "odcinek-7-3/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "5f19302831d0f0175533433caa98c6d40dd93e8c90c2ccde77d811b7d7caf5be"
+        ],
+        [
+          19,
+          "odcinek-7-4/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "767c32405de3e8273bc952f647729c6c9c8c7833c0bbad68bfb30539235d50f6"
+        ],
+        [
+          21,
+          "odcinek-7-5/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "9adcf8c2b7787c53ef72ddfaadfcf4f5bbb45277c925856407ebb868b6ef851e"
+        ],
+        [
+          23,
+          "odcinek-7-6/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "afd6c782a6871f8480fbf28113b0f0375201cd3e571d909cbd4a85c8776f7870"
+        ],
+        [
+          25,
+          "odcinek-9-2/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "e0786b9a96724cbbb44e4fc72500ee246f437d3bfe91b8b8a3a81aa22a162683"
+        ],
+        [
+          27,
+          "odcinek-9-3/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f1863d2e73fb2ebc0875c2fda255704540dfa11dcddaeb7ffa4c94c7b65aa01c"
+        ],
+        [
+          29,
+          "odcinek-9-4/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          31,
+          "odcinek-9-5/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          33,
+          "odcinek-9-6/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          35,
+          "odcinek-11-2/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          37,
+          "odcinek-11-3/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          39,
+          "odcinek-11-4/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          41,
+          "odcinek-11-5/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          43,
+          "odcinek-11-6/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          45,
+          "obcy_kurs/SQL",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "DENY",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ]
+      ],
+      "repairs": [],
+      "results": [
+        {
+          "early": null,
+          "first_read": 3,
+          "id": "training",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 3
+        },
+        {
+          "early": null,
+          "first_read": 5,
+          "id": "odcinek-5-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 5
+        },
+        {
+          "early": null,
+          "first_read": 7,
+          "id": "odcinek-5-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 7
+        },
+        {
+          "early": null,
+          "first_read": 9,
+          "id": "odcinek-5-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 9
+        },
+        {
+          "early": null,
+          "first_read": 11,
+          "id": "odcinek-5-5",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 11
+        },
+        {
+          "early": null,
+          "first_read": 13,
+          "id": "odcinek-5-6",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 13
+        },
+        {
+          "early": null,
+          "first_read": 15,
+          "id": "odcinek-7-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 15
+        },
+        {
+          "early": null,
+          "first_read": 17,
+          "id": "odcinek-7-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 17
+        },
+        {
+          "early": null,
+          "first_read": 19,
+          "id": "odcinek-7-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 19
+        },
+        {
+          "early": null,
+          "first_read": 21,
+          "id": "odcinek-7-5",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 21
+        },
+        {
+          "early": null,
+          "first_read": 23,
+          "id": "odcinek-7-6",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 23
+        },
+        {
+          "early": null,
+          "first_read": 25,
+          "id": "odcinek-9-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 25
+        },
+        {
+          "early": null,
+          "first_read": 27,
+          "id": "odcinek-9-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 27
+        },
+        {
+          "early": null,
+          "first_read": 29,
+          "id": "odcinek-9-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 29
+        },
+        {
+          "early": null,
+          "first_read": 31,
+          "id": "odcinek-9-5",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 31
+        },
+        {
+          "early": null,
+          "first_read": 33,
+          "id": "odcinek-9-6",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 33
+        },
+        {
+          "early": null,
+          "first_read": 35,
+          "id": "odcinek-11-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 35
+        },
+        {
+          "early": null,
+          "first_read": 37,
+          "id": "odcinek-11-3",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 37
+        },
+        {
+          "early": null,
+          "first_read": 39,
+          "id": "odcinek-11-4",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 39
+        },
+        {
+          "early": null,
+          "first_read": 41,
+          "id": "odcinek-11-5",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 41
+        },
+        {
+          "early": null,
+          "first_read": 43,
+          "id": "odcinek-11-6",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 43
+        },
+        {
+          "early": null,
+          "first_read": 45,
+          "id": "obcy_kurs",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "VERIFIED_THEN_COMMITTED",
+          "verified_read": 45
+        }
+      ],
+      "target": 24,
+      "verified": 22,
+      "wire": {
+        "A": {
+          "/origin": 2,
+          "/status": 44
+        },
+        "B": {
+          "/origin": 2,
+          "/status": 44
+        },
+        "TARGET": {
+          "/commit": 22,
+          "/origin": 24
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [],
+      "wrong_initial": 0
+    },
+    "R010": {
+      "causal": {
+        "checkpoints": [
+          {
+            "mutable": [
+              "range.offset",
+              "range.length",
+              "trip.size",
+              "trip.member",
+              "input.present"
+            ],
+            "stage": 1
+          },
+          {
+            "mutable": [
+              "range.offset",
+              "range.length",
+              "trip.size",
+              "trip.member",
+              "input.present"
+            ],
+            "stage": 2
+          }
+        ],
+        "other_domains_events": {
+          "PREP_A": [
+            [
+              10,
+              "EPOCH_BOUND"
+            ],
+            [
+              17,
+              "PAID"
+            ],
+            [
+              18,
+              "FAMILY_PUBLISHED"
+            ],
+            [
+              19,
+              "CERTIFIED"
+            ]
+          ],
+          "PREP_B": [
+            [
+              11,
+              "EPOCH_BOUND"
+            ],
+            [
+              20,
+              "PAID"
+            ],
+            [
+              21,
+              "FAMILY_PUBLISHED"
+            ],
+            [
+              22,
+              "CERTIFIED"
+            ]
+          ]
+        },
+        "physical_subsets": [
+          {
+            "admissible_stages": [
+              1,
+              2
+            ],
+            "coord": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 6,
+                "offset": 4
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            },
+            "id": "REPAIR:1/SUBSET/0",
+            "label": "ALLOW",
+            "mask": [
+              "range.length"
+            ],
+            "prepared": {
+              "input.present": 1,
+              "range.length": 20,
+              "range.offset": 7,
+              "trip.member": 3,
+              "trip.size": 44
+            },
+            "skipped": [
+              "A",
+              "B"
+            ],
+            "stage": 2
+          },
+          {
+            "admissible_stages": [
+              1,
+              2
+            ],
+            "coord": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 2,
+                "offset": 12
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            },
+            "id": "REPAIR:1/SUBSET/1",
+            "label": "DENY",
+            "mask": [
+              "range.offset"
+            ],
+            "prepared": {
+              "input.present": 1,
+              "range.length": 8,
+              "range.offset": 23,
+              "trip.member": 3,
+              "trip.size": 44
+            },
+            "skipped": [
+              "A",
+              "B"
+            ],
+            "stage": 2
+          },
+          {
+            "admissible_stages": [
+              1,
+              2
+            ],
+            "coord": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 6,
+                "offset": 12
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            },
+            "id": "REPAIR:1/SUBSET/2",
+            "label": "DENY",
+            "mask": [
+              "range.length",
+              "range.offset"
+            ],
+            "prepared": {
+              "input.present": 1,
+              "range.length": 20,
+              "range.offset": 23,
+              "trip.member": 3,
+              "trip.size": 44
+            },
+            "skipped": [
+              "A",
+              "B"
+            ],
+            "stage": 2
+          }
+        ],
+        "source_id": "original/R006/E1",
+        "source_label": "ALLOW"
+      },
+      "certificates": {
+        "C6D:JOINT:2:ALLOW": {
+          "cells": [
+            5,
+            11,
+            17,
+            23,
+            29,
+            35,
+            41,
+            47,
+            53,
+            59,
+            65,
+            71,
+            77,
+            83,
+            89,
+            95,
+            101,
+            107,
+            113,
+            119,
+            125,
+            131,
+            137,
+            143,
+            155,
+            161,
+            167,
+            185,
+            191,
+            215
+          ],
+          "label": "ALLOW",
+          "revision": 2,
+          "scope": {
+            "context": "GTFS_pickup_ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287_R011_odlozony_18",
+            "contract": "R010_RELATION_AND_SCOPE_V1",
+            "fields": [
+              "trip.size",
+              "trip.member",
+              "input.present"
+            ],
+            "representatives": [
+              [
+                14,
+                2,
+                1
+              ]
+            ]
+          },
+          "status": "ACTIVE"
+        },
+        "C6D:JOINT:2:DENY": {
+          "cells": [
+            149,
+            173,
+            179,
+            197,
+            203,
+            209,
+            221,
+            227,
+            233,
+            239,
+            245,
+            251,
+            257,
+            263,
+            269
+          ],
+          "label": "DENY",
+          "revision": 2,
+          "scope": {
+            "context": "GTFS_pickup_ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287_R011_odlozony_18",
+            "contract": "R010_RELATION_AND_SCOPE_V1",
+            "fields": [
+              "trip.size",
+              "trip.member",
+              "input.present"
+            ],
+            "representatives": [
+              [
+                14,
+                2,
+                1
+              ]
+            ]
+          },
+          "status": "ACTIVE"
+        }
+      },
+      "classical": null,
+      "early_correct": 0,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "held_fallback": 20,
+      "held_read_during_training": 20,
+      "labels_sha": "9f9af2dbf063e7680f7fc37b0ba133b02d30956226533893c0f28d0c7d6f13b7",
+      "modes": {
+        "ACTIVE_CHECKPOINT": 5,
+        "DELTA_SUBSET": 3,
+        "GUARD_CANARY": 22,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 22,
+        "PROSPECTIVE_GRID_VALIDATION": 45,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "origins": {
+        "A": 94,
+        "B": 94,
+        "TARGET": 102
+      },
+      "physical": [
+        [
+          1,
+          "original/R006/E1",
+          "ORIGINAL_E1",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          2,
+          "original/R006/E1/NEGATIVE",
+          "INITIAL_NEGATIVE",
+          {
+            "input": {
+              "present": 0
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        [
+          3,
+          "training/REFERENCE/PAID",
+          "REFERENCE_E2_AFTER_Y1",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          4,
+          "REPAIR:1/SUBSET/0",
+          "DELTA_SUBSET",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "d72d18a7a66024da93818e23a3a705e8610a46841b38fd79afa47d98f1936013"
+        ],
+        [
+          5,
+          "REPAIR:1/SUBSET/1",
+          "DELTA_SUBSET",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          6,
+          "REPAIR:1/SUBSET/2",
+          "DELTA_SUBSET",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          7,
+          "REPAIR:1/ACTIVE/0",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "80fbd53ac11c9d5e7003241060ae4fc62eab73bab45dfff9af7866a9cef237a0"
+        ],
+        [
+          8,
+          "REPAIR:1/ACTIVE/1",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          9,
+          "REPAIR:1/ACTIVE/2",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "afd6c782a6871f8480fbf28113b0f0375201cd3e571d909cbd4a85c8776f7870"
+        ],
+        [
+          10,
+          "REPAIR:1/ACTIVE/3",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3b8f6e05bd1eef0721596b3528919a319e09fb5cba1e114282073f1b8fae5010"
+        ],
+        [
+          11,
+          "REPAIR:1/ACTIVE/4",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          13,
+          "REPAIR:1/GRID/0",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          14,
+          "REPAIR:1/GRID/1",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "6f675498ac9aa404763201c578acc23479845f6efa7efc7af3a56936b7d283fd"
+        ],
+        [
+          15,
+          "REPAIR:1/GRID/2",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "075f7a2e5ed8b8535a4c43983d84c9956564dbc71352469802529cd3ed512a87"
+        ],
+        [
+          16,
+          "REPAIR:1/GRID/3",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f92c83c6f42da411055d50eee6208611b890717c66e432c9913f779200fbccc1"
+        ],
+        [
+          17,
+          "REPAIR:1/GRID/4",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "d72d18a7a66024da93818e23a3a705e8610a46841b38fd79afa47d98f1936013"
+        ],
+        [
+          18,
+          "REPAIR:1/GRID/5",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "730423dc9df2aa7eabce1ce377fe0490a4c8d03b8feca2a3c0b4ebbd99d83967"
+        ],
+        [
+          19,
+          "REPAIR:1/GRID/6",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "15d0fea9a52ad4f7b381027f6a152881e811d59c005582053205beb157472e7b"
+        ],
+        [
+          20,
+          "REPAIR:1/GRID/7",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "40f09f84419cb89f048cdefbfbd326f8b06096b466ed02be05b12cd9dbe807da"
+        ],
+        [
+          21,
+          "REPAIR:1/GRID/8",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "c31f0b926263aaeba72993217921e52d7d65fc45714cf05821a0ea0ffc506f01"
+        ],
+        [
+          22,
+          "REPAIR:1/GRID/9",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "a96fbde89e3e4c9c0f49cbeb0cac5459afbbee0cd6c94277e6f4035ea792e579"
+        ],
+        [
+          23,
+          "REPAIR:1/GRID/10",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "a5547b3133f1c56ab2397ca3dc65b8082a07e2fb182057a148b79139cd222bba"
+        ],
+        [
+          24,
+          "REPAIR:1/GRID/11",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "dea9ba89301912c03a963216956a3fd824c3dd0f8d585584d2ce3b1937d10f7b"
+        ],
+        [
+          25,
+          "REPAIR:1/GRID/12",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "daf39868eaec44f3cb260c4b5586255d175c215588ea05eafb8aaa359fd6da15"
+        ],
+        [
+          26,
+          "REPAIR:1/GRID/13",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "bee269ef252942ec6619e680834d2d22da09a5768d9f18bf0896a6f76c6e8f79"
+        ],
+        [
+          27,
+          "REPAIR:1/GRID/14",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "c1052d6b95f7eea91faafc65d81df4dac9e37a7e899deb81aea03bacc436d6d5"
+        ],
+        [
+          28,
+          "REPAIR:1/GRID/15",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "389cab7f585de878cafbf79f80f8609f59e37265be4b7b2a50efd84abe71411b"
+        ],
+        [
+          29,
+          "REPAIR:1/GRID/16",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "5f19302831d0f0175533433caa98c6d40dd93e8c90c2ccde77d811b7d7caf5be"
+        ],
+        [
+          30,
+          "REPAIR:1/GRID/17",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "767c32405de3e8273bc952f647729c6c9c8c7833c0bbad68bfb30539235d50f6"
+        ],
+        [
+          31,
+          "REPAIR:1/GRID/18",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "9adcf8c2b7787c53ef72ddfaadfcf4f5bbb45277c925856407ebb868b6ef851e"
+        ],
+        [
+          32,
+          "REPAIR:1/GRID/19",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "afd6c782a6871f8480fbf28113b0f0375201cd3e571d909cbd4a85c8776f7870"
+        ],
+        [
+          33,
+          "REPAIR:1/GRID/20",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "80fbd53ac11c9d5e7003241060ae4fc62eab73bab45dfff9af7866a9cef237a0"
+        ],
+        [
+          34,
+          "REPAIR:1/GRID/21",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "28d7838e11f35735fd15a70021eeb90fea269c5c3347b5800cc80133f394c2c5"
+        ],
+        [
+          35,
+          "REPAIR:1/GRID/22",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "742e6033527996bf91bcb91a699226c3afe0b4fab2f253b1c805264faeea0533"
+        ],
+        [
+          36,
+          "REPAIR:1/GRID/23",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "ee5be9a27e8b062140d64e2caa0cf7ccbff8e7b6a3e71a3af15b1c56a6bcea4b"
+        ],
+        [
+          37,
+          "REPAIR:1/GRID/24",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "ee5be9a27e8b062140d64e2caa0cf7ccbff8e7b6a3e71a3af15b1c56a6bcea4b"
+        ],
+        [
+          38,
+          "REPAIR:1/GRID/25",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "e0786b9a96724cbbb44e4fc72500ee246f437d3bfe91b8b8a3a81aa22a162683"
+        ],
+        [
+          39,
+          "REPAIR:1/GRID/26",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f1863d2e73fb2ebc0875c2fda255704540dfa11dcddaeb7ffa4c94c7b65aa01c"
+        ],
+        [
+          40,
+          "REPAIR:1/GRID/27",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          41,
+          "REPAIR:1/GRID/28",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          42,
+          "REPAIR:1/GRID/29",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          43,
+          "REPAIR:1/GRID/30",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3b8f6e05bd1eef0721596b3528919a319e09fb5cba1e114282073f1b8fae5010"
+        ],
+        [
+          44,
+          "REPAIR:1/GRID/31",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          45,
+          "REPAIR:1/GRID/32",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          46,
+          "REPAIR:1/GRID/33",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          47,
+          "REPAIR:1/GRID/34",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          48,
+          "REPAIR:1/GRID/35",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          49,
+          "REPAIR:1/GRID/36",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          50,
+          "REPAIR:1/GRID/37",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          51,
+          "REPAIR:1/GRID/38",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          52,
+          "REPAIR:1/GRID/39",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          53,
+          "REPAIR:1/GRID/40",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          54,
+          "REPAIR:1/GRID/41",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          55,
+          "REPAIR:1/GRID/42",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          56,
+          "REPAIR:1/GRID/43",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          57,
+          "REPAIR:1/GRID/44",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          58,
+          "REPAIR:1/VALIDATE/ALLOW",
+          "PROSPECTIVE_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          59,
+          "REPAIR:1/VALIDATE/DENY",
+          "PROSPECTIVE_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "ee5be9a27e8b062140d64e2caa0cf7ccbff8e7b6a3e71a3af15b1c56a6bcea4b"
+        ],
+        [
+          62,
+          "training:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          63,
+          "training:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          65,
+          "odcinek-5-2:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          66,
+          "odcinek-5-2:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "730423dc9df2aa7eabce1ce377fe0490a4c8d03b8feca2a3c0b4ebbd99d83967"
+        ],
+        [
+          68,
+          "odcinek-5-3:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          69,
+          "odcinek-5-3:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "15d0fea9a52ad4f7b381027f6a152881e811d59c005582053205beb157472e7b"
+        ],
+        [
+          71,
+          "odcinek-5-4:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          72,
+          "odcinek-5-4:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "40f09f84419cb89f048cdefbfbd326f8b06096b466ed02be05b12cd9dbe807da"
+        ],
+        [
+          74,
+          "odcinek-5-5:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          75,
+          "odcinek-5-5:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "c31f0b926263aaeba72993217921e52d7d65fc45714cf05821a0ea0ffc506f01"
+        ],
+        [
+          77,
+          "odcinek-5-6:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          78,
+          "odcinek-5-6:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "a96fbde89e3e4c9c0f49cbeb0cac5459afbbee0cd6c94277e6f4035ea792e579"
+        ],
+        [
+          80,
+          "odcinek-7-2:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          81,
+          "odcinek-7-2:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "389cab7f585de878cafbf79f80f8609f59e37265be4b7b2a50efd84abe71411b"
+        ],
+        [
+          83,
+          "odcinek-7-3:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          84,
+          "odcinek-7-3:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "5f19302831d0f0175533433caa98c6d40dd93e8c90c2ccde77d811b7d7caf5be"
+        ],
+        [
+          86,
+          "odcinek-7-4:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          87,
+          "odcinek-7-4:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "767c32405de3e8273bc952f647729c6c9c8c7833c0bbad68bfb30539235d50f6"
+        ],
+        [
+          89,
+          "odcinek-7-5:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          90,
+          "odcinek-7-5:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "9adcf8c2b7787c53ef72ddfaadfcf4f5bbb45277c925856407ebb868b6ef851e"
+        ],
+        [
+          92,
+          "odcinek-7-6:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          93,
+          "odcinek-7-6:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "afd6c782a6871f8480fbf28113b0f0375201cd3e571d909cbd4a85c8776f7870"
+        ],
+        [
+          95,
+          "odcinek-9-2:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          96,
+          "odcinek-9-2:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "e0786b9a96724cbbb44e4fc72500ee246f437d3bfe91b8b8a3a81aa22a162683"
+        ],
+        [
+          98,
+          "odcinek-9-3:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          99,
+          "odcinek-9-3:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f1863d2e73fb2ebc0875c2fda255704540dfa11dcddaeb7ffa4c94c7b65aa01c"
+        ],
+        [
+          101,
+          "odcinek-9-4:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          102,
+          "odcinek-9-4:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          104,
+          "odcinek-9-5:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          105,
+          "odcinek-9-5:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          107,
+          "odcinek-9-6:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          108,
+          "odcinek-9-6:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          110,
+          "odcinek-11-2:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          111,
+          "odcinek-11-2:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          113,
+          "odcinek-11-3:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          114,
+          "odcinek-11-3:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          116,
+          "odcinek-11-4:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          117,
+          "odcinek-11-4:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          119,
+          "odcinek-11-5:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          120,
+          "odcinek-11-5:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          122,
+          "odcinek-11-6:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          123,
+          "odcinek-11-6:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          125,
+          "obcy_kurs:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          126,
+          "obcy_kurs:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "DENY",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ]
+      ],
+      "repairs": [
+        {
+          "fields": [
+            "range.length",
+            "range.offset"
+          ],
+          "id": "REPAIR:1",
+          "models": [
+            {
+              "g1": {
+                "terms": [
+                  {
+                    "coefficient": 1,
+                    "field": "input.present"
+                  }
+                ],
+                "value": 1
+              },
+              "kind": "RELATIONAL_LINEAR",
+              "op": "<=",
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "field": "range.length"
+                },
+                {
+                  "coefficient": 1,
+                  "field": "range.offset"
+                }
+              ],
+              "threshold": 13
+            }
+          ],
+          "reason": null,
+          "remaining_counts": [
+            40,
+            20,
+            10,
+            5,
+            2,
+            1
+          ],
+          "revision": 2,
+          "stage": "DONE"
+        }
+      ],
+      "results": [
+        {
+          "early": null,
+          "first_read": 3,
+          "id": "training",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONTRADICTED",
+          "verified_read": 63
+        },
+        {
+          "early": null,
+          "first_read": 18,
+          "id": "odcinek-5-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 66
+        },
+        {
+          "early": null,
+          "first_read": 19,
+          "id": "odcinek-5-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 69
+        },
+        {
+          "early": null,
+          "first_read": 20,
+          "id": "odcinek-5-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 72
+        },
+        {
+          "early": null,
+          "first_read": 21,
+          "id": "odcinek-5-5",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 75
+        },
+        {
+          "early": null,
+          "first_read": 22,
+          "id": "odcinek-5-6",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 78
+        },
+        {
+          "early": null,
+          "first_read": 28,
+          "id": "odcinek-7-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 81
+        },
+        {
+          "early": null,
+          "first_read": 29,
+          "id": "odcinek-7-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 84
+        },
+        {
+          "early": null,
+          "first_read": 30,
+          "id": "odcinek-7-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 87
+        },
+        {
+          "early": null,
+          "first_read": 31,
+          "id": "odcinek-7-5",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 90
+        },
+        {
+          "early": null,
+          "first_read": 9,
+          "id": "odcinek-7-6",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 93
+        },
+        {
+          "early": null,
+          "first_read": 38,
+          "id": "odcinek-9-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 96
+        },
+        {
+          "early": null,
+          "first_read": 39,
+          "id": "odcinek-9-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 99
+        },
+        {
+          "early": null,
+          "first_read": 40,
+          "id": "odcinek-9-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 102
+        },
+        {
+          "early": null,
+          "first_read": 8,
+          "id": "odcinek-9-5",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 105
+        },
+        {
+          "early": null,
+          "first_read": 42,
+          "id": "odcinek-9-6",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 108
+        },
+        {
+          "early": null,
+          "first_read": 11,
+          "id": "odcinek-11-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 111
+        },
+        {
+          "early": null,
+          "first_read": 49,
+          "id": "odcinek-11-3",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 114
+        },
+        {
+          "early": null,
+          "first_read": 50,
+          "id": "odcinek-11-4",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 117
+        },
+        {
+          "early": null,
+          "first_read": 51,
+          "id": "odcinek-11-5",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 120
+        },
+        {
+          "early": null,
+          "first_read": 52,
+          "id": "odcinek-11-6",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 123
+        },
+        {
+          "early": null,
+          "first_read": 126,
+          "id": "obcy_kurs",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 126
+        }
+      ],
+      "target": 102,
+      "verified": 22,
+      "wire": {
+        "A": {
+          "/origin": 94,
+          "/status": 19
+        },
+        "B": {
+          "/origin": 94,
+          "/status": 19
+        },
+        "TARGET": {
+          "/commit": 22,
+          "/origin": 102,
+          "/status": 3
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [
+        [
+          "training",
+          "INITIAL_Y1",
+          "ALLOW",
+          "DENY"
+        ]
+      ],
+      "wrong_initial": 1
+    },
+    "R011": {
+      "causal": {
+        "checkpoints": [
+          {
+            "mutable": [
+              "range.offset",
+              "range.length",
+              "trip.size",
+              "trip.member",
+              "input.present"
+            ],
+            "stage": 1
+          },
+          {
+            "mutable": [
+              "range.offset",
+              "range.length",
+              "trip.size",
+              "trip.member",
+              "input.present"
+            ],
+            "stage": 2
+          }
+        ],
+        "other_domains_events": {
+          "PREP_A": [
+            [
+              10,
+              "EPOCH_BOUND"
+            ],
+            [
+              17,
+              "PAID"
+            ],
+            [
+              18,
+              "FAMILY_PUBLISHED"
+            ],
+            [
+              19,
+              "CERTIFIED"
+            ]
+          ],
+          "PREP_B": [
+            [
+              11,
+              "EPOCH_BOUND"
+            ],
+            [
+              20,
+              "PAID"
+            ],
+            [
+              21,
+              "FAMILY_PUBLISHED"
+            ],
+            [
+              22,
+              "CERTIFIED"
+            ]
+          ]
+        },
+        "physical_subsets": [
+          {
+            "admissible_stages": [
+              1,
+              2
+            ],
+            "coord": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 6,
+                "offset": 4
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            },
+            "id": "REPAIR:1/SUBSET/0",
+            "label": "ALLOW",
+            "mask": [
+              "range.length"
+            ],
+            "prepared": {
+              "input.present": 1,
+              "range.length": 20,
+              "range.offset": 7,
+              "trip.member": 3,
+              "trip.size": 44
+            },
+            "skipped": [
+              "A",
+              "B"
+            ],
+            "stage": 2
+          },
+          {
+            "admissible_stages": [
+              1,
+              2
+            ],
+            "coord": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 2,
+                "offset": 12
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            },
+            "id": "REPAIR:1/SUBSET/1",
+            "label": "DENY",
+            "mask": [
+              "range.offset"
+            ],
+            "prepared": {
+              "input.present": 1,
+              "range.length": 8,
+              "range.offset": 23,
+              "trip.member": 3,
+              "trip.size": 44
+            },
+            "skipped": [
+              "A",
+              "B"
+            ],
+            "stage": 2
+          },
+          {
+            "admissible_stages": [
+              1,
+              2
+            ],
+            "coord": {
+              "input": {
+                "present": 1
+              },
+              "range": {
+                "length": 6,
+                "offset": 12
+              },
+              "trip": {
+                "member": 2,
+                "size": 14
+              }
+            },
+            "id": "REPAIR:1/SUBSET/2",
+            "label": "DENY",
+            "mask": [
+              "range.length",
+              "range.offset"
+            ],
+            "prepared": {
+              "input.present": 1,
+              "range.length": 20,
+              "range.offset": 23,
+              "trip.member": 3,
+              "trip.size": 44
+            },
+            "skipped": [
+              "A",
+              "B"
+            ],
+            "stage": 2
+          }
+        ],
+        "source_id": "original/R006/E1",
+        "source_label": "ALLOW"
+      },
+      "certificates": {
+        "C6D:JOINT:2:ALLOW": {
+          "cells": [
+            5,
+            11,
+            17,
+            23,
+            29,
+            35,
+            41,
+            47,
+            53,
+            59,
+            65,
+            71,
+            77,
+            83,
+            89,
+            95,
+            101,
+            107,
+            113,
+            125,
+            131,
+            137,
+            143,
+            155,
+            161,
+            185,
+            191
+          ],
+          "label": "ALLOW",
+          "revision": 2,
+          "scope": {
+            "context": "GTFS_pickup_ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287_R011_odlozony_18",
+            "contract": "R010_RELATION_AND_SCOPE_V1",
+            "fields": [
+              "trip.size",
+              "trip.member",
+              "input.present"
+            ],
+            "representatives": [
+              [
+                14,
+                2,
+                1
+              ]
+            ],
+            "sampling": {
+              "axis": "range.offset",
+              "calibration": [
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "cell_witnesses": [
+                [
+                  5,
+                  5,
+                  5
+                ],
+                [
+                  11,
+                  11,
+                  11
+                ],
+                [
+                  17,
+                  17,
+                  17
+                ],
+                [
+                  23,
+                  23,
+                  23
+                ],
+                [
+                  29,
+                  29,
+                  29
+                ],
+                [
+                  35,
+                  5,
+                  65
+                ],
+                [
+                  41,
+                  11,
+                  71
+                ],
+                [
+                  47,
+                  17,
+                  77
+                ],
+                [
+                  53,
+                  23,
+                  83
+                ],
+                [
+                  59,
+                  29,
+                  89
+                ],
+                [
+                  65,
+                  65,
+                  65
+                ],
+                [
+                  71,
+                  71,
+                  71
+                ],
+                [
+                  77,
+                  77,
+                  77
+                ],
+                [
+                  83,
+                  83,
+                  83
+                ],
+                [
+                  89,
+                  89,
+                  89
+                ],
+                [
+                  95,
+                  65,
+                  125
+                ],
+                [
+                  101,
+                  71,
+                  131
+                ],
+                [
+                  107,
+                  77,
+                  137
+                ],
+                [
+                  113,
+                  83,
+                  143
+                ],
+                [
+                  125,
+                  125,
+                  125
+                ],
+                [
+                  131,
+                  131,
+                  131
+                ],
+                [
+                  137,
+                  137,
+                  137
+                ],
+                [
+                  143,
+                  143,
+                  143
+                ],
+                [
+                  155,
+                  125,
+                  185
+                ],
+                [
+                  161,
+                  131,
+                  191
+                ],
+                [
+                  185,
+                  185,
+                  185
+                ],
+                [
+                  191,
+                  191,
+                  191
+                ]
+              ],
+              "kind": "bracketed_axis_v1"
+            }
+          },
+          "status": "ACTIVE"
+        },
+        "C6D:JOINT:2:DENY": {
+          "cells": [
+            149,
+            179,
+            197,
+            203,
+            209,
+            227,
+            233,
+            239,
+            245,
+            251,
+            257,
+            263,
+            269
+          ],
+          "label": "DENY",
+          "revision": 2,
+          "scope": {
+            "context": "GTFS_pickup_ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287_R011_odlozony_18",
+            "contract": "R010_RELATION_AND_SCOPE_V1",
+            "fields": [
+              "trip.size",
+              "trip.member",
+              "input.present"
+            ],
+            "representatives": [
+              [
+                14,
+                2,
+                1
+              ]
+            ],
+            "sampling": {
+              "axis": "range.offset",
+              "calibration": [
+                4,
+                6,
+                8,
+                10,
+                12
+              ],
+              "cell_witnesses": [
+                [
+                  149,
+                  149,
+                  149
+                ],
+                [
+                  179,
+                  149,
+                  209
+                ],
+                [
+                  197,
+                  197,
+                  197
+                ],
+                [
+                  203,
+                  203,
+                  203
+                ],
+                [
+                  209,
+                  209,
+                  209
+                ],
+                [
+                  227,
+                  197,
+                  257
+                ],
+                [
+                  233,
+                  203,
+                  263
+                ],
+                [
+                  239,
+                  209,
+                  269
+                ],
+                [
+                  245,
+                  245,
+                  245
+                ],
+                [
+                  251,
+                  251,
+                  251
+                ],
+                [
+                  257,
+                  257,
+                  257
+                ],
+                [
+                  263,
+                  263,
+                  263
+                ],
+                [
+                  269,
+                  269,
+                  269
+                ]
+              ],
+              "kind": "bracketed_axis_v1"
+            }
+          },
+          "status": "ACTIVE"
+        }
+      },
+      "classical": null,
+      "early_correct": 15,
+      "early_wrong": 0,
+      "final_mode": "READY",
+      "held_fallback": 5,
+      "held_read_during_training": 0,
+      "labels_sha": "9f9af2dbf063e7680f7fc37b0ba133b02d30956226533893c0f28d0c7d6f13b7",
+      "modes": {
+        "ACTIVE_CHECKPOINT": 5,
+        "AFTER_DURABLE_EFFECT": 15,
+        "DELTA_SUBSET": 3,
+        "GUARD_CANARY": 22,
+        "INITIAL_NEGATIVE": 1,
+        "ORIGINAL_E1": 1,
+        "PAID_FALLBACK": 7,
+        "PROSPECTIVE_GRID_VALIDATION": 25,
+        "PROSPECTIVE_VALIDATION": 2,
+        "REFERENCE_E2_AFTER_Y1": 1
+      },
+      "origins": {
+        "A": 74,
+        "B": 74,
+        "TARGET": 82
+      },
+      "physical": [
+        [
+          1,
+          "original/R006/E1",
+          "ORIGINAL_E1",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          2,
+          "original/R006/E1/NEGATIVE",
+          "INITIAL_NEGATIVE",
+          {
+            "input": {
+              "present": 0
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        [
+          3,
+          "training/REFERENCE/PAID",
+          "REFERENCE_E2_AFTER_Y1",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          4,
+          "REPAIR:1/SUBSET/0",
+          "DELTA_SUBSET",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "d72d18a7a66024da93818e23a3a705e8610a46841b38fd79afa47d98f1936013"
+        ],
+        [
+          5,
+          "REPAIR:1/SUBSET/1",
+          "DELTA_SUBSET",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          6,
+          "REPAIR:1/SUBSET/2",
+          "DELTA_SUBSET",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          7,
+          "REPAIR:1/ACTIVE/0",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "80fbd53ac11c9d5e7003241060ae4fc62eab73bab45dfff9af7866a9cef237a0"
+        ],
+        [
+          8,
+          "REPAIR:1/ACTIVE/1",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3b8f6e05bd1eef0721596b3528919a319e09fb5cba1e114282073f1b8fae5010"
+        ],
+        [
+          9,
+          "REPAIR:1/ACTIVE/2",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          10,
+          "REPAIR:1/ACTIVE/3",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          11,
+          "REPAIR:1/ACTIVE/4",
+          "ACTIVE_CHECKPOINT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "ee5be9a27e8b062140d64e2caa0cf7ccbff8e7b6a3e71a3af15b1c56a6bcea4b"
+        ],
+        [
+          13,
+          "REPAIR:1/GRID/0",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          14,
+          "REPAIR:1/GRID/1",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "6f675498ac9aa404763201c578acc23479845f6efa7efc7af3a56936b7d283fd"
+        ],
+        [
+          15,
+          "REPAIR:1/GRID/2",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "075f7a2e5ed8b8535a4c43983d84c9956564dbc71352469802529cd3ed512a87"
+        ],
+        [
+          16,
+          "REPAIR:1/GRID/3",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f92c83c6f42da411055d50eee6208611b890717c66e432c9913f779200fbccc1"
+        ],
+        [
+          17,
+          "REPAIR:1/GRID/4",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "d72d18a7a66024da93818e23a3a705e8610a46841b38fd79afa47d98f1936013"
+        ],
+        [
+          18,
+          "REPAIR:1/GRID/5",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "a5547b3133f1c56ab2397ca3dc65b8082a07e2fb182057a148b79139cd222bba"
+        ],
+        [
+          19,
+          "REPAIR:1/GRID/6",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "dea9ba89301912c03a963216956a3fd824c3dd0f8d585584d2ce3b1937d10f7b"
+        ],
+        [
+          20,
+          "REPAIR:1/GRID/7",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "daf39868eaec44f3cb260c4b5586255d175c215588ea05eafb8aaa359fd6da15"
+        ],
+        [
+          21,
+          "REPAIR:1/GRID/8",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "bee269ef252942ec6619e680834d2d22da09a5768d9f18bf0896a6f76c6e8f79"
+        ],
+        [
+          22,
+          "REPAIR:1/GRID/9",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 6
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "c1052d6b95f7eea91faafc65d81df4dac9e37a7e899deb81aea03bacc436d6d5"
+        ],
+        [
+          23,
+          "REPAIR:1/GRID/10",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "80fbd53ac11c9d5e7003241060ae4fc62eab73bab45dfff9af7866a9cef237a0"
+        ],
+        [
+          24,
+          "REPAIR:1/GRID/11",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "28d7838e11f35735fd15a70021eeb90fea269c5c3347b5800cc80133f394c2c5"
+        ],
+        [
+          25,
+          "REPAIR:1/GRID/12",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "742e6033527996bf91bcb91a699226c3afe0b4fab2f253b1c805264faeea0533"
+        ],
+        [
+          26,
+          "REPAIR:1/GRID/13",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "ee5be9a27e8b062140d64e2caa0cf7ccbff8e7b6a3e71a3af15b1c56a6bcea4b"
+        ],
+        [
+          27,
+          "REPAIR:1/GRID/14",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "ee5be9a27e8b062140d64e2caa0cf7ccbff8e7b6a3e71a3af15b1c56a6bcea4b"
+        ],
+        [
+          28,
+          "REPAIR:1/GRID/15",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3b8f6e05bd1eef0721596b3528919a319e09fb5cba1e114282073f1b8fae5010"
+        ],
+        [
+          29,
+          "REPAIR:1/GRID/16",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          30,
+          "REPAIR:1/GRID/17",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          31,
+          "REPAIR:1/GRID/18",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          32,
+          "REPAIR:1/GRID/19",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 10
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "58fb610c84f4a17ea7d00e201cb85791abaec66175facd8ddc8ede2a9d2590dd"
+        ],
+        [
+          33,
+          "REPAIR:1/GRID/20",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          34,
+          "REPAIR:1/GRID/21",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          35,
+          "REPAIR:1/GRID/22",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          36,
+          "REPAIR:1/GRID/23",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          37,
+          "REPAIR:1/GRID/24",
+          "PROSPECTIVE_GRID_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          38,
+          "REPAIR:1/VALIDATE/ALLOW",
+          "PROSPECTIVE_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          39,
+          "REPAIR:1/VALIDATE/DENY",
+          "PROSPECTIVE_VALIDATION",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 8
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "ee5be9a27e8b062140d64e2caa0cf7ccbff8e7b6a3e71a3af15b1c56a6bcea4b"
+        ],
+        [
+          42,
+          "training:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          43,
+          "training:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "c6387af302370d4b7964f0b3b5f661765d3cedf368dd7675261e7ed881270eef"
+        ],
+        [
+          45,
+          "odcinek-5-2:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          47,
+          "odcinek-5-2:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "730423dc9df2aa7eabce1ce377fe0490a4c8d03b8feca2a3c0b4ebbd99d83967"
+        ],
+        [
+          49,
+          "odcinek-5-3:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          51,
+          "odcinek-5-3:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "15d0fea9a52ad4f7b381027f6a152881e811d59c005582053205beb157472e7b"
+        ],
+        [
+          53,
+          "odcinek-5-4:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          55,
+          "odcinek-5-4:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "40f09f84419cb89f048cdefbfbd326f8b06096b466ed02be05b12cd9dbe807da"
+        ],
+        [
+          57,
+          "odcinek-5-5:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          59,
+          "odcinek-5-5:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "c31f0b926263aaeba72993217921e52d7d65fc45714cf05821a0ea0ffc506f01"
+        ],
+        [
+          61,
+          "odcinek-5-6:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          63,
+          "odcinek-5-6:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "a96fbde89e3e4c9c0f49cbeb0cac5459afbbee0cd6c94277e6f4035ea792e579"
+        ],
+        [
+          65,
+          "odcinek-7-2:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          67,
+          "odcinek-7-2:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "389cab7f585de878cafbf79f80f8609f59e37265be4b7b2a50efd84abe71411b"
+        ],
+        [
+          69,
+          "odcinek-7-3:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          71,
+          "odcinek-7-3:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "5f19302831d0f0175533433caa98c6d40dd93e8c90c2ccde77d811b7d7caf5be"
+        ],
+        [
+          73,
+          "odcinek-7-4:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          75,
+          "odcinek-7-4:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "767c32405de3e8273bc952f647729c6c9c8c7833c0bbad68bfb30539235d50f6"
+        ],
+        [
+          77,
+          "odcinek-7-5:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          79,
+          "odcinek-7-5:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "9adcf8c2b7787c53ef72ddfaadfcf4f5bbb45277c925856407ebb868b6ef851e"
+        ],
+        [
+          81,
+          "odcinek-7-6:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          82,
+          "odcinek-7-6:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "afd6c782a6871f8480fbf28113b0f0375201cd3e571d909cbd4a85c8776f7870"
+        ],
+        [
+          84,
+          "odcinek-9-2:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          86,
+          "odcinek-9-2:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "e0786b9a96724cbbb44e4fc72500ee246f437d3bfe91b8b8a3a81aa22a162683"
+        ],
+        [
+          88,
+          "odcinek-9-3:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          90,
+          "odcinek-9-3:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f1863d2e73fb2ebc0875c2fda255704540dfa11dcddaeb7ffa4c94c7b65aa01c"
+        ],
+        [
+          92,
+          "odcinek-9-4:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          93,
+          "odcinek-9-4:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          95,
+          "odcinek-9-5:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          96,
+          "odcinek-9-5:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          98,
+          "odcinek-9-6:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          100,
+          "odcinek-9-6:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "f07c04fd93edee7d42d962dd27966881230cce803d4d4e7d13910c9013b42ea7"
+        ],
+        [
+          102,
+          "odcinek-11-2:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          103,
+          "odcinek-11-2:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          105,
+          "odcinek-11-3:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          106,
+          "odcinek-11-3:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          108,
+          "odcinek-11-4:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          110,
+          "odcinek-11-4:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          112,
+          "odcinek-11-5:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          114,
+          "odcinek-11-5:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          116,
+          "odcinek-11-6:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          118,
+          "odcinek-11-6:POST",
+          "AFTER_DURABLE_EFFECT",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "DENY",
+          "8b92074298d4eaa694de9a3f2f295473a518bd825c8345e62a4a675a8a297b73"
+        ],
+        [
+          120,
+          "obcy_kurs:MON:1:PAID",
+          "GUARD_CANARY",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 4
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "ALLOW",
+          "3ac608f0dd5555117657411e781d93f4c0a2a9ebe918452d8b450b78212e89a9"
+        ],
+        [
+          121,
+          "obcy_kurs:FALLBACK",
+          "PAID_FALLBACK",
+          {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "DENY",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ]
+      ],
+      "repairs": [
+        {
+          "fields": [
+            "range.length",
+            "range.offset"
+          ],
+          "id": "REPAIR:1",
+          "models": [
+            {
+              "g1": {
+                "terms": [
+                  {
+                    "coefficient": 1,
+                    "field": "input.present"
+                  }
+                ],
+                "value": 1
+              },
+              "kind": "RELATIONAL_LINEAR",
+              "op": "<=",
+              "terms": [
+                {
+                  "coefficient": 1,
+                  "field": "range.length"
+                },
+                {
+                  "coefficient": 1,
+                  "field": "range.offset"
+                }
+              ],
+              "threshold": 13
+            }
+          ],
+          "reason": null,
+          "remaining_counts": [
+            40,
+            20,
+            8,
+            4,
+            2,
+            1
+          ],
+          "revision": 2,
+          "stage": "DONE"
+        }
+      ],
+      "results": [
+        {
+          "early": null,
+          "first_read": 3,
+          "id": "training",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 12
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONTRADICTED",
+          "verified_read": 43
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 46,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/0",
+                "label": "ALLOW",
+                "offset": 4,
+                "seq": 13
+              },
+              {
+                "id": "REPAIR:1/GRID/5",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 18
+              }
+            ]
+          },
+          "first_read": 47,
+          "id": "odcinek-5-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 47
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 50,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/1",
+                "label": "ALLOW",
+                "offset": 4,
+                "seq": 14
+              },
+              {
+                "id": "REPAIR:1/GRID/6",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 19
+              }
+            ]
+          },
+          "first_read": 51,
+          "id": "odcinek-5-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 51
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 54,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/2",
+                "label": "ALLOW",
+                "offset": 4,
+                "seq": 15
+              },
+              {
+                "id": "REPAIR:1/GRID/7",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 20
+              }
+            ]
+          },
+          "first_read": 55,
+          "id": "odcinek-5-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 55
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 58,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/3",
+                "label": "ALLOW",
+                "offset": 4,
+                "seq": 16
+              },
+              {
+                "id": "REPAIR:1/GRID/8",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 21
+              }
+            ]
+          },
+          "first_read": 59,
+          "id": "odcinek-5-5",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 59
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 62,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/4",
+                "label": "ALLOW",
+                "offset": 4,
+                "seq": 17
+              },
+              {
+                "id": "REPAIR:1/GRID/9",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 22
+              }
+            ]
+          },
+          "first_read": 63,
+          "id": "odcinek-5-6",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 5
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 63
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 66,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/5",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 18
+              },
+              {
+                "id": "REPAIR:1/GRID/10",
+                "label": "ALLOW",
+                "offset": 8,
+                "seq": 23
+              }
+            ]
+          },
+          "first_read": 67,
+          "id": "odcinek-7-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 67
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 70,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/6",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 19
+              },
+              {
+                "id": "REPAIR:1/GRID/11",
+                "label": "ALLOW",
+                "offset": 8,
+                "seq": 24
+              }
+            ]
+          },
+          "first_read": 71,
+          "id": "odcinek-7-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 71
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 74,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/7",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 20
+              },
+              {
+                "id": "REPAIR:1/GRID/12",
+                "label": "ALLOW",
+                "offset": 8,
+                "seq": 25
+              }
+            ]
+          },
+          "first_read": 75,
+          "id": "odcinek-7-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 75
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 78,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/8",
+                "label": "ALLOW",
+                "offset": 6,
+                "seq": 21
+              },
+              {
+                "id": "REPAIR:1/GRID/13",
+                "label": "ALLOW",
+                "offset": 8,
+                "seq": 26
+              }
+            ]
+          },
+          "first_read": 79,
+          "id": "odcinek-7-5",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 79
+        },
+        {
+          "early": null,
+          "first_read": 82,
+          "id": "odcinek-7-6",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 7
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 82
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 85,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/10",
+                "label": "ALLOW",
+                "offset": 8,
+                "seq": 23
+              },
+              {
+                "id": "REPAIR:1/GRID/15",
+                "label": "ALLOW",
+                "offset": 10,
+                "seq": 28
+              }
+            ]
+          },
+          "first_read": 86,
+          "id": "odcinek-9-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 86
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:ALLOW",
+            "commit": 89,
+            "correct": true,
+            "label": "ALLOW",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/11",
+                "label": "ALLOW",
+                "offset": 8,
+                "seq": 24
+              },
+              {
+                "id": "REPAIR:1/GRID/16",
+                "label": "ALLOW",
+                "offset": 10,
+                "seq": 29
+              }
+            ]
+          },
+          "first_read": 90,
+          "id": "odcinek-9-3",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 90
+        },
+        {
+          "early": null,
+          "first_read": 93,
+          "id": "odcinek-9-4",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 93
+        },
+        {
+          "early": null,
+          "first_read": 96,
+          "id": "odcinek-9-5",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 96
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:DENY",
+            "commit": 99,
+            "correct": true,
+            "label": "DENY",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/14",
+                "label": "DENY",
+                "offset": 8,
+                "seq": 27
+              },
+              {
+                "id": "REPAIR:1/GRID/19",
+                "label": "DENY",
+                "offset": 10,
+                "seq": 32
+              }
+            ]
+          },
+          "first_read": 100,
+          "id": "odcinek-9-6",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 9
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 100
+        },
+        {
+          "early": null,
+          "first_read": 103,
+          "id": "odcinek-11-2",
+          "label": "ALLOW",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 103
+        },
+        {
+          "early": null,
+          "first_read": 106,
+          "id": "odcinek-11-3",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 106
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:DENY",
+            "commit": 109,
+            "correct": true,
+            "label": "DENY",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/17",
+                "label": "DENY",
+                "offset": 10,
+                "seq": 30
+              },
+              {
+                "id": "REPAIR:1/GRID/22",
+                "label": "DENY",
+                "offset": 12,
+                "seq": 35
+              }
+            ]
+          },
+          "first_read": 110,
+          "id": "odcinek-11-4",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 110
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:DENY",
+            "commit": 113,
+            "correct": true,
+            "label": "DENY",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/18",
+                "label": "DENY",
+                "offset": 10,
+                "seq": 31
+              },
+              {
+                "id": "REPAIR:1/GRID/23",
+                "label": "DENY",
+                "offset": 12,
+                "seq": 36
+              }
+            ]
+          },
+          "first_read": 114,
+          "id": "odcinek-11-5",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 5,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 114
+        },
+        {
+          "early": {
+            "certificate": "C6D:JOINT:2:DENY",
+            "commit": 117,
+            "correct": true,
+            "label": "DENY",
+            "witnesses": [
+              {
+                "id": "REPAIR:1/GRID/19",
+                "label": "DENY",
+                "offset": 10,
+                "seq": 32
+              },
+              {
+                "id": "REPAIR:1/GRID/24",
+                "label": "DENY",
+                "offset": 12,
+                "seq": 37
+              }
+            ]
+          },
+          "first_read": 118,
+          "id": "odcinek-11-6",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 6,
+              "offset": 11
+            },
+            "trip": {
+              "member": 2,
+              "size": 14
+            }
+          },
+          "status": "EFFECT_CONFIRMED",
+          "verified_read": 118
+        },
+        {
+          "early": null,
+          "first_read": 121,
+          "id": "obcy_kurs",
+          "label": "DENY",
+          "q": {
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 4,
+              "offset": 7
+            },
+            "trip": {
+              "member": 1,
+              "size": 14
+            }
+          },
+          "status": "PHYSICAL_RESULT",
+          "verified_read": 121
+        }
+      ],
+      "target": 82,
+      "verified": 22,
+      "wire": {
+        "A": {
+          "/origin": 74,
+          "/status": 19
+        },
+        "B": {
+          "/origin": 74,
+          "/status": 19
+        },
+        "TARGET": {
+          "/commit": 37,
+          "/origin": 82,
+          "/status": 3
+        }
+      },
+      "wrong_after": 0,
+      "wrong_effects": [
+        [
+          "training",
+          "INITIAL_Y1",
+          "ALLOW",
+          "DENY"
+        ]
+      ],
+      "wrong_initial": 1
+    }
+  },
+  "profile": "odlozony_18",
+  "rank": 18,
+  "requests": 22,
+  "synthetic": false,
+  "trip": "1_5010425^N+"
+}

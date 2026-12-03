@@ -1,0 +1,3755 @@
+{
+  "arms": [
+    "P1",
+    "P1_RESTRICTED",
+    "FULL",
+    "EXACT"
+  ],
+  "external_private_benchmark": false,
+  "freeze_sha256": "c4accd722e26939a6ebfb9398804e2a5eaa2d2b3ba051723496389c1832b48b4",
+  "generator_sha256": "4f7697bde20924e601656360139c58a736aab78b5d8fd4392265733898d55c45",
+  "protocol": "C72_PREDECLARED_FROZEN_ENGINE_COMPARISON",
+  "screened_worlds": 0,
+  "seed": "971b3af48226045e1e8bb85b116a5859c35976b15a67eab8",
+  "worlds": [
+    {
+      "auxiliary_field": "stream0.token",
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "batch0": {
+            "clock": 1
+          },
+          "node192": {
+            "sensor339": {
+              "reading": 11
+            }
+          },
+          "node386": {
+            "sensor188": {
+              "reading": 13
+            }
+          },
+          "route0": {
+            "clock": -12
+          },
+          "stream0": {
+            "token": 1
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -4,
+          -3,
+          -2,
+          -1,
+          1,
+          2,
+          3,
+          4
+        ],
+        "linear_search_budget": 20000000,
+        "max_adaptive_queries": 64,
+        "max_linear_terms": 4,
+        "max_subset_budget": 15,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "context": "STATIC_0",
+          "fields": [
+            {
+              "multiplier": 7,
+              "offset": 6,
+              "path": "node192.sensor339.reading",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                11,
+                13,
+                15
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": -7,
+              "path": "node386.sensor188.reading",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                13,
+                15,
+                17
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": -1,
+              "path": "stream0.token",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": 4,
+              "path": "batch0.clock",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 5,
+              "offset": -3,
+              "path": "route0.clock",
+              "representative_fixed": true,
+              "role": "B",
+              "values": [
+                -12,
+                -8
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 4,
+                "field": "batch0.clock"
+              },
+              {
+                "coefficient": -1,
+                "field": "route0.clock"
+              }
+            ],
+            "value": 16
+          },
+          "point_budget": 10000,
+          "schema_id": "C72_0_971b3af482"
+        },
+        "seed_negative": {
+          "batch0": {
+            "clock": 1
+          },
+          "node192": {
+            "sensor339": {
+              "reading": 11
+            }
+          },
+          "node386": {
+            "sensor188": {
+              "reading": 13
+            }
+          },
+          "route0": {
+            "clock": -8
+          },
+          "stream0": {
+            "token": 1
+          }
+        },
+        "source_id": "C72/world0/E1"
+      },
+      "id": "WORLD_0",
+      "kind": "LINEAR_2",
+      "private_policy": {
+        "exclude": [],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 4,
+              "field": "batch0.clock"
+            },
+            {
+              "coefficient": -1,
+              "field": "route0.clock"
+            }
+          ],
+          "value": 16
+        },
+        "terms": [
+          {
+            "coefficient": -3,
+            "field": "node192.sensor339.reading"
+          },
+          {
+            "coefficient": -3,
+            "field": "node386.sensor188.reading"
+          }
+        ],
+        "threshold": -84
+      },
+      "requests": [
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 11
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 13
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/0"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 1
+            }
+          },
+          "id": "request/1"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 13
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 15
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 1
+            }
+          },
+          "id": "request/2"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 11
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 3
+            }
+          },
+          "id": "request/3"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 11
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 13
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 2
+            }
+          },
+          "id": "request/4"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 3
+            }
+          },
+          "id": "request/5"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 15
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/6"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 13
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 15
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 3
+            }
+          },
+          "id": "request/7"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 11
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 15
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/8"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/9"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 13
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 1
+            }
+          },
+          "id": "request/10"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 13
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/11"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 15
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 2
+            }
+          },
+          "id": "request/12"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 13
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 15
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/13"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 13
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/14"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 13
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 3
+            }
+          },
+          "id": "request/15"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 13
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 2
+            }
+          },
+          "id": "request/16"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 11
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 13
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 3
+            }
+          },
+          "id": "request/17"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 13
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/18"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 11
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 3
+            }
+          },
+          "id": "request/19"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 11
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 13
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 2
+            }
+          },
+          "id": "request/20"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 15
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 2
+            }
+          },
+          "id": "request/21"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 11
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 15
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 0
+            }
+          },
+          "id": "request/22"
+        },
+        {
+          "coord": {
+            "batch0": {
+              "clock": 1
+            },
+            "node192": {
+              "sensor339": {
+                "reading": 15
+              }
+            },
+            "node386": {
+              "sensor188": {
+                "reading": 17
+              }
+            },
+            "route0": {
+              "clock": -12
+            },
+            "stream0": {
+              "token": 3
+            }
+          },
+          "id": "request/23"
+        }
+      ]
+    },
+    {
+      "auxiliary_field": "stream1.token",
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "batch1": {
+            "clock": 5
+          },
+          "node216": {
+            "sensor209": {
+              "reading": -7
+            }
+          },
+          "node421": {
+            "sensor495": {
+              "reading": 1
+            }
+          },
+          "node650": {
+            "sensor873": {
+              "reading": -9
+            }
+          },
+          "route1": {
+            "clock": 29
+          },
+          "stream1": {
+            "token": 1
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -4,
+          -3,
+          -2,
+          -1,
+          1,
+          2,
+          3,
+          4
+        ],
+        "linear_search_budget": 20000000,
+        "max_adaptive_queries": 64,
+        "max_linear_terms": 4,
+        "max_subset_budget": 15,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "context": "STATIC_1",
+          "fields": [
+            {
+              "multiplier": 7,
+              "offset": 3,
+              "path": "node421.sensor495.reading",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                1,
+                4,
+                7
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -4,
+              "path": "node650.sensor873.reading",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                -15,
+                -12,
+                -9
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": 8,
+              "path": "node216.sensor209.reading",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                -7,
+                -4,
+                -1
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": -1,
+              "path": "stream1.token",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": 4,
+              "path": "batch1.clock",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                5,
+                6
+              ]
+            },
+            {
+              "multiplier": 5,
+              "offset": -3,
+              "path": "route1.clock",
+              "representative_fixed": true,
+              "role": "B",
+              "values": [
+                29,
+                33
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 4,
+                "field": "batch1.clock"
+              },
+              {
+                "coefficient": -1,
+                "field": "route1.clock"
+              }
+            ],
+            "value": -9
+          },
+          "point_budget": 10000,
+          "schema_id": "C72_1_971b3af482"
+        },
+        "seed_negative": {
+          "batch1": {
+            "clock": 5
+          },
+          "node216": {
+            "sensor209": {
+              "reading": -7
+            }
+          },
+          "node421": {
+            "sensor495": {
+              "reading": 1
+            }
+          },
+          "node650": {
+            "sensor873": {
+              "reading": -9
+            }
+          },
+          "route1": {
+            "clock": 33
+          },
+          "stream1": {
+            "token": 1
+          }
+        },
+        "source_id": "C72/world1/E1"
+      },
+      "id": "WORLD_1",
+      "kind": "LINEAR_3",
+      "private_policy": {
+        "exclude": [],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 4,
+              "field": "batch1.clock"
+            },
+            {
+              "coefficient": -1,
+              "field": "route1.clock"
+            }
+          ],
+          "value": -9
+        },
+        "terms": [
+          {
+            "coefficient": -2,
+            "field": "node421.sensor495.reading"
+          },
+          {
+            "coefficient": 2,
+            "field": "node650.sensor873.reading"
+          },
+          {
+            "coefficient": -1,
+            "field": "node216.sensor209.reading"
+          }
+        ],
+        "threshold": -28
+      },
+      "requests": [
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -7
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 1
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 0
+            }
+          },
+          "id": "request/0"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -1
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -15
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 1
+            }
+          },
+          "id": "request/1"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -7
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -12
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 3
+            }
+          },
+          "id": "request/2"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 0
+            }
+          },
+          "id": "request/3"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/4"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 1
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -12
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 1
+            }
+          },
+          "id": "request/5"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -7
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 4
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -15
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 0
+            }
+          },
+          "id": "request/6"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -1
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 4
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 0
+            }
+          },
+          "id": "request/7"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -1
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 1
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 0
+            }
+          },
+          "id": "request/8"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -7
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 4
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -15
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 1
+            }
+          },
+          "id": "request/9"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -7
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 1
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -12
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 3
+            }
+          },
+          "id": "request/10"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -7
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/11"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 4
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 1
+            }
+          },
+          "id": "request/12"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 4
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -15
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 1
+            }
+          },
+          "id": "request/13"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -12
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/14"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -7
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -15
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/15"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -1
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/16"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -1
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 0
+            }
+          },
+          "id": "request/17"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -12
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/18"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -7
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -15
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/19"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -1
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/20"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 0
+            }
+          },
+          "id": "request/21"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 4
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 1
+            }
+          },
+          "id": "request/22"
+        },
+        {
+          "coord": {
+            "batch1": {
+              "clock": 5
+            },
+            "node216": {
+              "sensor209": {
+                "reading": -4
+              }
+            },
+            "node421": {
+              "sensor495": {
+                "reading": 7
+              }
+            },
+            "node650": {
+              "sensor873": {
+                "reading": -9
+              }
+            },
+            "route1": {
+              "clock": 29
+            },
+            "stream1": {
+              "token": 2
+            }
+          },
+          "id": "request/23"
+        }
+      ]
+    },
+    {
+      "auxiliary_field": "stream2.token",
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "batch2": {
+            "clock": 5
+          },
+          "node117": {
+            "sensor464": {
+              "reading": 8
+            }
+          },
+          "node379": {
+            "sensor612": {
+              "reading": 13
+            }
+          },
+          "node395": {
+            "sensor604": {
+              "reading": -9
+            }
+          },
+          "node511": {
+            "sensor542": {
+              "reading": 0
+            }
+          },
+          "route2": {
+            "clock": -3
+          },
+          "stream2": {
+            "token": 1
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -4,
+          -3,
+          -2,
+          -1,
+          1,
+          2,
+          3,
+          4
+        ],
+        "linear_search_budget": 20000000,
+        "max_adaptive_queries": 64,
+        "max_linear_terms": 4,
+        "max_subset_budget": 15,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "context": "STATIC_2",
+          "fields": [
+            {
+              "multiplier": 3,
+              "offset": -3,
+              "path": "node379.sensor612.reading",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                11,
+                12,
+                13
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 9,
+              "path": "node395.sensor604.reading",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                -11,
+                -10,
+                -9
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "node511.sensor542.reading",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                -2,
+                -1,
+                0
+              ]
+            },
+            {
+              "multiplier": 7,
+              "offset": -1,
+              "path": "node117.sensor464.reading",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": -1,
+              "path": "stream2.token",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": 4,
+              "path": "batch2.clock",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                5,
+                6
+              ]
+            },
+            {
+              "multiplier": 5,
+              "offset": -3,
+              "path": "route2.clock",
+              "representative_fixed": true,
+              "role": "B",
+              "values": [
+                -3,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 4,
+                "field": "batch2.clock"
+              },
+              {
+                "coefficient": -1,
+                "field": "route2.clock"
+              }
+            ],
+            "value": 23
+          },
+          "point_budget": 10000,
+          "schema_id": "C72_2_971b3af482"
+        },
+        "seed_negative": {
+          "batch2": {
+            "clock": 5
+          },
+          "node117": {
+            "sensor464": {
+              "reading": 8
+            }
+          },
+          "node379": {
+            "sensor612": {
+              "reading": 13
+            }
+          },
+          "node395": {
+            "sensor604": {
+              "reading": -9
+            }
+          },
+          "node511": {
+            "sensor542": {
+              "reading": 0
+            }
+          },
+          "route2": {
+            "clock": 1
+          },
+          "stream2": {
+            "token": 1
+          }
+        },
+        "source_id": "C72/world2/E1"
+      },
+      "id": "WORLD_2",
+      "kind": "LINEAR_4",
+      "private_policy": {
+        "exclude": [],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 4,
+              "field": "batch2.clock"
+            },
+            {
+              "coefficient": -1,
+              "field": "route2.clock"
+            }
+          ],
+          "value": 23
+        },
+        "terms": [
+          {
+            "coefficient": 2,
+            "field": "node379.sensor612.reading"
+          },
+          {
+            "coefficient": 1,
+            "field": "node395.sensor604.reading"
+          },
+          {
+            "coefficient": 3,
+            "field": "node511.sensor542.reading"
+          },
+          {
+            "coefficient": 3,
+            "field": "node117.sensor464.reading"
+          }
+        ],
+        "threshold": 32
+      },
+      "requests": [
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 13
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": 0
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 0
+            }
+          },
+          "id": "request/0"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 6
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 11
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -11
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/1"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 7
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 2
+            }
+          },
+          "id": "request/2"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 6
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 11
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -10
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": 0
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 3
+            }
+          },
+          "id": "request/3"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 7
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -1
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/4"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": 0
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 0
+            }
+          },
+          "id": "request/5"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 6
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -10
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": 0
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/6"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 13
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -10
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 3
+            }
+          },
+          "id": "request/7"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 7
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 11
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -11
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -1
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 2
+            }
+          },
+          "id": "request/8"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 6
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 11
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -11
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 3
+            }
+          },
+          "id": "request/9"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 13
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -11
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/10"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 7
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/11"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 13
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -10
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -1
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/12"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -11
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 3
+            }
+          },
+          "id": "request/13"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -11
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/14"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 7
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 13
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -10
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -1
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 2
+            }
+          },
+          "id": "request/15"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/16"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 13
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 2
+            }
+          },
+          "id": "request/17"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 6
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 11
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -10
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": 0
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 3
+            }
+          },
+          "id": "request/18"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -11
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/19"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 13
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -2
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 2
+            }
+          },
+          "id": "request/20"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 7
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 11
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -11
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -1
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 2
+            }
+          },
+          "id": "request/21"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 12
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -9
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": 0
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 0
+            }
+          },
+          "id": "request/22"
+        },
+        {
+          "coord": {
+            "batch2": {
+              "clock": 5
+            },
+            "node117": {
+              "sensor464": {
+                "reading": 8
+              }
+            },
+            "node379": {
+              "sensor612": {
+                "reading": 13
+              }
+            },
+            "node395": {
+              "sensor604": {
+                "reading": -10
+              }
+            },
+            "node511": {
+              "sensor542": {
+                "reading": -1
+              }
+            },
+            "route2": {
+              "clock": -3
+            },
+            "stream2": {
+              "token": 1
+            }
+          },
+          "id": "request/23"
+        }
+      ]
+    },
+    {
+      "auxiliary_field": "stream3.token",
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "batch3": {
+            "clock": 8
+          },
+          "node523": {
+            "sensor223": {
+              "reading": -13
+            }
+          },
+          "node531": {
+            "sensor347": {
+              "reading": 10
+            }
+          },
+          "node550": {
+            "sensor903": {
+              "reading": -3
+            }
+          },
+          "node879": {
+            "sensor736": {
+              "reading": 15
+            }
+          },
+          "route3": {
+            "clock": 17
+          },
+          "stream3": {
+            "token": 1
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -4,
+          -3,
+          -2,
+          -1,
+          1,
+          2,
+          3,
+          4
+        ],
+        "linear_search_budget": 20000000,
+        "max_adaptive_queries": 64,
+        "max_linear_terms": 4,
+        "max_subset_budget": 15,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "context": "STATIC_3",
+          "fields": [
+            {
+              "multiplier": 7,
+              "offset": -2,
+              "path": "node523.sensor223.reading",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                -15,
+                -14,
+                -13
+              ]
+            },
+            {
+              "multiplier": 7,
+              "offset": -5,
+              "path": "node531.sensor347.reading",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                10,
+                11,
+                12
+              ]
+            },
+            {
+              "multiplier": 5,
+              "offset": -9,
+              "path": "node550.sensor903.reading",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                -3,
+                -2,
+                -1
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": -1,
+              "path": "node879.sensor736.reading",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                15,
+                16,
+                17
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": -1,
+              "path": "stream3.token",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": 4,
+              "path": "batch3.clock",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                8,
+                9
+              ]
+            },
+            {
+              "multiplier": 5,
+              "offset": -3,
+              "path": "route3.clock",
+              "representative_fixed": true,
+              "role": "B",
+              "values": [
+                17,
+                21
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 4,
+                "field": "batch3.clock"
+              },
+              {
+                "coefficient": -1,
+                "field": "route3.clock"
+              }
+            ],
+            "value": 15
+          },
+          "point_budget": 10000,
+          "schema_id": "C72_3_971b3af482"
+        },
+        "seed_negative": {
+          "batch3": {
+            "clock": 8
+          },
+          "node523": {
+            "sensor223": {
+              "reading": -13
+            }
+          },
+          "node531": {
+            "sensor347": {
+              "reading": 10
+            }
+          },
+          "node550": {
+            "sensor903": {
+              "reading": -3
+            }
+          },
+          "node879": {
+            "sensor736": {
+              "reading": 15
+            }
+          },
+          "route3": {
+            "clock": 21
+          },
+          "stream3": {
+            "token": 1
+          }
+        },
+        "source_id": "C72/world3/E1"
+      },
+      "id": "WORLD_3",
+      "kind": "UNSEEN_AUXILIARY_CONDITION",
+      "private_policy": {
+        "exclude": [
+          {
+            "field": "stream3.token",
+            "value": 3
+          }
+        ],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 4,
+              "field": "batch3.clock"
+            },
+            {
+              "coefficient": -1,
+              "field": "route3.clock"
+            }
+          ],
+          "value": 15
+        },
+        "terms": [
+          {
+            "coefficient": 3,
+            "field": "node523.sensor223.reading"
+          },
+          {
+            "coefficient": -3,
+            "field": "node531.sensor347.reading"
+          },
+          {
+            "coefficient": -3,
+            "field": "node550.sensor903.reading"
+          },
+          {
+            "coefficient": -1,
+            "field": "node879.sensor736.reading"
+          }
+        ],
+        "threshold": -85
+      },
+      "requests": [
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -13
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 10
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 0
+            }
+          },
+          "id": "request/0"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 12
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -1
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 17
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/1"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -14
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 12
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/2"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 0
+            }
+          },
+          "id": "request/3"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -14
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 2
+            }
+          },
+          "id": "request/4"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -14
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -1
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 17
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 2
+            }
+          },
+          "id": "request/5"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 16
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/6"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -13
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -1
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 3
+            }
+          },
+          "id": "request/7"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -13
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 10
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -1
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 17
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/8"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 10
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 0
+            }
+          },
+          "id": "request/9"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -13
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 12
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -2
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 16
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 3
+            }
+          },
+          "id": "request/10"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -14
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -2
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 17
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/11"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -13
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -2
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/12"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 10
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -1
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 17
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 0
+            }
+          },
+          "id": "request/13"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -13
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -2
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 16
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/14"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -2
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 17
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/15"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -14
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 10
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 16
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 0
+            }
+          },
+          "id": "request/16"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 10
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 3
+            }
+          },
+          "id": "request/17"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -14
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 10
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 16
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 0
+            }
+          },
+          "id": "request/18"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -13
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 12
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -2
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 16
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 3
+            }
+          },
+          "id": "request/19"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -13
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -2
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 16
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/20"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 0
+            }
+          },
+          "id": "request/21"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 11
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 16
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 1
+            }
+          },
+          "id": "request/22"
+        },
+        {
+          "coord": {
+            "batch3": {
+              "clock": 8
+            },
+            "node523": {
+              "sensor223": {
+                "reading": -15
+              }
+            },
+            "node531": {
+              "sensor347": {
+                "reading": 10
+              }
+            },
+            "node550": {
+              "sensor903": {
+                "reading": -3
+              }
+            },
+            "node879": {
+              "sensor736": {
+                "reading": 15
+              }
+            },
+            "route3": {
+              "clock": 17
+            },
+            "stream3": {
+              "token": 0
+            }
+          },
+          "id": "request/23"
+        }
+      ]
+    }
+  ]
+}

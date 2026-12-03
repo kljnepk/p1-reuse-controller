@@ -1,0 +1,24 @@
+{
+  "acceptance": "ALL_60_COMPLETE_FINAL_LABELS_CORRECT_PAIRED_NON_GRID_BEHAVIOR_IDENTICAL_PHYSICAL_ACCOUNTING_EXACT",
+  "client_timeout_seconds": 180,
+  "cost_scope": "ALL_INITIALIZATION_DIAGNOSIS_VALIDATION_GUARD_POSTCHECK_FALLBACK",
+  "engine_modifications": 0,
+  "favorable_cost_result_required": false,
+  "generator": "GENERATE_C72.py",
+  "new_fault_injection": false,
+  "order": "C73_C74_PAIR_ALTERNATES_BY_SEED_PLUS_WORLD_THEN_RESTRICTED_FULL_EXACT",
+  "protocol": "C75_PAIRED_FROZEN_FRESH_INPUTS_R001",
+  "purpose": "REPLICATE_C74_COST_REDUCTION_ON_UNUSED_INPUTS_BEFORE_REAL_WORKLOAD",
+  "requests_per_world": 24,
+  "scope": "NEW_INPUTS_SAME_SYNTHETIC_GENERATOR_NOT_EXTERNAL_PRIVATE_BENCHMARK",
+  "seed_count": 3,
+  "selection": "FIRST_THREE_RANDOM_192_BIT_SEEDS_NO_SCREENING_NO_TUNING",
+  "variants": [
+    "C73_P1",
+    "C74_P1",
+    "C74_P1_RESTRICTED",
+    "FULL",
+    "EXACT"
+  ],
+  "worlds_per_seed": 4
+}

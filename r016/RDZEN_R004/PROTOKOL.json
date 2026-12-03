@@ -1,0 +1,1314 @@
+{
+  "checkpoint_control": "Replay the same 15 physically observed delta-subset trials also by full recomputation, with identical target inputs. Count A/B origins, TARGET origins and all HTTP calls after identical setup.",
+  "matched_monitors": "Separately replay and charge the same real canary observations to ddmin as both scoped P1 versions, in addition to its 40 result checks/fallbacks. No simulated service commits attributed to ddmin.",
+  "measurements": "All TARGET executions counted including original, diagnosis, monitors, fallback, verification and further repairs. A/B and wire counts separate.",
+  "order": "Freeze all inputs and policies before training; freeze first family, both child conditions and predictions before 40 follow-ups. No labels from controls fed back.",
+  "output": "Parser accepted or rejected the arguments. The parsed number is also physically checked on acceptance.",
+  "primary": "Rectangle R003 vs complete joint consensus with identical range and observations, then direct and ddmin with the same range.",
+  "profiles": {
+    "rectangle": {
+      "candidate_budget": 2048,
+      "e1": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 0
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      },
+      "hypothesis_mode": "ACTIVE",
+      "linear_coefficients": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "linear_search_budget": 20000000,
+      "max_adaptive_queries": 64,
+      "max_linear_terms": 4,
+      "max_subset_budget": 15,
+      "profile": "SCHEMA_LIFECYCLE_C71",
+      "schema": {
+        "context": "3fbce30708cc5477d0a52544b4205e6ea8581a5097ce008cb4c21a08570d8373",
+        "fields": [
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "cli.alias",
+            "representative_fixed": false,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": -1,
+            "path": "cli.separate",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": -1,
+            "path": "number.exponent",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "number.negative",
+            "representative_fixed": false,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "certificate_requires_validated_value": true,
+            "multiplier": 3,
+            "offset": -1,
+            "path": "number.spelling",
+            "representative_fixed": true,
+            "role": "B",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "data.sample",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "input.present",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          }
+        ],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 1,
+              "field": "input.present"
+            }
+          ],
+          "value": 1
+        },
+        "point_budget": 288,
+        "schema_id": "ARGPARSE_FORMAT_R004"
+      },
+      "seed_negative": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 0
+        },
+        "input": {
+          "present": 0
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      },
+      "source_id": "original/R004/E1"
+    },
+    "relation": {
+      "candidate_budget": 2048,
+      "e1": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 0
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      },
+      "hypothesis_mode": "ACTIVE",
+      "linear_coefficients": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "linear_search_budget": 20000000,
+      "max_adaptive_queries": 64,
+      "max_linear_terms": 4,
+      "max_subset_budget": 15,
+      "profile": "SCHEMA_LIFECYCLE_C71",
+      "schema": {
+        "certificate_region": "unanimous_cells_v1",
+        "context": "3fbce30708cc5477d0a52544b4205e6ea8581a5097ce008cb4c21a08570d8373",
+        "fields": [
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "cli.alias",
+            "representative_fixed": false,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": -1,
+            "path": "cli.separate",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": -1,
+            "path": "number.exponent",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "number.negative",
+            "representative_fixed": false,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "certificate_requires_validated_value": true,
+            "multiplier": 3,
+            "offset": -1,
+            "path": "number.spelling",
+            "representative_fixed": true,
+            "role": "B",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "data.sample",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "input.present",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          }
+        ],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 1,
+              "field": "input.present"
+            }
+          ],
+          "value": 1
+        },
+        "point_budget": 288,
+        "schema_id": "ARGPARSE_FORMAT_R004"
+      },
+      "seed_negative": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 0
+        },
+        "input": {
+          "present": 0
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      },
+      "source_id": "original/R004/E1"
+    },
+    "relation_unrestricted": {
+      "candidate_budget": 2048,
+      "e1": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 0
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      },
+      "hypothesis_mode": "ACTIVE",
+      "linear_coefficients": [
+        -2,
+        -1,
+        1,
+        2
+      ],
+      "linear_search_budget": 20000000,
+      "max_adaptive_queries": 64,
+      "max_linear_terms": 4,
+      "max_subset_budget": 15,
+      "profile": "SCHEMA_LIFECYCLE_C71",
+      "schema": {
+        "certificate_region": "unanimous_cells_v1",
+        "context": "3fbce30708cc5477d0a52544b4205e6ea8581a5097ce008cb4c21a08570d8373",
+        "fields": [
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "cli.alias",
+            "representative_fixed": false,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": -1,
+            "path": "cli.separate",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": -1,
+            "path": "number.exponent",
+            "representative_fixed": false,
+            "role": "B",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "number.negative",
+            "representative_fixed": false,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          },
+          {
+            "multiplier": 3,
+            "offset": -1,
+            "path": "number.spelling",
+            "representative_fixed": true,
+            "role": "B",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "data.sample",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "multiplier": 2,
+            "offset": 1,
+            "path": "input.present",
+            "representative_fixed": true,
+            "role": "A",
+            "values": [
+              0,
+              1
+            ]
+          }
+        ],
+        "g1": {
+          "terms": [
+            {
+              "coefficient": 1,
+              "field": "input.present"
+            }
+          ],
+          "value": 1
+        },
+        "point_budget": 288,
+        "schema_id": "ARGPARSE_FORMAT_R004"
+      },
+      "seed_negative": {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 0
+        },
+        "input": {
+          "present": 0
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      },
+      "source_id": "original/R004/E1"
+    }
+  },
+  "requests": [
+    [
+      "training",
+      "initial",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 0
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-0000",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-0001",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-0010",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-0011",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-0100",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-0101",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-0110",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-0111",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-1000",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-1001",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-1010",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-1011",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-1100",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-1101",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-1110",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-1-1111",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-0000",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-0001",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-0010",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-0011",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 0
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-0100",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-0101",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-0110",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-0111",
+      "decimal",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-1000",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-1001",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-1010",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-1011",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 0
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-1100",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-1101",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-1110",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 0,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "decimal-2-1111",
+      "decimal",
+      {
+        "cli": {
+          "alias": 1,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 1,
+          "negative": 1,
+          "spelling": 0
+        }
+      }
+    ],
+    [
+      "stress-1-1-0",
+      "other_spelling",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 1
+        }
+      }
+    ],
+    [
+      "stress-1-1-1",
+      "other_spelling",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 1
+        }
+      }
+    ],
+    [
+      "stress-1-2-0",
+      "other_spelling",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 2
+        }
+      }
+    ],
+    [
+      "stress-1-2-1",
+      "other_spelling",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 1
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 2
+        }
+      }
+    ],
+    [
+      "stress-2-1-0",
+      "other_spelling",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 1
+        }
+      }
+    ],
+    [
+      "stress-2-1-1",
+      "other_spelling",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 1
+        }
+      }
+    ],
+    [
+      "stress-2-2-0",
+      "other_spelling",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 0,
+          "spelling": 2
+        }
+      }
+    ],
+    [
+      "stress-2-2-1",
+      "other_spelling",
+      {
+        "cli": {
+          "alias": 0,
+          "separate": 1
+        },
+        "data": {
+          "sample": 2
+        },
+        "input": {
+          "present": 1
+        },
+        "number": {
+          "exponent": 0,
+          "negative": 1,
+          "spelling": 2
+        }
+      }
+    ]
+  ],
+  "scope": "Two numeric magnitudes new to this study, multiple combinations per magnitude. Same pinned CPython program as the earlier study. Public spelling category is experimental input.",
+  "stress": "Same relation with the spelling restriction disabled. Eight requests change the spelling after repair. Configured deliberate stress, no independent population claim."
+}

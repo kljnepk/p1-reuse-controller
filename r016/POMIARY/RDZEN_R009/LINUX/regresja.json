@@ -1,0 +1,39 @@
+{
+  "earlier_exact": [
+    "active",
+    "older_version",
+    "no_version",
+    "late_context",
+    "no_context",
+    "fresh_b_changed",
+    "already_read"
+  ],
+  "original_R004": {
+    "current_target_calls": 118,
+    "ddmin_with_same_monitors": 92,
+    "normalized_sha256": "be5b263c770606feefb8e91150aba06af5e41827904446353ee33e8ab12a4ab5",
+    "profiles": 3,
+    "verified_per_profile": 41
+  },
+  "third_file": {
+    "clarification_kill": 1,
+    "previous_wrong": [
+      "training",
+      "short-copy"
+    ],
+    "short": {
+      "bytes_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "file": "sample-2-2.bin",
+      "offset": 0,
+      "outcome": "short",
+      "requested": 2,
+      "returned": 1
+    },
+    "stage": "READY",
+    "target": 94,
+    "verified": 8,
+    "wrong": [
+      "training"
+    ]
+  }
+}

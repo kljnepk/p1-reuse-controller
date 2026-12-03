@@ -1,0 +1,500 @@
+{
+  "early_full_result": {
+    "different_full_result": 52,
+    "same_full_result": 12
+  },
+  "groups": {
+    "inna_pisownia": {
+      "class_scope": {
+        "abstain": 32,
+        "correct": 0,
+        "error": 0,
+        "n": 32
+      },
+      "ddmin": {
+        "abstain": 32,
+        "correct": 0,
+        "error": 0,
+        "n": 32
+      },
+      "ddmin_unscoped": {
+        "abstain": 0,
+        "correct": 28,
+        "error": 4,
+        "n": 32
+      },
+      "early": {
+        "abstain": 32,
+        "correct": 0,
+        "error": 0,
+        "n": 32
+      },
+      "family": {
+        "abstain": 0,
+        "correct": 28,
+        "error": 4,
+        "n": 32
+      },
+      "tree": {
+        "abstain": 32,
+        "correct": 0,
+        "error": 0,
+        "n": 32
+      },
+      "tree_unscoped": {
+        "abstain": 0,
+        "correct": 28,
+        "error": 4,
+        "n": 32
+      }
+    },
+    "w_zakresie": {
+      "class_scope": {
+        "abstain": 0,
+        "correct": 64,
+        "error": 0,
+        "n": 64
+      },
+      "ddmin": {
+        "abstain": 0,
+        "correct": 64,
+        "error": 0,
+        "n": 64
+      },
+      "ddmin_unscoped": {
+        "abstain": 0,
+        "correct": 64,
+        "error": 0,
+        "n": 64
+      },
+      "early": {
+        "abstain": 0,
+        "correct": 64,
+        "error": 0,
+        "n": 64
+      },
+      "family": {
+        "abstain": 0,
+        "correct": 64,
+        "error": 0,
+        "n": 64
+      },
+      "tree": {
+        "abstain": 0,
+        "correct": 64,
+        "error": 0,
+        "n": 64
+      },
+      "tree_unscoped": {
+        "abstain": 0,
+        "correct": 64,
+        "error": 0,
+        "n": 64
+      }
+    }
+  },
+  "panels": {
+    "podkreslenie": {
+      "ddmin_calls": 107,
+      "ddmin_checks": 48,
+      "ddmin_monitor": 48,
+      "ddmin_training": 11,
+      "diagnosis": {
+        "ddmin": [
+          "cli.separate",
+          "number.negative"
+        ],
+        "ground_truth": [
+          [
+            "cli.separate",
+            "number.negative"
+          ]
+        ],
+        "latest_checkpoint_stages": {
+          "2": 15
+        },
+        "p1_evidence": [
+          [
+            "cli.separate",
+            "number.negative"
+          ]
+        ],
+        "p1_models": 7,
+        "p1_subsets": 15
+      },
+      "early_ack_fields": [
+        "cert_sha",
+        "coord",
+        "id",
+        "label",
+        "lease_sha",
+        "phase",
+        "reconciled",
+        "source_sha",
+        "status"
+      ],
+      "groups": {
+        "inna_pisownia": {
+          "fallback": 16,
+          "full_result": {},
+          "metrics": {
+            "class_scope": {
+              "abstain": 16,
+              "correct": 0,
+              "error": 0,
+              "n": 16
+            },
+            "ddmin": {
+              "abstain": 16,
+              "correct": 0,
+              "error": 0,
+              "n": 16
+            },
+            "ddmin_unscoped": {
+              "abstain": 0,
+              "correct": 14,
+              "error": 2,
+              "n": 16
+            },
+            "early": {
+              "abstain": 16,
+              "correct": 0,
+              "error": 0,
+              "n": 16
+            },
+            "family": {
+              "abstain": 0,
+              "correct": 14,
+              "error": 2,
+              "n": 16
+            },
+            "tree": {
+              "abstain": 16,
+              "correct": 0,
+              "error": 0,
+              "n": 16
+            },
+            "tree_unscoped": {
+              "abstain": 0,
+              "correct": 14,
+              "error": 2,
+              "n": 16
+            }
+          },
+          "verified": 16
+        },
+        "w_zakresie": {
+          "fallback": 0,
+          "full_result": {
+            "different_full_result": 24,
+            "same_full_result": 8
+          },
+          "metrics": {
+            "class_scope": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "ddmin": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "ddmin_unscoped": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "early": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "family": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "tree": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "tree_unscoped": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            }
+          },
+          "verified": 32
+        }
+      },
+      "p1_calls": 150,
+      "p1_training": 54,
+      "paired": {
+        "DELTA_SUBSET": {
+          "all_http": 75,
+          "origins": {
+            "A": 0,
+            "B": 0,
+            "TARGET": 15
+          },
+          "wire": {
+            "A": {
+              "/status": 30
+            },
+            "B": {
+              "/status": 30
+            },
+            "TARGET": {
+              "/origin": 15
+            }
+          }
+        },
+        "FULL": {
+          "all_http": 45,
+          "origins": {
+            "A": 15,
+            "B": 15,
+            "TARGET": 15
+          },
+          "wire": {
+            "A": {
+              "/origin": 15
+            },
+            "B": {
+              "/origin": 15
+            },
+            "TARGET": {
+              "/origin": 15
+            }
+          }
+        }
+      },
+      "verified": 49,
+      "wrong_after": 0,
+      "wrong_initial": 1
+    },
+    "zwykly": {
+      "ddmin_calls": 108,
+      "ddmin_checks": 48,
+      "ddmin_monitor": 48,
+      "ddmin_training": 12,
+      "diagnosis": {
+        "ddmin": [
+          "cli.separate",
+          "number.exponent",
+          "number.negative"
+        ],
+        "ground_truth": [
+          [
+            "cli.separate",
+            "number.exponent",
+            "number.negative"
+          ]
+        ],
+        "latest_checkpoint_stages": {
+          "2": 15
+        },
+        "p1_evidence": [
+          [
+            "cli.separate",
+            "number.exponent",
+            "number.negative"
+          ]
+        ],
+        "p1_models": 9,
+        "p1_subsets": 15
+      },
+      "early_ack_fields": [
+        "cert_sha",
+        "coord",
+        "id",
+        "label",
+        "lease_sha",
+        "phase",
+        "reconciled",
+        "source_sha",
+        "status"
+      ],
+      "groups": {
+        "inna_pisownia": {
+          "fallback": 16,
+          "full_result": {},
+          "metrics": {
+            "class_scope": {
+              "abstain": 16,
+              "correct": 0,
+              "error": 0,
+              "n": 16
+            },
+            "ddmin": {
+              "abstain": 16,
+              "correct": 0,
+              "error": 0,
+              "n": 16
+            },
+            "ddmin_unscoped": {
+              "abstain": 0,
+              "correct": 14,
+              "error": 2,
+              "n": 16
+            },
+            "early": {
+              "abstain": 16,
+              "correct": 0,
+              "error": 0,
+              "n": 16
+            },
+            "family": {
+              "abstain": 0,
+              "correct": 14,
+              "error": 2,
+              "n": 16
+            },
+            "tree": {
+              "abstain": 16,
+              "correct": 0,
+              "error": 0,
+              "n": 16
+            },
+            "tree_unscoped": {
+              "abstain": 0,
+              "correct": 14,
+              "error": 2,
+              "n": 16
+            }
+          },
+          "verified": 16
+        },
+        "w_zakresie": {
+          "fallback": 0,
+          "full_result": {
+            "different_full_result": 28,
+            "same_full_result": 4
+          },
+          "metrics": {
+            "class_scope": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "ddmin": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "ddmin_unscoped": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "early": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "family": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "tree": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            },
+            "tree_unscoped": {
+              "abstain": 0,
+              "correct": 32,
+              "error": 0,
+              "n": 32
+            }
+          },
+          "verified": 32
+        }
+      },
+      "p1_calls": 150,
+      "p1_training": 54,
+      "paired": {
+        "DELTA_SUBSET": {
+          "all_http": 75,
+          "origins": {
+            "A": 0,
+            "B": 0,
+            "TARGET": 15
+          },
+          "wire": {
+            "A": {
+              "/status": 30
+            },
+            "B": {
+              "/status": 30
+            },
+            "TARGET": {
+              "/origin": 15
+            }
+          }
+        },
+        "FULL": {
+          "all_http": 45,
+          "origins": {
+            "A": 15,
+            "B": 15,
+            "TARGET": 15
+          },
+          "wire": {
+            "A": {
+              "/origin": 15
+            },
+            "B": {
+              "/origin": 15
+            },
+            "TARGET": {
+              "/origin": 15
+            }
+          }
+        }
+      },
+      "verified": 49,
+      "wrong_after": 0,
+      "wrong_initial": 1
+    }
+  },
+  "same_interventions": {
+    "DELTA_SUBSET": {
+      "http": 150,
+      "prep_a": 0,
+      "prep_b": 0,
+      "target": 30
+    },
+    "FULL": {
+      "http": 90,
+      "prep_a": 30,
+      "prep_b": 30,
+      "target": 30
+    }
+  },
+  "totals": {
+    "ddmin_calls": 215,
+    "ddmin_training": 23,
+    "p1_calls": 300,
+    "p1_training": 108,
+    "verified": 98,
+    "wrong_after": 0,
+    "wrong_initial": 2
+  }
+}

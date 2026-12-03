@@ -1,0 +1,23 @@
+{
+  "bindings": {
+    "GTFS_R006.py": "b2802e94e78a0f2d729ba4c2f2c52a06ccc37d4bb68b7f8581ca9815fc87a630",
+    "RUNTIME_C71.py": "33c89342924e0a997b7409b2f1b3a7d218c53cab1336e7adc02a7694b8c20ac3",
+    "RUNTIME_C81.py": "2dc0f16bd7422bb77c42d7bdd5366c3f3754c87cdca0b86a662d29f905851b64",
+    "SERVICE_C71.py": "1c641f2ac6c3404cab52d7c07c4edd0624225bf0e9e65ac79baaa7dd9702ff7b"
+  },
+  "design": "ab9f4bd3b8988b608046031eb38ba8ed65b57c283afddb600081ee32061a9f6c",
+  "history_sha256": "7ae4e2e3cb8f7b5c0a7834e1ea28bb875d9b2754c7927cef652e358a1b2a1b36",
+  "inventory_sha256": "9985d86390d4eeeaa121611d6d4662e40e8f616f6bd68bfb673fa2c7ca99b1f3",
+  "parent": "c2cdfbd1aa96fd1cbe544c0a946261b1885dbbcb0ed3149e78fc7f5ffb75ec8c",
+  "questions": {
+    "all_stops": {
+      "INDEX": "b41ed98c133aab536dd1370c3b5b1bca2d7fa94896e06f6d7ade868c61b086c6",
+      "P1": "2d60002313462b6e098bea3cf79a3cfe2023c3524ef6c330531469d8243c2b25"
+    },
+    "pickup": {
+      "INDEX": "f1a600c1500987c25efd64dd00f711cc93dd15cb251433a88d01d5debd4a7bb1",
+      "P1": "a9fd9e8969184e936d98ddd816b596fcddaf211c22341043cedf80a2268df1fc"
+    }
+  },
+  "source": "ce5a7492dc343501cd559419ad085bfb4eee84a9c0bc66872f7cbd925c97d287"
+}

@@ -1,0 +1,34 @@
+{
+  "migration": {
+    "binding_changes": 2,
+    "byte_identical": true,
+    "historical_publications": 2,
+    "new_calls_on_migration": 0,
+    "old_reader_after_kill": true,
+    "pending_upgrade_rolled_back": true,
+    "real_sigkills": 1,
+    "refused_reinterpretation": true,
+    "upgrade_events": 2
+  },
+  "real_sigkills": 3,
+  "shared": {
+    "conflicting_id_refused": true,
+    "duplicate_deliveries": 0,
+    "extra_origins_and_effects_on_refusal": [
+      0,
+      0
+    ],
+    "interrupted_publication": true,
+    "missing_history_refused": true,
+    "new_calls_to_republish": 0,
+    "real_sigkills": 2,
+    "refused_memberships": [
+      "lease",
+      "value_source",
+      "checkpoint"
+    ],
+    "shared_generation_checked_in_both_classes": true,
+    "stale_attempts_without_effect": 1,
+    "submissions_same_id": 2
+  }
+}

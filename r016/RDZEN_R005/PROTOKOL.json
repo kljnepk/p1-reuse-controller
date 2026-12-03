@@ -1,0 +1,1752 @@
+{
+  "initial_file_bank": "copy 0 and 1 have actual size equal to nominal extent; copy 2 size is one byte for nominal extent two. Files fixed before controller starts.",
+  "policy": "ACTIVE chooses its probes from disagreement; CONSENSUS is used to test family exchange and exhaustion.",
+  "result": "Boolean complete read. Actual bytes and lengths checked independently for every observed worker call.",
+  "scenarios": {
+    "active": {
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "hypothesis_mode": "ACTIVE",
+        "linear_coefficients": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "linear_search_budget": 100000,
+        "max_adaptive_queries": 10,
+        "max_linear_terms": 3,
+        "max_subset_budget": 7,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "certificate_region": "unanimous_cells_v1",
+          "context": "R005_FILE_READ_V1",
+          "fields": [
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "range.offset",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "range.length",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "file.extent",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "file.copy",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "input.present",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "field": "input.present"
+              }
+            ],
+            "value": 1
+          },
+          "point_budget": 162,
+          "schema_id": "R005_RANGE_READ"
+        },
+        "seed_negative": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "source_id": "original/R005/E1"
+      },
+      "requests": [
+        [
+          "training",
+          {
+            "file": {
+              "copy": 0,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-0-1-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-0-1-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-0-1-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-0-2-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-0-2-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-0-2-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-0-3-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-0-3-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-0-3-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "new-1-1-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-1-1-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-1-1-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-1-2-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-1-2-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-1-2-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-1-3-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-1-3-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-1-3-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "new-2-1-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-2-1-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-2-1-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-2-2-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-2-2-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-2-2-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-2-3-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-2-3-3",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "new-2-3-4",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ]
+      ]
+    },
+    "already_read": {
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "linear_search_budget": 100000,
+        "max_adaptive_queries": 10,
+        "max_linear_terms": 3,
+        "max_subset_budget": 7,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "certificate_region": "unanimous_cells_v1",
+          "context": "R005_FILE_READ_V1",
+          "fields": [
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "range.offset",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "range.length",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "file.extent",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "file.copy",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "input.present",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "field": "input.present"
+              }
+            ],
+            "value": 1
+          },
+          "point_budget": 162,
+          "schema_id": "R005_RANGE_READ"
+        },
+        "seed_negative": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "source_id": "original/R005/E1"
+      },
+      "requests": [
+        [
+          "training",
+          {
+            "file": {
+              "copy": 0,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "after-change",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ]
+      ]
+    },
+    "fresh_b_changed": {
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "linear_search_budget": 100000,
+        "max_adaptive_queries": 10,
+        "max_linear_terms": 3,
+        "max_subset_budget": 7,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "certificate_region": "unanimous_cells_v1",
+          "context": "R005_FILE_READ_V1",
+          "fields": [
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "range.offset",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "range.length",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "file.extent",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "file.copy",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "input.present",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "field": "input.present"
+              }
+            ],
+            "value": 1
+          },
+          "point_budget": 162,
+          "schema_id": "R005_RANGE_READ"
+        },
+        "seed_negative": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "source_id": "original/R005/E1"
+      },
+      "requests": [
+        [
+          "training",
+          {
+            "file": {
+              "copy": 0,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "after-change",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ]
+      ]
+    },
+    "late_context": {
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "linear_search_budget": 100000,
+        "max_adaptive_queries": 10,
+        "max_linear_terms": 3,
+        "max_subset_budget": 7,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "certificate_region": "unanimous_cells_v1",
+          "context": "R005_FILE_READ_V1",
+          "fields": [
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "range.offset",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "range.length",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "file.extent",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "file.copy",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "input.present",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "field": "input.present"
+              }
+            ],
+            "value": 1
+          },
+          "point_budget": 162,
+          "schema_id": "R005_RANGE_READ"
+        },
+        "seed_negative": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "source_id": "original/R005/E1"
+      },
+      "requests": [
+        [
+          "training",
+          {
+            "file": {
+              "copy": 0,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "after-change",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ]
+      ]
+    },
+    "no_context": {
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "linear_search_budget": 100000,
+        "max_adaptive_queries": 10,
+        "max_linear_terms": 3,
+        "max_subset_budget": 7,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "certificate_region": "unanimous_cells_v1",
+          "context": "R005_FILE_READ_V1",
+          "fields": [
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "range.offset",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "range.length",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "file.extent",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "file.copy",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "input.present",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "field": "input.present"
+              }
+            ],
+            "value": 1
+          },
+          "point_budget": 162,
+          "schema_id": "R005_RANGE_READ"
+        },
+        "seed_negative": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "source_id": "original/R005/E1"
+      },
+      "requests": [
+        [
+          "training",
+          {
+            "file": {
+              "copy": 0,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "after-change",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ]
+      ]
+    },
+    "no_version": {
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "linear_search_budget": 100000,
+        "max_adaptive_queries": 10,
+        "max_linear_terms": 3,
+        "max_subset_budget": 7,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "certificate_region": "unanimous_cells_v1",
+          "context": "R005_FILE_READ_V1",
+          "fields": [
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "range.offset",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "range.length",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "file.extent",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "file.copy",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "input.present",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "field": "input.present"
+              }
+            ],
+            "value": 1
+          },
+          "point_budget": 162,
+          "schema_id": "R005_RANGE_READ"
+        },
+        "seed_negative": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "source_id": "original/R005/E1"
+      },
+      "requests": [
+        [
+          "training",
+          {
+            "file": {
+              "copy": 0,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "after-change",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ]
+      ]
+    },
+    "older_version": {
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "linear_search_budget": 100000,
+        "max_adaptive_queries": 10,
+        "max_linear_terms": 3,
+        "max_subset_budget": 7,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "certificate_region": "unanimous_cells_v1",
+          "context": "R005_FILE_READ_V1",
+          "fields": [
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "range.offset",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "range.length",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "file.extent",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "file.copy",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "input.present",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "field": "input.present"
+              }
+            ],
+            "value": 1
+          },
+          "point_budget": 162,
+          "schema_id": "R005_RANGE_READ"
+        },
+        "seed_negative": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "source_id": "original/R005/E1"
+      },
+      "requests": [
+        [
+          "training",
+          {
+            "file": {
+              "copy": 0,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "after-change",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ]
+      ]
+    },
+    "replacement": {
+      "contract": {
+        "candidate_budget": 2048,
+        "e1": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 1
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "hypothesis_mode": "CONSENSUS",
+        "linear_coefficients": [
+          -2,
+          -1,
+          1,
+          2
+        ],
+        "linear_search_budget": 100000,
+        "max_adaptive_queries": 10,
+        "max_linear_terms": 3,
+        "max_subset_budget": 7,
+        "profile": "SCHEMA_LIFECYCLE_C71",
+        "schema": {
+          "certificate_region": "unanimous_cells_v1",
+          "context": "R005_FILE_READ_V1",
+          "fields": [
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "range.offset",
+              "representative_fixed": false,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "range.length",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                1,
+                2,
+                3
+              ]
+            },
+            {
+              "multiplier": 3,
+              "offset": 2,
+              "path": "file.extent",
+              "representative_fixed": false,
+              "role": "B",
+              "values": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "file.copy",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "multiplier": 2,
+              "offset": -1,
+              "path": "input.present",
+              "representative_fixed": true,
+              "role": "A",
+              "values": [
+                0,
+                1
+              ]
+            }
+          ],
+          "g1": {
+            "terms": [
+              {
+                "coefficient": 1,
+                "field": "input.present"
+              }
+            ],
+            "value": 1
+          },
+          "point_budget": 162,
+          "schema_id": "R005_RANGE_READ"
+        },
+        "seed_negative": {
+          "file": {
+            "copy": 0,
+            "extent": 4
+          },
+          "input": {
+            "present": 0
+          },
+          "range": {
+            "length": 1,
+            "offset": 0
+          }
+        },
+        "source_id": "original/R005/E1"
+      },
+      "requests": [
+        [
+          "training",
+          {
+            "file": {
+              "copy": 0,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "v2-valid",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "dispute",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "v3-valid",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 1
+            }
+          }
+        ],
+        [
+          "short-copy",
+          {
+            "file": {
+              "copy": 2,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "off-1",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 3
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 1,
+              "offset": 0
+            }
+          }
+        ],
+        [
+          "off-2",
+          {
+            "file": {
+              "copy": 1,
+              "extent": 4
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 3,
+              "offset": 2
+            }
+          }
+        ],
+        [
+          "off-3",
+          {
+            "file": {
+              "copy": 2,
+              "extent": 2
+            },
+            "input": {
+              "present": 1
+            },
+            "range": {
+              "length": 2,
+              "offset": 0
+            }
+          }
+        ]
+      ]
+    }
+  },
+  "scope": "Qualification with controlled files on one host; classification of complete read only. No timing or overall cost advantage claim."
+}

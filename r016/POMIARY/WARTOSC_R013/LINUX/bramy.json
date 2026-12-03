@@ -1,0 +1,41 @@
+{
+  "distinct_signed_zero": true,
+  "flow": {
+    "child_deliveries": 3,
+    "initial_deliveries": 1,
+    "old_publication_intact": true,
+    "postchecks_for_children": 1,
+    "refusal_without_effect": 1,
+    "sigkills": 5,
+    "unchecked_children": 2
+  },
+  "generation": {
+    "repairs": 0,
+    "result": {
+      "binary64": "-0x1.5800000000000p+5",
+      "kind": "number"
+    },
+    "sigkills": 1,
+    "status": "INCOMPARABLE_REFERENCE"
+  },
+  "migration": {
+    "refused_reinterpretation": true,
+    "same_historical_bytes": true,
+    "sigkills": 1,
+    "upgraded_once": true
+  },
+  "postcheck": {
+    "child_deliveries": 1,
+    "retired": true,
+    "sigkills": 1,
+    "status": "INCOMPARABLE_REFERENCE"
+  },
+  "precheck": {
+    "child_deliveries": 0,
+    "retired": true,
+    "sigkills": 2,
+    "status": "PHYSICAL_RESULT"
+  },
+  "real_sigkills": 10,
+  "rejected_payloads": 4
+}

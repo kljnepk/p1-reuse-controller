@@ -5,14 +5,19 @@ import json
 from collections import Counter
 from contextlib import ExitStack, contextmanager
 from http.client import HTTPConnection
-from http.server import BaseHTTPRequestHandler, HTTPServer
-from threading import Thread
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from threading import Lock, Thread
 
 STAGES = ("normalize", "context", "prepare", "origin")
 
 
 def serve_stage(transform):
+    transform_lock = Lock()
+
     class Handler(BaseHTTPRequestHandler):
+        protocol_version = "HTTP/1.1"
+        disable_nagle_algorithm = True
+
         def do_POST(self):
             if self.path != "/run":
                 self.send_error(404)
@@ -22,7 +27,8 @@ def serve_stage(transform):
                 if not 0 < length <= 65536:
                     raise ValueError("Invalid request length")
                 body = json.loads(self.rfile.read(length))
-                result = transform(body)
+                with transform_lock:
+                    result = transform(body)
                 encoded = json.dumps(result).encode()
             except (ValueError, TypeError, KeyError) as exc:
                 self.send_error(400, str(exc))
@@ -36,7 +42,7 @@ def serve_stage(transform):
         def log_message(self, *args):
             pass
 
-    return HTTPServer(("127.0.0.1", 0), Handler)
+    return ThreadingHTTPServer(("127.0.0.1", 0), Handler)
 
 
 @contextmanager
@@ -65,26 +71,44 @@ def local_workflow(target):
             stack.callback(thread.join)
             stack.callback(server.shutdown)
             ports[name] = server.server_port
-        yield Workflow(ports)
+        workflow = Workflow(ports)
+        stack.callback(workflow.close)
+        yield workflow
 
 
 class Workflow:
     def __init__(self, ports):
         self.ports = ports
         self.calls = Counter()
+        self._clients = {stage: HTTPConnection("127.0.0.1", port, timeout=5)
+                         for stage, port in ports.items()}
+        self._locks = {stage: Lock() for stage in ports}
+
+    def close(self):
+        for stage, lock in self._locks.items():
+            with lock:
+                self._clients[stage].close()
 
     def call(self, stage, frame):
-        client = HTTPConnection("127.0.0.1", self.ports[stage], timeout=5)
-        try:
-            client.request("POST", "/run", json.dumps(frame), {"Content-Type": "application/json"})
-            response = client.getresponse()
-            body = response.read()
-            if response.status != 200:
-                raise RuntimeError(f"{stage} returned HTTP {response.status}")
-            self.calls[stage] += 1
-            return json.loads(body)
-        finally:
-            client.close()
+        with self._locks[stage]:
+            port = self.ports[stage]
+            client = self._clients[stage]
+            if client.port != port:
+                client.close()
+                client = HTTPConnection("127.0.0.1", port, timeout=5)
+                self._clients[stage] = client
+            try:
+                client.request("POST", "/run", json.dumps(frame), {"Content-Type": "application/json"})
+                response = client.getresponse()
+                body = response.read()
+                if response.status != 200:
+                    raise RuntimeError(f"{stage} returned HTTP {response.status}")
+                self.calls[stage] += 1
+                return json.loads(body)
+            except BaseException:
+                # The stage may already have applied this POST. Leave the next request a fresh socket.
+                client.close()
+                raise
 
     def prepare(self, execution, request, context):
         frame = {"request": dict(request), "context": context}

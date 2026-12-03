@@ -1,0 +1,12 @@
+{
+  "changed_contract_refused": true,
+  "changed_witness_refused": true,
+  "foreign_binding_refused": true,
+  "foreign_trip_and_boundary_refused": true,
+  "geometry": "fixed-other-fields, interior holes and no extrapolation",
+  "old_default_results_retained": true,
+  "real_sigkills": 3,
+  "unchanged_migration_history": true,
+  "unobserved_endpoint_refused": true,
+  "verified_once_after_crash": true
+}
