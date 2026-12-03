@@ -1,6 +1,8 @@
 # Release history
 
-## 0.2.0-rc.1 · Local publication candidate
+## 0.2.0 · Full R016 research implementation
+
+Release notes prepared for the proposed `v0.2.0` tag. The tag and GitHub Release are separate publication steps and are not created by this metadata change. This release is the full R016 C81 research implementation, distinct from the compact demonstrator `v0.1.0`.
 
 Adds the hash-preserving R016 C81 implementation, the three local services, the R016 migration and recovery trials, six R017 measurement phases and the R018 parser and SQLite measurements. Includes an offline transit-data benchmark, a separately identified public Git fixture, a source ledger, scientific regression tests and independent validation instructions. The public candidate has its own identity and retains the authorship and license of this repository.
 
