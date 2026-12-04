@@ -12,7 +12,7 @@ from ARGPARSE_DOMAIN import in_service
 from KERNEL_C6D import dg,js,require,sha
 from LOCAL_CLASSES_R014 import Catalog,endpoint_code
 from PARSER_VALUE_R013 import ValueStages
-from RUNTIME_C71 import call
+from RUNTIME_C71 import call,dispatch_binding,request_binding
 from SCHEMA_C70 import Schema,set_value
 from VALUE_R013 import application_id,receipt_value
 
@@ -33,6 +33,7 @@ class Node:
         CREATE TABLE IF NOT EXISTS origins(seq INTEGER PRIMARY KEY AUTOINCREMENT,scope TEXT,id TEXT,request TEXT,request_sha TEXT,receipt TEXT,UNIQUE(scope,id));
         CREATE TABLE IF NOT EXISTS effects(scope TEXT,id TEXT,payload TEXT,receipt TEXT,PRIMARY KEY(scope,id));
         CREATE TABLE IF NOT EXISTS checkpoints(scope TEXT,id TEXT,body TEXT,digest TEXT,PRIMARY KEY(scope,id));
+        CREATE TABLE IF NOT EXISTS controller_nonces(nonce TEXT PRIMARY KEY,path TEXT NOT NULL,request_sha TEXT NOT NULL);
         CREATE TABLE IF NOT EXISTS wire(seq INTEGER PRIMARY KEY AUTOINCREMENT,path TEXT,body TEXT,status INTEGER,reply TEXT);
         ''')
         identity=dg(dict(config={k:v for k,v in cfg.items() if k not in ('peer_ready','git_spec')},
@@ -55,6 +56,19 @@ class Node:
         row=self.c.execute('SELECT receipt,request_sha FROM origins WHERE scope=? AND id=?',(scope,ident)).fetchone()
         require(row,'R014_NO_SCOPED_SOURCE')
         return json.loads(row['receipt']),row['request_sha']
+
+    def authenticate(self,path,b,headers):
+        if path not in ('/origin','/commit'):
+            return
+        nonce=headers.get('X-P1-Controller-Nonce');provided=headers.get('X-P1-Controller-MAC','')
+        require(type(nonce) is str and len(nonce)==48 and all(c in '0123456789abcdef' for c in nonce),'R014_CONTROLLER_NONCE')
+        expected=signature(request_binding(self.status(),path,b,nonce),self.cfg['controller_key'])
+        require(hmac.compare_digest(provided,expected),'R014_CONTROLLER_AUTH')
+        require(not self.c.execute('SELECT 1 FROM controller_nonces WHERE nonce=?',(nonce,)).fetchone(),'R014_CONTROLLER_REPLAY')
+        if path=='/commit':
+            expected=signature(dispatch_binding(self.status(),b),self.cfg['dispatch_key'])
+            require(hmac.compare_digest(headers.get('X-P1-Dispatch-MAC',''),expected),'R014_DISPATCH_AUTH')
+        self.c.execute('INSERT INTO controller_nonces VALUES(?,?,?)',(nonce,path,dg(b)))
 
     def target(self,scope,b,base):
         sc=self.schema;q=b['coord'];cp=None;ident=b['id']
@@ -120,6 +134,8 @@ class Node:
 
     def commit(self,scope,b):
         require(self.role=='TARGET' and b['label']=='ALLOW','R014_COMMIT_TARGET')
+        require(b.get('class_id')==scope and type(b.get('dispatch_revision')) is int and b['dispatch_revision']>0,
+                'R014_DISPATCH_SCOPE')
         existing=self.c.execute('SELECT payload,receipt FROM effects WHERE scope=? AND id=?',(scope,b['id'])).fetchone()
         if existing:
             require(existing['payload']==js(b),'R014_EFFECT_ID_CONFLICT')
@@ -161,20 +177,22 @@ def serve(work,config):
         def log_message(self,*args):
             pass
         def do_POST(self):
-            b={}
+            b={};authenticated=self.path not in ('/origin','/commit')
             try:
                 n=int(self.headers.get('Content-Length','0'));require(0<n<2000000,'R014_BODY_LENGTH')
                 b=json.loads(self.rfile.read(n));node.c.execute('BEGIN IMMEDIATE')
-                reply=node.exchange(self.path,b);status=200
+                node.authenticate(self.path,b,self.headers);authenticated=True;reply=node.exchange(self.path,b);status=200
                 node.c.execute('INSERT INTO wire(path,body,status,reply) VALUES(?,?,?,?)',(self.path,js(b),status,js(reply)))
                 node.c.commit()
             except Exception as error:
                 node.c.rollback();status=409;reply={'error':str(error)}
-                node.c.execute('INSERT INTO wire(path,body,status,reply) VALUES(?,?,?,?)',(self.path,js(b),status,js(reply)))
+                if authenticated:
+                    node.c.execute('INSERT INTO wire(path,body,status,reply) VALUES(?,?,?,?)',(self.path,js(b),status,js(reply)))
             raw=js(reply).encode();self.send_response(status);self.send_header('Content-Type','application/json')
             self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
     server=HTTPServer(('127.0.0.1',0),Handler)
     ready=dict(port=server.server_address[1],epoch=node.epoch,role=node.role,schema_sha=node.schema.digest,service_sha=node.service_sha,
+               controller_auth=node.cfg['controller_auth_file'],
                protocol_files_sha=endpoint_code(Path(__file__).parent),result_protocol=node.rule['kind'],catalog_sha=node.catalog.digest,pid=os.getpid())
     tmp=work/'READY.partial';tmp.write_text(js(ready)+'\n');tmp.replace(work/'READY.json')
     try:

@@ -1,5 +1,5 @@
 """Schema-native physical bridge and observation authority for the shared kernel."""
-import http.client,json
+import hashlib,hmac,http.client,json,secrets
 from pathlib import Path
 from KERNEL_C6D import require,js,dg,sha,event,txn
 from RUNTIME_C6L import get,put
@@ -14,11 +14,37 @@ class StaleReplayPlan(RuntimeError):
   self.reply=reply
   super().__init__('R005_STALE_REPLAY_PLAN')
 
+def request_binding(ready,path,body,nonce):
+ return {'method':'POST','path':path,'body':body,'role':ready['role'],'epoch':ready['epoch'],'nonce':nonce}
+
+def dispatch_binding(ready,body):
+ return {'method':'POST','path':'/commit','body':body,'role':ready['role'],'epoch':ready['epoch'],'outcome':'COMMITTED'}
+
+def _controller_material(ready):
+ key=ready.get('_controller_key');dispatch=ready.get('_dispatch_key')
+ if key is None and ready.get('controller_auth'):
+  auth=json.loads(Path(ready['controller_auth']).read_text())
+  key=auth['controller_keys'][ready['role']];dispatch=auth.get('dispatch_key')
+ return key,dispatch
+
+def auth_headers(ready,path,body):
+ headers={'Content-Type':'application/json'}
+ if path not in ('/origin','/commit') or not (ready.get('_controller_key') or ready.get('controller_auth')):
+  return headers
+ key,dispatch=_controller_material(ready);nonce=secrets.token_hex(24)
+ require(type(key) is str and len(key)==64,'R014_CONTROLLER_CREDENTIAL')
+ headers.update({'X-P1-Controller-Nonce':nonce,'X-P1-Controller-MAC':hmac.new(
+     key.encode(),js(request_binding(ready,path,body,nonce)).encode(),hashlib.sha256).hexdigest()})
+ if path=='/commit':
+  require(type(dispatch) is str and len(dispatch)==64,'R014_DISPATCH_CREDENTIAL')
+  headers['X-P1-Dispatch-MAC']=hmac.new(dispatch.encode(),js(dispatch_binding(ready,body)).encode(),hashlib.sha256).hexdigest()
+ return headers
+
 
 def call(ready,path,body):
  c=http.client.HTTPConnection('127.0.0.1',ready['port'],timeout=20)
  try:
-  c.request('POST',path,js(body).encode(),{'Content-Type':'application/json'})
+  c.request('POST',path,js(body).encode(),auth_headers(ready,path,body))
   r=c.getresponse();reply=json.loads(r.read())
   if r.status==409 and path=='/origin' and 'checkpoint' in body and reply in (
       {'error':'KERNEL_C6D_70_CHECKPOINT_VERSION_CONTEXT'},
@@ -55,6 +81,13 @@ class Adapter:
  def __init__(self,code,work,k,contract):
   self.code=Path(code);self.work=Path(work);self.k=k;self.schema=Schema(contract['schema']);self.contract=contract;self.ready={r:json.loads((self.work/('LIVE_'+r)/'READY.json').read_text()) for r in ('A','B','TARGET')};self.epoch=self.ready['TARGET']['epoch'];self.source_sha=sha((self.code/'SERVICE_C71.py').read_bytes());self.phase=1
   require(all(r['schema_sha']==self.schema.digest for r in self.ready.values()),'70_ATTACH_SCHEMA')
+  protected=[r.get('controller_auth') for r in self.ready.values()]
+  if any(protected):
+   require(all(protected) and len(set(protected))==1,'R014_CONTROLLER_AUTH_PATH')
+   auth=json.loads(Path(protected[0]).read_text())
+   require(set(auth)=={'controller_keys','dispatch_key'} and set(auth['controller_keys'])==set(self.ready),'R014_CONTROLLER_AUTH_FILE')
+   for role in self.ready:self.ready[role]['_controller_key']=auth['controller_keys'][role]
+   self.ready['TARGET']['_dispatch_key']=auth['dispatch_key']
  def valid(self,q):return self.schema.valid(q)
  def predict(self,h,q):return self.schema.hypothesis(h,q)
  def consensus(self,hs,q):return self.schema.consensus(hs,q)
