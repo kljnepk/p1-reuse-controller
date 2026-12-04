@@ -109,10 +109,21 @@ def workers(code, work, schema, job, startup_attempts=2):
     private.mkdir(mode=0o700)
     keys={r:secrets.token_hex(32) for r in ROLES}
     tokens={r:secrets.token_hex(24) for r in ROLES}
+    protected='local_classes_r014' in schema
+    if protected:
+        controller_keys={r:secrets.token_hex(32) for r in ROLES}
+        dispatch_key=secrets.token_hex(32)
+        controller_auth=private/'controller-auth.json'
+        save(controller_auth,dict(controller_keys=controller_keys,dispatch_key=dispatch_key))
+        controller_auth.chmod(0o600)
     ready={}
     with ExitStack() as stack:
         for r in ROLES:
             cfg=dict(role=r,schema=schema,key=keys[r],admin_token=tokens[r],git_spec=job)
+            if protected:
+                cfg.update(controller_key=controller_keys[r],controller_auth_file=str(controller_auth))
+                if r=='TARGET':
+                    cfg['dispatch_key']=dispatch_key
             if r=='TARGET':
                 cfg.update(upstream_keys={s:keys[s] for s in ROLES[:2]},
                            peer_ready={s:str(work/('LIVE_'+s)/'READY.json') for s in ROLES[:2]})

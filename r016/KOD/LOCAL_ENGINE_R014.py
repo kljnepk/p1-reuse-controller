@@ -11,7 +11,7 @@ from VALUE_CONTROLLER_R013 import Controller as ParentController
 from VALUE_OUTCOME_R013 import build,stored
 from VALUE_R013 import observation
 
-SERVICE_PIN='e613a44d1a1b522663e4fb98e47bf03d5d070b17c3d15eb8996a24faa4b8c0f4'
+SERVICE_PIN='74ed8dcbd34675fce9c039201236b91468203059061f593669811f9918536d9d'
 
 class Adapter(ParentAdapter):
     service_file='SERVICE_R014.py'
