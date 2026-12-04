@@ -1,0 +1,228 @@
+diff --git a/r016/KOD/CONTROLLER_C6L.py b/r016/KOD/CONTROLLER_C6L.py
+index f448efd133766080eaf612d1236f938405784a50..82e0142678cf1216d8010f034f9ffe6491d4927a 100644
+--- a/r016/KOD/CONTROLLER_C6L.py
++++ b/r016/KOD/CONTROLLER_C6L.py
+@@ -241 +241,6 @@
+-   self.c.execute("UPDATE l_inbox SET state='POST',result=? WHERE id=?",(js({'mode':'YCHILD_REUSE','label':r['label'],'effect_id':id}),oid))
++   inbox=self.c.execute('SELECT state,result FROM l_inbox WHERE id=?',(oid,)).fetchone()
++   require(inbox is not None,'C6L_ACK_REQUEST_MISSING')
++   if inbox['state']=='DONE':
++    require(json.loads(inbox['result'] or '{}').get('effect_id')==id,'C6L_ACK_AFTER_DIFFERENT_FINAL_RESULT')
++   else:
++    self.c.execute("UPDATE l_inbox SET state='POST',result=? WHERE id=?",(js({'mode':'YCHILD_REUSE','label':r['label'],'effect_id':id}),oid))
+@@ -252,4 +257,10 @@
+-   self.c.execute("UPDATE l_outbox SET state='DENIED',response=? WHERE id=?",(js(reply),id))
+-   self.c.execute("UPDATE issues SET status='CANCELLED' WHERE id=?",(id,))
+-   self.c.execute("UPDATE l_inbox SET state='NEW' WHERE id=?",(row['request_id'],))
+-   record(self.c,'STALE_REMOTE_DENIAL',{'id':id,'reply':reply})
++   def record_definite_no_effect():
++    current=self.c.execute('SELECT state FROM l_outbox WHERE id=?',(id,)).fetchone()
++    issue=self.c.execute('SELECT status FROM issues WHERE id=?',(id,)).fetchone()
++    require(current and current['state'] in ('INTENT','SENDING') and issue and issue['status']=='PENDING',
++            'C6L_NO_EFFECT_DENIAL_STATE')
++    self.c.execute("UPDATE l_outbox SET state='DENIED',response=? WHERE id=?",(js(reply),id))
++    self.c.execute("UPDATE issues SET status='CANCELLED' WHERE id=?",(id,))
++    self.c.execute("UPDATE l_inbox SET state='NEW' WHERE id=?",(row['request_id'],))
++    record(self.c,'STALE_REMOTE_DENIAL',{'id':id,'reply':reply})
++   txn(self.c,record_definite_no_effect)
+@@ -264,3 +275,85 @@
+-   rev=get(self.c,'revision');available=list(self.c.execute("SELECT * FROM certificates WHERE domain='JOINT' AND revision=? AND status='ACTIVE' ORDER BY label",(rev,)))
+-   cert=next((c for c in available if self.j.contains(q,json.loads(c['box']))),None)
+-   if cert is None or self.c.execute("SELECT 1 FROM paid WHERE domain='JOINT' AND coord=?",(js(q),)).fetchone():
++   # Recover a saved dispatch before considering any new operation ID.
++   prior=list(self.c.execute('SELECT * FROM l_outbox WHERE request_id=? ORDER BY rowid',(id,)))
++   active=[r for r in prior if r['state'] in ('INTENT','SENDING','REMOTE')]
++   acknowledged=[r for r in prior if r['state']=='ACKED']
++   require(len(active)<=1 and not (active and acknowledged),'C6L_MULTIPLE_OR_CONFLICTING_DISPATCHES')
++   if active:
++    saved=active[0];issue=self.c.execute('SELECT * FROM issues WHERE id=?',(saved['id'],)).fetchone()
++    payload=json.loads(saved['payload'])
++    require(issue and issue['status']=='PENDING' and payload.get('id')==saved['id'] and
++            payload.get('coord')==q and saved['revision']==issue['revision'],'C6L_SAVED_DISPATCH_BIND')
++    if state!='OUTBOX':
++     def restore_saved_intent():
++      current=self.c.execute('SELECT state FROM l_inbox WHERE id=?',(id,)).fetchone()
++      require(current and current['state'] in ('READY','OUTBOX'),'C6L_RECOVER_INBOX_STATE')
++      self.c.execute("UPDATE l_inbox SET state='OUTBOX' WHERE id=?",(id,))
++      record(self.c,'SAVED_DISPATCH_RECOVERED',{'request':id,'effect_id':saved['id'],'payload_sha':dg(payload)})
++     txn(self.c,restore_saved_intent)
++    return
++   if acknowledged:
++    require(len(acknowledged)==1,'C6L_MULTIPLE_ACKNOWLEDGED_DISPATCHES')
++    saved=acknowledged[0];issue=self.c.execute('SELECT * FROM issues WHERE id=?',(saved['id'],)).fetchone()
++    payload=json.loads(saved['payload']);reply=json.loads(saved['response'] or '{}')
++    require(issue and issue['status']=='ACKED' and payload.get('id')==saved['id'] and
++            reply.get('status')=='COMMITTED' and reply.get('id')==saved['id'],'C6L_ACKED_DISPATCH_BIND')
++    def restore_acknowledged_result():
++     current=self.c.execute('SELECT state,result FROM l_inbox WHERE id=?',(id,)).fetchone()
++     if current['state']=='DONE':
++      require(json.loads(current['result'] or '{}').get('effect_id')==saved['id'],'C6L_ACKED_RESULT_CONFLICT')
++      return
++     self.c.execute("UPDATE l_inbox SET state='POST',result=? WHERE id=?",
++                    (js({'mode':'YCHILD_REUSE','label':payload['label'],'effect_id':saved['id']}),id))
++     record(self.c,'ACKED_DISPATCH_RECOVERED',{'request':id,'effect_id':saved['id'],'receipt_sha':dg(reply)})
++    txn(self.c,restore_acknowledged_result)
++    return
++   completed_without_effect=[]
++   for saved in prior:
++    issue=self.c.execute('SELECT * FROM issues WHERE id=?',(saved['id'],)).fetchone()
++    body=json.loads(saved['payload'])
++    if saved['state']=='DENIED':
++     reply=json.loads(saved['response'] or '{}')
++     if issue and issue['status']=='CANCELLED' and reply.get('status')=='DENIED_STALE_GENERATION':
++      completed_without_effect.append(saved)
++     elif issue and issue['status']=='DENIED' and reply.get('status')=='DENIED_LEASE_NO_EFFECT':
++      refusal=self.c.execute('SELECT * FROM c81_refusals WHERE id=?',(saved['id'],)).fetchone()
++      dispatch=self.c.execute('SELECT * FROM u_dispatch WHERE id=?',(saved['id'],)).fetchone()
++      receiver=self.c.execute('SELECT 1 FROM receiver WHERE id=?',(saved['id'],)).fetchone()
++      require(refusal and refusal['body']==saved['response'] and refusal['digest']==dg(reply) and
++              dispatch and dispatch['payload_sha']==dg(body) and not receiver and
++              reply.get('id')==saved['id'] and reply.get('payload_sha')==dg(body) and
++              reply.get('committed') is False and reply.get('wire_status')==409 and
++              reply.get('wire_reply')=={'error':'KERNEL_C6D_70_LEASE'},
++              'C6L_RETRY_WITHOUT_PINNED_NO_EFFECT_REFUSAL')
++      completed_without_effect.append(saved)
++     else:
++      require(False,'C6L_RETRY_WITHOUT_EXPLICIT_NO_EFFECT')
++    elif saved['state']=='CANCELLED':
++     cancelled=self.c.execute('SELECT * FROM u_cancelled WHERE id=?',(saved['id'],)).fetchone()
++     dispatched=self.c.execute('SELECT 1 FROM u_dispatch WHERE id=?',(saved['id'],)).fetchone()
++     require(issue and issue['status']=='CANCELLED' and cancelled and not dispatched and
++             cancelled['payload_sha']==dg(body),'C6L_RETRY_WITHOUT_CANCEL_PROOF')
++     completed_without_effect.append(saved)
++    else:
++     require(False,'C6L_UNKNOWN_PRIOR_DISPATCH_STATE_'+str(saved['state']))
++   effect_id=id if not completed_without_effect else id+':RETRY:'+str(len(completed_without_effect))
++   existing=self.c.execute("SELECT * FROM issues WHERE id=? AND domain='JOINT'",(effect_id,)).fetchone()
++   if existing:
++    require(existing['status']=='PENDING','C6L_EXISTING_AUTHORIZATION_NOT_PENDING')
++    require(existing['coord']==js(q) and existing['revision']==get(self.c,'revision') and
++            existing['epoch']==self.j.epoch,'C6L_ORPHAN_AUTHORIZATION_SCOPE')
++    require(not self.c.execute('SELECT 1 FROM u_dispatch WHERE id=?',(effect_id,)).fetchone(),
++            'C6L_ORPHAN_AUTHORIZATION_UNCERTAIN_DISPATCH')
++    cert=self.c.execute('SELECT * FROM certificates WHERE domain=? AND id=?',('JOINT',existing['certificate'])).fetchone()
++    require(cert and cert['status']=='ACTIVE','C6L_ORPHAN_AUTHORIZATION_CERTIFICATE')
++   else:
++    # A previously observed coordinate cannot receive a fresh reuse permission.
++    # Preserve the pre-dispatch fallback, but only after active/ACK recovery above.
++    known=self.c.execute("SELECT id FROM paid WHERE domain='JOINT' AND coord=? ORDER BY id LIMIT 1",(js(q),)).fetchone()
++    if known:
++     self.c.execute("UPDATE l_inbox SET state='FALLBACK' WHERE id=?",(id,))
++     record(self.c,'KNOWN_COORDINATE_FALLBACK',{'request':id,'coordinate_sha':dg(q),'paid_id':known['id']})
++     return
++    rev=get(self.c,'revision')
++    available=list(self.c.execute("SELECT * FROM certificates WHERE domain='JOINT' AND revision=? AND status='ACTIVE' ORDER BY label",(rev,)))
++    cert=next((c for c in available if self.j.contains(q,json.loads(c['box']))),None)
++   if cert is None:
+@@ -268 +361 @@
+-   lease=get(self.c,'latest_lease');proof=json.loads(cert['proof'])
++   rev=get(self.c,'revision');lease=get(self.c,'latest_lease');proof=json.loads(cert['proof'])
+@@ -279,6 +372,14 @@
+-   source=self.c.execute('SELECT * FROM paid WHERE id=?',(cert['source'],)).fetchone();require(source and source['coord']!=js(q),'C6L_SOURCE_RESULT_NOT_NOVEL')
+-   effect_id=id if not self.c.execute('SELECT 1 FROM issues WHERE id=?',(id,)).fetchone() else id+':RETRY:'+str(row['attempt'])
+-   self.k.cross_issue(self.j,effect_id,q,rev,cert['id'])
+-   payload={'id':effect_id,'coord':q,'label':source['label'],'cert_sha':dg(json.loads(cert['proof'])),'source_sha':source['receipt_sha'],'lease':get(self.c,'latest_lease')}
+-   self.c.execute('INSERT INTO l_outbox VALUES(?,?,?,?,?,?,?)',(effect_id,id,'INTENT',js(payload),None,rev,source['id']))
+-   self.c.execute("UPDATE l_inbox SET state='OUTBOX' WHERE id=?",(id,));record(self.c,'YCHILD_SELECTED',{'id':id,'source':source['id'],'source_sha':source['receipt_sha'],'certificate':cert['id']});return
++   source=self.c.execute('SELECT * FROM paid WHERE id=?',(cert['source'],)).fetchone()
++   require(source and source['coord']!=js(q),'C6L_SOURCE_RESULT_NOT_NOVEL')
++   def persist_dispatch():
++    self.k.cross_issue(self.j,effect_id,q,rev,cert['id'])
++    # ETAP4_BOUNDARY_1: permission exists only inside this open transaction.
++    payload={'id':effect_id,'coord':q,'label':source['label'],'cert_sha':dg(json.loads(cert['proof'])),'source_sha':source['receipt_sha'],'lease':lease}
++    self.c.execute('INSERT INTO l_outbox VALUES(?,?,?,?,?,?,?)',(effect_id,id,'INTENT',js(payload),None,rev,source['id']))
++    self.c.execute("UPDATE l_inbox SET state='OUTBOX' WHERE id=?",(id,))
++    record(self.c,'YCHILD_SELECTED',{'id':id,'effect_id':effect_id,'source':source['id'],'source_sha':source['receipt_sha'],'certificate':cert['id']})
++    # ETAP4_BOUNDARY_2: issue, intent, and inbox state are still uncommitted.
++    return payload
++   saved_payload=txn(self.c,persist_dispatch)
++   # ETAP4_AFTER_COMMIT: issue, exact payload, and OUTBOX state are durable together.
++   return
+diff --git a/r016/KOD/JOINT_C6E.py b/r016/KOD/JOINT_C6E.py
+index bbc0a8363be97d1cc2700aa7df0e756a5c69721a..1ab8f2705c4f1c6c24093650a613869594ec7c84 100644
+--- a/r016/KOD/JOINT_C6E.py
++++ b/r016/KOD/JOINT_C6E.py
+@@ -150,0 +151,6 @@
++   existing=self.c.execute('SELECT * FROM issues WHERE id=? AND domain=?',(id,d)).fetchone()
++   if existing:
++    require((existing['revision'],existing['epoch'],existing['coord'],existing['label'],existing['certificate'])==
++            (revision,er['epoch'],js(q),cr['label'],cert),'CROSS_ID_CONFLICT')
++    require(existing['status']=='PENDING','CROSS_ID_NOT_PENDING')
++    return 'REUSED_PENDING'
+@@ -154 +160,4 @@
+-  txn(self.c,fn)
++   return 'CREATED'
++  # The caller may own one transaction that also persists authorization, outbox,
++  # and inbox state. Never commit the authorization separately from that intent.
++  return fn() if self.c.in_transaction else txn(self.c,fn)
+diff --git a/r016/KOD/VALUE_CONTROLLER_R013.py b/r016/KOD/VALUE_CONTROLLER_R013.py
+index 0bbdb4893d9c1970d9bffd42d4ae4c2e883bb33c..b59143f088bc793b306dc38b6ac49a850bfe6fa3 100644
+--- a/r016/KOD/VALUE_CONTROLLER_R013.py
++++ b/r016/KOD/VALUE_CONTROLLER_R013.py
+@@ -14 +14 @@
+-from VALUE_OUTCOME_R013 import build,stored
++from VALUE_OUTCOME_R013 import build,stored,postcheck_ids
+@@ -117,2 +117,6 @@
+-            ticket=rid+':POST_MONITOR';pid=rid+':POST'
+-        armed=self.c.execute('SELECT state FROM blind_monitor WHERE ticket=?',(ticket,)).fetchone()
++            hist=json.loads(row['result'] or '{}')
++            effect_id=hist.get('effect_id') or rid
++            # Keep the legacy first-dispatch IDs and bind later retry reads to
++            # their effect ID through the same helper used by build()/stored().
++            pid,ticket=postcheck_ids(rid,effect_id)
++        armed=self.c.execute('SELECT * FROM blind_monitor WHERE ticket=?',(ticket,)).fetchone()
+@@ -123,0 +128,6 @@
++            armed_state='AWAITING'
++        else:
++            require(armed['revision']==get(self.c,'revision') and armed['expected']=='ALLOW',
++                    'R013_MONITOR_RESUME_CONTEXT')
++            armed_state=armed['state']
++            require(armed_state in ('AWAITING','PASS','MISMATCH'),'R013_MONITOR_TERMINAL_STATE')
+@@ -139 +149,10 @@
+-            status=self.k.guard.observe(pid)
++            if armed_state=='AWAITING':
++                status=self.k.guard.observe(pid)
++            else:
++                paid=self.c.execute('SELECT * FROM paid WHERE id=? AND domain=?',(pid,'JOINT')).fetchone()
++                require(armed['physical_id']==pid and paid and armed['receipt_sha']==paid['receipt_sha'] and
++                        armed['actual']==paid['label'] and armed['observation_event']>armed['armed_event'],
++                        'R013_MONITOR_TERMINAL_OBSERVATION_BIND')
++                status=armed_state
++                if status=='PASS':
++                    self.k.guard.require_fresh(pid)
+diff --git a/r016/KOD/VALUE_OUTCOME_R013.py b/r016/KOD/VALUE_OUTCOME_R013.py
+index 2930b8c6d2c7e6e9067457da7f73a68215db582a..71a671399dda3801fd0b3a7bc80a2740b0b71c2b 100644
+--- a/r016/KOD/VALUE_OUTCOME_R013.py
++++ b/r016/KOD/VALUE_OUTCOME_R013.py
+@@ -3 +3 @@
+-from KERNEL_C6D import dg,js,require
++from KERNEL_C6D import dg,js,require,sha
+@@ -5,0 +6,12 @@
++
++def postcheck_ids(request_id,effect_id):
++    """Return the durable paid-read ID and monitor ticket for one effect.
++
++    The first dispatch keeps the historical IDs. A proven no-effect retry is
++    keyed by its distinct effect ID while remaining bound to the logical request.
++    """
++    effect_id=effect_id or request_id
++    if effect_id==request_id:
++        return request_id+':POST',request_id+':POST_MONITOR'
++    suffix=sha(effect_id.encode('utf-8'))[:16]
++    return request_id+':POST:'+suffix,request_id+':POST_MONITOR:'+suffix
+@@ -53,0 +66 @@
++        require(out['request_id']==rid,'R013_OUTBOX_REQUEST_BIND')
+@@ -76 +89,2 @@
+-            post=rid+':POST';paid(db,post,q,'AFTER_DURABLE_EFFECT');_,post_receipt,actual=observation(db,post)
++            post,post_ticket=postcheck_ids(rid,out['id'])
++            paid(db,post,q,'AFTER_DURABLE_EFFECT');_,post_receipt,actual=observation(db,post)
+@@ -84 +98 @@
+-                require(any(z==dict(id=rid,ticket=rid+':POST_MONITOR',physical_id=post) for z in retired) and
++                require(any(z==dict(id=rid,ticket=post_ticket,physical_id=post) for z in retired) and
+@@ -87 +101,2 @@
+-            require(not db.execute("SELECT 1 FROM paid WHERE id=?",(rid+':POST',)).fetchone() and mode=='FULL_VALUE_CACHED',
++            unsampled_post,_=postcheck_ids(rid,history.get('effect_id') or rid)
++            require(not db.execute("SELECT 1 FROM paid WHERE id=?",(unsampled_post,)).fetchone() and mode=='FULL_VALUE_CACHED',
+@@ -105 +120 @@
+-            ident=rid+':POST';expected_mode='AFTER_DURABLE_EFFECT'
++            ident,_=postcheck_ids(rid,history['effect_id']);expected_mode='AFTER_DURABLE_EFFECT'
