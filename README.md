@@ -44,7 +44,7 @@ python3 -m unittest discover -s tests -v
 
 ## Provenance
 
-Piotr Wyszyński described P1 in Polish patent application P.457011, filed 16 September 2026. The reference implementation was prepared with AI assistance. [Citation](CITATION.cff)
+Piotr Wyszyński described P1 in Polish patent application P.457011, filed 16 September 2026. [Citation](CITATION.cff)
 
 ## License
 
