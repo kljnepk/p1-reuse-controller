@@ -79,7 +79,8 @@ def start_role(stack,code,work,role,cfg,conf,attempts,seconds=READY_SECONDS,laun
     live=work/('LIVE_'+role)
     live.mkdir()
     schema_hash=hashlib.sha256(json.dumps(cfg['schema'],sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
-    secret_values=[cfg['key'],cfg['admin_token'],*cfg.get('upstream_keys',{}).values()]
+    secret_values=[cfg['key'],cfg['admin_token'],*cfg.get('upstream_keys',{}).values(),
+                   *[cfg[k] for k in ('controller_key','dispatch_key') if k in cfg]]
     for number in range(1,attempts+1):
         started=time.monotonic()
         logfile=live/'worker.log'

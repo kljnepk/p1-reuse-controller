@@ -15,7 +15,7 @@ sys.path.insert(0,str(HERE))
 from scope_trial import invoke,cli,interrupted,last_seq
 from evidence_r014 import traffic
 from design import CODE,case,q,save,encoded,check,workers,sql
-from RUNTIME_C71 import call
+from RUNTIME_C71 import auth_headers,call
 
 def submit_args(ident,point):
     return ('--submit',ident,'--coord',encoded(point))
@@ -24,9 +24,10 @@ def refused(work,error,*args):
     attempt=subprocess.run(cli(work,*args),capture_output=True,text=True)
     check(attempt.returncode!=0 and error in attempt.stderr,'odmowa '+error)
 
-def reject(ready,path,b,reason):
+def reject(ready,path,b,reason,authenticated=True,headers=None):
     with closing(http.client.HTTPConnection('127.0.0.1',ready['TARGET']['port'],timeout=15)) as c:
-        c.request('POST',path,body=encoded(b).encode(),headers={'Content-Type':'application/json'})
+        c.request('POST',path,body=encoded(b).encode(),headers=headers or
+                  (auth_headers(ready['TARGET'],path,b) if authenticated else {'Content-Type':'application/json'}))
         response=c.getresponse();body=json.loads(response.read())
     check((response.status,body)==(409,{'error':'KERNEL_C6D_'+reason}),'wiązanie fizyczne '+reason)
 
@@ -43,8 +44,22 @@ def shared(work):
         logs=traffic(work,'TARGET')
         bodies={r['reply']['class_id']:r['body'] for r in logs if r['path']=='/commit'}
         old=bodies['short'];other=bodies['long']
-        initial_calls=(rows('origins'),rows('effects'))
-        reject(ready,'/commit',{**old,'coord':other['coord'],'id':'sprawdzenie-1'},'R014_FOREIGN_LEASE')
+        initial_calls=(rows('origins'),rows('effects'));initial_wire=rows('wire')
+        origin=next(r['body'] for r in logs if r['path']=='/origin')
+        reject(ready,'/origin',{**origin,'id':'bez-uprawnienia-origin'},'R014_CONTROLLER_NONCE',False)
+        reject(ready,'/commit',{**old,'id':'bez-uprawnienia-commit'},'R014_CONTROLLER_NONCE',False)
+        tampered={**old,'cert_sha':'0'*64,'id':'zly-dispatch'}
+        headers=auth_headers(ready['TARGET'],'/commit',old)
+        headers.update({k:v for k,v in auth_headers(ready['TARGET'],'/commit',tampered).items() if k!='X-P1-Dispatch-MAC'})
+        reject(ready,'/commit',tampered,'R014_DISPATCH_AUTH',headers=headers)
+        check((rows('origins'),rows('effects'),rows('wire'))==(*initial_calls,initial_wire),'brak zapisu bez autoryzacji')
+        headers=auth_headers(ready['TARGET'],'/origin',origin)
+        with closing(http.client.HTTPConnection('127.0.0.1',ready['TARGET']['port'],timeout=15)) as c:
+            c.request('POST','/origin',body=encoded(origin).encode(),headers=headers)
+            response=c.getresponse();reply=json.loads(response.read())
+        check(response.status==200 and reply['id']==origin['id'],'autoryzowane powtórzenie źródła')
+        reject(ready,'/origin',origin,'R014_CONTROLLER_REPLAY',headers=headers)
+        reject(ready,'/commit',{**old,'coord':other['coord'],'class_id':other['class_id'],'id':'sprawdzenie-1'},'R014_FOREIGN_LEASE')
         reject(ready,'/commit',{**other,'source_sha':old['source_sha'],'client_value':old['client_value'],
                                 'value_sha256':old['value_sha256'],'id':'sprawdzenie-2'},'R014_SCOPE_VALUE_BIND')
         replays={r['reply']['class_id']:r['body'] for r in logs if r['path']=='/origin' and r['body']['mode']=='DELTA_SUBSET'}

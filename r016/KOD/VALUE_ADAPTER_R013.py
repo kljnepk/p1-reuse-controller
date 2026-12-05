@@ -2,6 +2,7 @@
 import http.client
 import json
 from KERNEL_C6D import dg,js,sha,require
+from RUNTIME_C71 import auth_headers
 from RUNTIME_C81 import Adapter as Base,DefiniteNoEffect
 from VALUE_R013 import KIND,PARSER_SHA,observation,receipt_value,endpoint_code
 
@@ -40,7 +41,7 @@ class Adapter(Base):
         return proof
 
     def remote_commit(self,ident,q,label,cert_sha,source_sha,lease):
-        row=self.k.c.execute('SELECT source_id,payload FROM l_outbox WHERE id=?',(ident,)).fetchone()
+        row=self.k.c.execute('SELECT source_id,payload,revision,state FROM l_outbox WHERE id=?',(ident,)).fetchone()
         require(row is not None and label=='ALLOW','R013_MISSING_VALUE_INTENT')
         source,_,value=observation(self.k.c,row['source_id'])
         require(source['receipt_sha']==source_sha and source['mode']=='PROSPECTIVE_VALIDATION'
@@ -48,9 +49,14 @@ class Adapter(Base):
         base=dict(id=ident,coord=q,label=label,cert_sha=cert_sha,source_sha=source_sha,lease=lease)
         require(js(base)==row['payload'],'R013_PAYLOAD_BIND')
         payload={**base,'value_source':source['id'],'client_value':value,'value_sha256':dg(value)}
+        if self.ready['TARGET'].get('controller_auth'):
+            dispatch=self.k.c.execute('SELECT payload_sha,revision FROM u_dispatch WHERE id=?',(ident,)).fetchone()
+            require(row['state']=='SENDING' and dispatch and dispatch['payload_sha']==dg(base) and
+                    dispatch['revision']==row['revision'],'R014_DURABLE_DISPATCH')
+            payload.update(class_id=self.catalog.owner(q),dispatch_revision=row['revision'])
         conn=http.client.HTTPConnection('127.0.0.1',self.ready['TARGET']['port'],timeout=20)
         try:
-            conn.request('POST','/commit',js(payload).encode(),{'Content-Type':'application/json'})
+            conn.request('POST','/commit',js(payload).encode(),auth_headers(self.ready['TARGET'],'/commit',payload))
             reply=conn.getresponse();data=json.loads(reply.read())
             if reply.status==200:
                 require(all(data.get(k)==payload[k] for k in ('value_source','client_value','value_sha256')),
