@@ -1,0 +1,23 @@
+{
+  "base_commit": "dc725eb24d165bb1ea75cc3fd500a24cacd5f93a",
+  "files": {
+    "r016/KOD/CONTROLLER_C6L.py": {
+      "base_sha256": "12205ec41152fa18bb69a589aa66aa8afb79092462f4c893c390c1702b607f5c",
+      "variant_sha256": "02f50314e09bc71de58d7c653126dd66b488b2f05a670d4a81064daa7268b80c"
+    },
+    "r016/KOD/JOINT_C6E.py": {
+      "base_sha256": "85741a9ab1c3830a90905956b92ca10b1c94ea4872b066f9e59fea00c43d3b18",
+      "variant_sha256": "a9af028b55761c89f5f3c1325b7353f9db37db8e8cd98f70869715ff24039c96"
+    },
+    "r016/KOD/VALUE_CONTROLLER_R013.py": {
+      "base_sha256": "7759ea5e2149b47a4badd8a886523bd85c793409b2f986bf2fd6639916fc947c",
+      "variant_sha256": "bcc876622b7c205a762f451808b33fd6b2c435855864c763f3f9a19a49c23882"
+    },
+    "r016/KOD/VALUE_OUTCOME_R013.py": {
+      "base_sha256": "da8a5e070a021bf7fb6b9677ca8844ce8412539911508897146562fc76d01e75",
+      "variant_sha256": "4abb4ff05c5456f4c75012d19ebed42f23f37de62de82807303f2fbc6d117adf"
+    }
+  },
+  "format": "p1-issue-01-overlay-v1",
+  "tag": "v0.2.0"
+}
