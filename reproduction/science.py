@@ -12,6 +12,7 @@ REPO = HERE.parent
 ROOT = REPO/'r016'
 sys.path.insert(0, str(HERE))
 from verify import member, sha
+from r006_ready import run_measure_with_atomic_ready
 
 
 def read(path):
@@ -167,7 +168,8 @@ def gtfs(work):
         tree=Path(td)/'r006'
         profile_tree('r006',tree)
         out=work/'trace.json'
-        run_script(tree/'POMIAR_R006/measure.py','--wynik',out)
+        overlay=run_measure_with_atomic_ready(REPO,tree,tree/'POMIAR_R006/measure.py',out)
+        print('R006_READY_ATOMIC_RUNTIME='+json.dumps(overlay,sort_keys=True),flush=True)
         run_script(tree/'POMIAR_R006/accept.py',out,tree/'POMIARY/POMIAR_R006/ODBIOR.json')
         data=read(out)
         return {question:{arm:{'verified':value['verified'],'wrong_effects':len(value['wrong_effects']),

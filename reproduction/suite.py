@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import platform
+import re
 import sqlite3
 import subprocess
 import sys
@@ -18,7 +19,24 @@ FAST=('unit','demo','quickstart','classes','values','files')
 ALL=(*FAST,'r016','r017','sql','policy','parser','git','gtfs')
 
 
-def run(name, folder):
+_SECRET_ASSIGNMENT=re.compile(r'''(?i)(["']?(?:authorization|token|password|passwd|secret|api[_-]?key|access[_-]?key|client[_-]?secret|private[_-]?key|controller[_-]?key|dispatch[_-]?key|key)["']?\s*[:=]\s*)(["']?)([^\s,"';]+)(["']?)''')
+_BEARER=re.compile(r'(?i)\b(Bearer|Basic)\s+[A-Za-z0-9._~+/=-]+')
+_GITHUB_TOKEN=re.compile(r'(?i)\b(?:gh[pousr]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,})\b')
+_AWS_KEY=re.compile(r'\bAKIA[0-9A-Z]{16}\b')
+_URI_CREDENTIALS=re.compile(r'(?i)(\b[a-z][a-z0-9+.-]*://)[^/@\s:]+:[^/@\s]+@')
+_PRIVATE_KEY=re.compile(r'-----BEGIN [^-]*PRIVATE KEY-----.*?-----END [^-]*PRIVATE KEY-----',re.S)
+
+
+def sanitize_log_text(text):
+    text=_BEARER.sub(lambda m:m.group(1)+' [REDACTED]',text)
+    text=_SECRET_ASSIGNMENT.sub(lambda m:m.group(1)+m.group(2)+'[REDACTED]'+m.group(4),text)
+    text=_GITHUB_TOKEN.sub('[REDACTED_GITHUB_TOKEN]',text)
+    text=_AWS_KEY.sub('[REDACTED_AWS_KEY]',text)
+    text=_URI_CREDENTIALS.sub(lambda m:m.group(1)+'[REDACTED]@',text)
+    return _PRIVATE_KEY.sub('[REDACTED_PRIVATE_KEY]',text)
+
+
+def run(name, folder, diagnostics=None):
     if name=='unit':
         command=['-I','-B','-S','-m','unittest','discover','-s','tests/r016','-v']
     elif name=='demo':
@@ -31,13 +49,16 @@ def run(name, folder):
     log=folder/(name+'.log')
     with log.open('wb') as stream:
         result=subprocess.run([sys.executable,*command],cwd=REPO,stdout=stream,stderr=subprocess.STDOUT,env=env)
+    if diagnostics is not None:
+        destination=diagnostics/(name+'.log')
+        destination.write_text(sanitize_log_text(log.read_text(errors='replace')),encoding='utf-8')
     row={'exit':result.returncode,'seconds':round(time.monotonic()-started,2)}
     summary=folder/name/'summary.json'
     if result.returncode==0 and name not in ('unit','demo'):
         row['summary_sha256']=hashlib.sha256(summary.read_bytes()).hexdigest()
     print(f'{name}: exit {result.returncode}, {row["seconds"]} s',flush=True)
     if result.returncode:
-        print(log.read_text(errors='replace')[-1600:],flush=True)
+        print(sanitize_log_text(log.read_text(errors='replace')[-1600:]),flush=True)
     return row
 
 
@@ -48,6 +69,7 @@ if __name__=='__main__':
     group.add_argument('--suite',choices=('fast','all'),default='fast')
     group.add_argument('--profiles',nargs='+',choices=ALL)
     p.add_argument('--jobs',type=int,choices=range(1,5),default=1)
+    p.add_argument('--diagnostics-dir',type=Path)
     args=p.parse_args()
     names=args.profiles or (ALL if args.suite=='all' else FAST)
     if len(set(names))!=len(names):
@@ -56,10 +78,15 @@ if __name__=='__main__':
     if folder.is_relative_to(REPO) or folder.exists():
         p.error('Choose a new results directory outside the checkout')
     folder.mkdir(parents=True,mode=0o700)
+    diagnostics=args.diagnostics_dir.resolve() if args.diagnostics_dir else None
+    if diagnostics is not None:
+        if diagnostics.is_relative_to(REPO) or diagnostics.is_relative_to(folder):
+            p.error('Choose a diagnostics directory outside the checkout and results directory')
+        diagnostics.mkdir(parents=True,mode=0o700,exist_ok=True)
     env={'system':platform.system(),'architecture':platform.machine(),'python':platform.python_version(),'sqlite':sqlite3.sqlite_version}
     info={'environment':env,'started_utc':datetime.now(timezone.utc).isoformat(),'results':{}}
     with ThreadPoolExecutor(max_workers=args.jobs) as executor:
-        tasks={executor.submit(run,n,folder):n for n in names}
+        tasks={executor.submit(run,n,folder,diagnostics):n for n in names}
         for future in as_completed(tasks):
             name=tasks[future]
             info['results'][name]=future.result()
