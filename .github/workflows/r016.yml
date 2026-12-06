@@ -31,7 +31,17 @@ jobs:
         run: python -I -B -S .github/scripts/check_runner.py ${{ matrix.arch }}
       - name: Check release integrity
         run: python -I -B -S reproduction/verify.py
+      - name: Prepare sanitized diagnostics directory
+        run: mkdir -p "$RUNNER_TEMP/p1-diagnostics"
       - name: Exercise all public experiments
-        run: python -I -B -S reproduction/suite.py --suite ${{ matrix.suite }} --jobs 2 --work "$RUNNER_TEMP/p1-results"
+        run: python -I -B -S reproduction/suite.py --suite ${{ matrix.suite }} --jobs 2 --work "$RUNNER_TEMP/p1-results" --diagnostics-dir "$RUNNER_TEMP/p1-diagnostics"
+      - name: Upload full sanitized profile logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: r016-diagnostics-${{ matrix.os }}-${{ matrix.arch }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/p1-diagnostics/*.log
+          if-no-files-found: warn
+          retention-days: 30
       - name: Compare fresh outputs with published portable results
         run: python -I -B -S reproduction/compare_results.py "$RUNNER_TEMP/p1-results"
