@@ -30,3 +30,5 @@ jobs:
         run: python -I -B -S .github/scripts/check_runner.py ${{ matrix.arch }}
       - name: Reconstruct and test both security variants
         run: python -I -B -S security/r016-authenticated-workers-r2/verify_variants.py --work "$RUNNER_TEMP/p1-security-r2"
+      - name: Verify the combined Issue 01 + R2 variant with E1 HTTP hardening
+        run: python -I -B -S security/r016-authenticated-workers-r2/verify_variants.py --e1 --variant combined --work "$RUNNER_TEMP/p1-e1-issue01-r2"
