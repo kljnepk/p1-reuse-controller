@@ -1,0 +1,18 @@
+{
+  "revision": 1,
+  "artifact": "revision-1.patch",
+  "sha256": "06d14001d9edaaf6e505eae36e992a010f9486d9fe6a21e88354579bbff6f9a6",
+  "size": 17770,
+  "parent_commit": "dc725eb24d165bb1ea75cc3fd500a24cacd5f93a",
+  "status": "superseded-by-derived-overlay",
+  "files": [
+    "r016/CI_GIT/run_ci.py",
+    "r016/CI_GIT/worker_start.py",
+    "r016/KLASY_R014/gates_r014.py",
+    "r016/KOD/LOCAL_ENGINE_R014.py",
+    "r016/KOD/RUNTIME_C71.py",
+    "r016/KOD/SERVICE_R014.py",
+    "r016/KOD/VALUE_ADAPTER_R013.py"
+  ],
+  "note": "This immutable identity preserves the exact hosted revision-1 proposal; revision 2 does not apply it to the historical checkout."
+}

@@ -1,0 +1,320 @@
+diff --git a/r016/CI_GIT/run_ci.py b/r016/CI_GIT/run_ci.py
+index 33999cd..a90feaf 100644
+--- a/r016/CI_GIT/run_ci.py
++++ b/r016/CI_GIT/run_ci.py
+@@ -109,10 +109,21 @@ def workers(code, work, schema, job, startup_attempts=2):
+     private.mkdir(mode=0o700)
+     keys={r:secrets.token_hex(32) for r in ROLES}
+     tokens={r:secrets.token_hex(24) for r in ROLES}
++    protected='local_classes_r014' in schema
++    if protected:
++        controller_keys={r:secrets.token_hex(32) for r in ROLES}
++        dispatch_key=secrets.token_hex(32)
++        controller_auth=private/'controller-auth.json'
++        save(controller_auth,dict(controller_keys=controller_keys,dispatch_key=dispatch_key))
++        controller_auth.chmod(0o600)
+     ready={}
+     with ExitStack() as stack:
+         for r in ROLES:
+             cfg=dict(role=r,schema=schema,key=keys[r],admin_token=tokens[r],git_spec=job)
++            if protected:
++                cfg.update(controller_key=controller_keys[r],controller_auth_file=str(controller_auth))
++                if r=='TARGET':
++                    cfg['dispatch_key']=dispatch_key
+             if r=='TARGET':
+                 cfg.update(upstream_keys={s:keys[s] for s in ROLES[:2]},
+                            peer_ready={s:str(work/('LIVE_'+s)/'READY.json') for s in ROLES[:2]})
+diff --git a/r016/CI_GIT/worker_start.py b/r016/CI_GIT/worker_start.py
+index 84df423..1fa824f 100644
+--- a/r016/CI_GIT/worker_start.py
++++ b/r016/CI_GIT/worker_start.py
+@@ -79,7 +79,8 @@ def start_role(stack,code,work,role,cfg,conf,attempts,seconds=READY_SECONDS,laun
+     live=work/('LIVE_'+role)
+     live.mkdir()
+     schema_hash=hashlib.sha256(json.dumps(cfg['schema'],sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
+-    secret_values=[cfg['key'],cfg['admin_token'],*cfg.get('upstream_keys',{}).values()]
++    secret_values=[cfg['key'],cfg['admin_token'],*cfg.get('upstream_keys',{}).values(),
++                   *[cfg[k] for k in ('controller_key','dispatch_key') if k in cfg]]
+     for number in range(1,attempts+1):
+         started=time.monotonic()
+         logfile=live/'worker.log'
+diff --git a/r016/KLASY_R014/gates_r014.py b/r016/KLASY_R014/gates_r014.py
+index 4360502..68ba550 100644
+--- a/r016/KLASY_R014/gates_r014.py
++++ b/r016/KLASY_R014/gates_r014.py
+@@ -15,7 +15,7 @@ sys.path.insert(0,str(HERE))
+ from scope_trial import invoke,cli,interrupted,last_seq
+ from evidence_r014 import traffic
+ from design import CODE,case,q,save,encoded,check,workers,sql
+-from RUNTIME_C71 import call
++from RUNTIME_C71 import auth_headers,call
+ 
+ def submit_args(ident,point):
+     return ('--submit',ident,'--coord',encoded(point))
+@@ -24,9 +24,10 @@ def refused(work,error,*args):
+     attempt=subprocess.run(cli(work,*args),capture_output=True,text=True)
+     check(attempt.returncode!=0 and error in attempt.stderr,'odmowa '+error)
+ 
+-def reject(ready,path,b,reason):
++def reject(ready,path,b,reason,authenticated=True,headers=None):
+     with closing(http.client.HTTPConnection('127.0.0.1',ready['TARGET']['port'],timeout=15)) as c:
+-        c.request('POST',path,body=encoded(b).encode(),headers={'Content-Type':'application/json'})
++        c.request('POST',path,body=encoded(b).encode(),headers=headers or
++                  (auth_headers(ready['TARGET'],path,b) if authenticated else {'Content-Type':'application/json'}))
+         response=c.getresponse();body=json.loads(response.read())
+     check((response.status,body)==(409,{'error':'KERNEL_C6D_'+reason}),'wiązanie fizyczne '+reason)
+ 
+@@ -43,8 +44,33 @@ def shared(work):
+         logs=traffic(work,'TARGET')
+         bodies={r['reply']['class_id']:r['body'] for r in logs if r['path']=='/commit'}
+         old=bodies['short'];other=bodies['long']
+-        initial_calls=(rows('origins'),rows('effects'))
+-        reject(ready,'/commit',{**old,'coord':other['coord'],'id':'sprawdzenie-1'},'R014_FOREIGN_LEASE')
++        initial_calls=(rows('origins'),rows('effects'));initial_wire=rows('wire');initial_nonces=rows('controller_nonces')
++        origin=next(r['body'] for r in logs if r['path']=='/origin')
++        reject(ready,'/origin',{**origin,'id':'bez-uprawnienia-origin'},'R014_CONTROLLER_NONCE',False)
++        reject(ready,'/commit',{**old,'id':'bez-uprawnienia-commit'},'R014_CONTROLLER_NONCE',False)
++        tampered={**old,'cert_sha':'0'*64,'id':'zly-dispatch'}
++        headers=auth_headers(ready['TARGET'],'/commit',old)
++        headers.update({k:v for k,v in auth_headers(ready['TARGET'],'/commit',tampered).items() if k!='X-P1-Dispatch-MAC'})
++        reject(ready,'/commit',tampered,'R014_DISPATCH_AUTH',headers=headers)
++        check((rows('origins'),rows('effects'),rows('wire'),rows('controller_nonces'))==
++              (*initial_calls,initial_wire,initial_nonces),'brak zapisu bez autoryzacji')
++        headers=auth_headers(ready['TARGET'],'/origin',origin)
++        with closing(http.client.HTTPConnection('127.0.0.1',ready['TARGET']['port'],timeout=15)) as c:
++            c.request('POST','/origin',body=encoded(origin).encode(),headers=headers)
++            response=c.getresponse();reply=json.loads(response.read())
++        check(response.status==200 and reply['id']==origin['id'],'autoryzowane powtórzenie źródła')
++        reject(ready,'/origin',origin,'R014_CONTROLLER_REPLAY',headers=headers)
++        headers=auth_headers(ready['TARGET'],'/commit',old)
++        with closing(http.client.HTTPConnection('127.0.0.1',ready['TARGET']['port'],timeout=15)) as c:
++            c.request('POST','/commit',body=encoded(old).encode(),headers=headers)
++            response=c.getresponse();reply=json.loads(response.read())
++        check(response.status==200 and reply['id']==old['id'] and reply['reconciled'] is True and
++              rows('effects')==initial_calls[1],'autoryzowane idempotentne powtórzenie skutku')
++        nonce_count=rows('controller_nonces')
++        reject(ready,'/commit',old,'R014_CONTROLLER_REPLAY',headers=headers)
++        check(rows('effects')==initial_calls[1] and rows('controller_nonces')==nonce_count,
++              'powtórzony nonce bez skutku ubocznego')
++        reject(ready,'/commit',{**old,'coord':other['coord'],'class_id':other['class_id'],'id':'sprawdzenie-1'},'R014_FOREIGN_LEASE')
+         reject(ready,'/commit',{**other,'source_sha':old['source_sha'],'client_value':old['client_value'],
+                                 'value_sha256':old['value_sha256'],'id':'sprawdzenie-2'},'R014_SCOPE_VALUE_BIND')
+         replays={r['reply']['class_id']:r['body'] for r in logs if r['path']=='/origin' and r['body']['mode']=='DELTA_SUBSET'}
+@@ -68,6 +94,12 @@ def shared(work):
+         restored=invoke(work,*args)
+         check(restored['result']==json.loads(saved) and last_seq(work)==mark and rows('effects')==count,
+               'ponowna publikacja bez ponownej pracy')
++        args=submit_args('odzyskiwany-dispatch',q(47,1,zeros=5))
++        with interrupted(work,'short','SEND_STARTED_DURABLE',args):
++            pass
++        recovered=invoke(work,*args)['result'];count+=1
++        check(recovered['status']=='EFFECT_CONFIRMED' and len(recovered['effects'])==1 and rows('effects')==count,
++              'restart po trwałym dispatchu zachowuje autoryzowany skutek')
+         args=submit_args('stara-generacja',q(40,0,zeros=4))
+         with interrupted(work,'long','SEND_STARTED_DURABLE',args):
+             advance=call(ready['TARGET'],'/advance',{'token':tokens['TARGET']})
+@@ -88,10 +120,12 @@ def shared(work):
+         finally:
+             backup.rename(db)
+         check(ask('brak-bazy',q(40,0,zeros=1))['class_id']=='long','odzyskanie po przywróceniu własnej bazy')
+-    return dict(refused_memberships=['lease','value_source','checkpoint'],extra_origins_and_effects_on_refusal=[0,0],
++    return dict(unsigned_origin_commit_rejected=True,forged_dispatch_rejected=True,nonce_replay_rejected=True,
++                authenticated_origin_commit=True,idempotent_retry=True,durable_dispatch_recovered=True,
++                refused_memberships=['lease','value_source','checkpoint'],extra_origins_and_effects_on_refusal=[0,0],
+                 submissions_same_id=2,duplicate_deliveries=0,conflicting_id_refused=True,interrupted_publication=True,
+                 new_calls_to_republish=0,shared_generation_checked_in_both_classes=True,stale_attempts_without_effect=1,
+-                missing_history_refused=True,real_sigkills=2)
++                missing_history_refused=True,real_sigkills=3)
+ 
+ def migration(work,parent):
+     cfg,job,_=case('ordinary')
+diff --git a/r016/KOD/LOCAL_ENGINE_R014.py b/r016/KOD/LOCAL_ENGINE_R014.py
+index 1ca9ce4..fd3c736 100644
+--- a/r016/KOD/LOCAL_ENGINE_R014.py
++++ b/r016/KOD/LOCAL_ENGINE_R014.py
+@@ -11,7 +11,7 @@ from VALUE_CONTROLLER_R013 import Controller as ParentController
+ from VALUE_OUTCOME_R013 import build,stored
+ from VALUE_R013 import observation
+ 
+-SERVICE_PIN='e613a44d1a1b522663e4fb98e47bf03d5d070b17c3d15eb8996a24faa4b8c0f4'
++SERVICE_PIN='74ed8dcbd34675fce9c039201236b91468203059061f593669811f9918536d9d'
+ 
+ class Adapter(ParentAdapter):
+     service_file='SERVICE_R014.py'
+diff --git a/r016/KOD/RUNTIME_C71.py b/r016/KOD/RUNTIME_C71.py
+index a68a78e..ec726d4 100644
+--- a/r016/KOD/RUNTIME_C71.py
++++ b/r016/KOD/RUNTIME_C71.py
+@@ -1,5 +1,5 @@
+ """Schema-native physical bridge and observation authority for the shared kernel."""
+-import http.client,json
++import hashlib,hmac,http.client,json,secrets
+ from pathlib import Path
+ from KERNEL_C6D import require,js,dg,sha,event,txn
+ from RUNTIME_C6L import get,put
+@@ -14,11 +14,37 @@ class StaleReplayPlan(RuntimeError):
+   self.reply=reply
+   super().__init__('R005_STALE_REPLAY_PLAN')
+ 
++def request_binding(ready,path,body,nonce):
++ return {'method':'POST','path':path,'body':body,'role':ready['role'],'epoch':ready['epoch'],'nonce':nonce}
++
++def dispatch_binding(ready,body):
++ return {'method':'POST','path':'/commit','body':body,'role':ready['role'],'epoch':ready['epoch'],'outcome':'COMMITTED'}
++
++def _controller_material(ready):
++ key=ready.get('_controller_key');dispatch=ready.get('_dispatch_key')
++ if key is None and ready.get('controller_auth'):
++  auth=json.loads(Path(ready['controller_auth']).read_text())
++  key=auth['controller_keys'][ready['role']];dispatch=auth.get('dispatch_key')
++ return key,dispatch
++
++def auth_headers(ready,path,body):
++ headers={'Content-Type':'application/json'}
++ if path not in ('/origin','/commit') or not (ready.get('_controller_key') or ready.get('controller_auth')):
++  return headers
++ key,dispatch=_controller_material(ready);nonce=secrets.token_hex(24)
++ require(type(key) is str and len(key)==64,'R014_CONTROLLER_CREDENTIAL')
++ headers.update({'X-P1-Controller-Nonce':nonce,'X-P1-Controller-MAC':hmac.new(
++     key.encode(),js(request_binding(ready,path,body,nonce)).encode(),hashlib.sha256).hexdigest()})
++ if path=='/commit':
++  require(type(dispatch) is str and len(dispatch)==64,'R014_DISPATCH_CREDENTIAL')
++  headers['X-P1-Dispatch-MAC']=hmac.new(dispatch.encode(),js(dispatch_binding(ready,body)).encode(),hashlib.sha256).hexdigest()
++ return headers
++
+ 
+ def call(ready,path,body):
+  c=http.client.HTTPConnection('127.0.0.1',ready['port'],timeout=20)
+  try:
+-  c.request('POST',path,js(body).encode(),{'Content-Type':'application/json'})
++  c.request('POST',path,js(body).encode(),auth_headers(ready,path,body))
+   r=c.getresponse();reply=json.loads(r.read())
+   if r.status==409 and path=='/origin' and 'checkpoint' in body and reply in (
+       {'error':'KERNEL_C6D_70_CHECKPOINT_VERSION_CONTEXT'},
+@@ -55,6 +81,13 @@ class Adapter:
+  def __init__(self,code,work,k,contract):
+   self.code=Path(code);self.work=Path(work);self.k=k;self.schema=Schema(contract['schema']);self.contract=contract;self.ready={r:json.loads((self.work/('LIVE_'+r)/'READY.json').read_text()) for r in ('A','B','TARGET')};self.epoch=self.ready['TARGET']['epoch'];self.source_sha=sha((self.code/'SERVICE_C71.py').read_bytes());self.phase=1
+   require(all(r['schema_sha']==self.schema.digest for r in self.ready.values()),'70_ATTACH_SCHEMA')
++  protected=[r.get('controller_auth') for r in self.ready.values()]
++  if any(protected):
++   require(all(protected) and len(set(protected))==1,'R014_CONTROLLER_AUTH_PATH')
++   auth=json.loads(Path(protected[0]).read_text())
++   require(set(auth)=={'controller_keys','dispatch_key'} and set(auth['controller_keys'])==set(self.ready),'R014_CONTROLLER_AUTH_FILE')
++   for role in self.ready:self.ready[role]['_controller_key']=auth['controller_keys'][role]
++   self.ready['TARGET']['_dispatch_key']=auth['dispatch_key']
+  def valid(self,q):return self.schema.valid(q)
+  def predict(self,h,q):return self.schema.hypothesis(h,q)
+  def consensus(self,hs,q):return self.schema.consensus(hs,q)
+diff --git a/r016/KOD/SERVICE_R014.py b/r016/KOD/SERVICE_R014.py
+index 8c4f0c2..a5da9d9 100644
+--- a/r016/KOD/SERVICE_R014.py
++++ b/r016/KOD/SERVICE_R014.py
+@@ -12,7 +12,7 @@ from ARGPARSE_DOMAIN import in_service
+ from KERNEL_C6D import dg,js,require,sha
+ from LOCAL_CLASSES_R014 import Catalog,endpoint_code
+ from PARSER_VALUE_R013 import ValueStages
+-from RUNTIME_C71 import call
++from RUNTIME_C71 import call,dispatch_binding,request_binding
+ from SCHEMA_C70 import Schema,set_value
+ from VALUE_R013 import application_id,receipt_value
+ 
+@@ -33,6 +33,7 @@ class Node:
+         CREATE TABLE IF NOT EXISTS origins(seq INTEGER PRIMARY KEY AUTOINCREMENT,scope TEXT,id TEXT,request TEXT,request_sha TEXT,receipt TEXT,UNIQUE(scope,id));
+         CREATE TABLE IF NOT EXISTS effects(scope TEXT,id TEXT,payload TEXT,receipt TEXT,PRIMARY KEY(scope,id));
+         CREATE TABLE IF NOT EXISTS checkpoints(scope TEXT,id TEXT,body TEXT,digest TEXT,PRIMARY KEY(scope,id));
++        CREATE TABLE IF NOT EXISTS controller_nonces(nonce TEXT PRIMARY KEY,path TEXT NOT NULL,request_sha TEXT NOT NULL);
+         CREATE TABLE IF NOT EXISTS wire(seq INTEGER PRIMARY KEY AUTOINCREMENT,path TEXT,body TEXT,status INTEGER,reply TEXT);
+         ''')
+         identity=dg(dict(config={k:v for k,v in cfg.items() if k not in ('peer_ready','git_spec')},
+@@ -56,6 +57,19 @@ class Node:
+         require(row,'R014_NO_SCOPED_SOURCE')
+         return json.loads(row['receipt']),row['request_sha']
+ 
++    def authenticate(self,path,b,headers):
++        if path not in ('/origin','/commit'):
++            return
++        nonce=headers.get('X-P1-Controller-Nonce');provided=headers.get('X-P1-Controller-MAC','')
++        require(type(nonce) is str and len(nonce)==48 and all(c in '0123456789abcdef' for c in nonce),'R014_CONTROLLER_NONCE')
++        expected=signature(request_binding(self.status(),path,b,nonce),self.cfg['controller_key'])
++        require(hmac.compare_digest(provided,expected),'R014_CONTROLLER_AUTH')
++        require(not self.c.execute('SELECT 1 FROM controller_nonces WHERE nonce=?',(nonce,)).fetchone(),'R014_CONTROLLER_REPLAY')
++        if path=='/commit':
++            expected=signature(dispatch_binding(self.status(),b),self.cfg['dispatch_key'])
++            require(hmac.compare_digest(headers.get('X-P1-Dispatch-MAC',''),expected),'R014_DISPATCH_AUTH')
++        self.c.execute('INSERT INTO controller_nonces VALUES(?,?,?)',(nonce,path,dg(b)))
++
+     def target(self,scope,b,base):
+         sc=self.schema;q=b['coord'];cp=None;ident=b['id']
+         require(sc.coherent(q,b['prepared']),'R014_PREPARED_INPUT')
+@@ -120,6 +134,8 @@ class Node:
+ 
+     def commit(self,scope,b):
+         require(self.role=='TARGET' and b['label']=='ALLOW','R014_COMMIT_TARGET')
++        require(b.get('class_id')==scope and type(b.get('dispatch_revision')) is int and b['dispatch_revision']>0,
++                'R014_DISPATCH_SCOPE')
+         existing=self.c.execute('SELECT payload,receipt FROM effects WHERE scope=? AND id=?',(scope,b['id'])).fetchone()
+         if existing:
+             require(existing['payload']==js(b),'R014_EFFECT_ID_CONFLICT')
+@@ -161,20 +177,22 @@ def serve(work,config):
+         def log_message(self,*args):
+             pass
+         def do_POST(self):
+-            b={}
++            b={};authenticated=self.path not in ('/origin','/commit')
+             try:
+                 n=int(self.headers.get('Content-Length','0'));require(0<n<2000000,'R014_BODY_LENGTH')
+                 b=json.loads(self.rfile.read(n));node.c.execute('BEGIN IMMEDIATE')
+-                reply=node.exchange(self.path,b);status=200
++                node.authenticate(self.path,b,self.headers);authenticated=True;reply=node.exchange(self.path,b);status=200
+                 node.c.execute('INSERT INTO wire(path,body,status,reply) VALUES(?,?,?,?)',(self.path,js(b),status,js(reply)))
+                 node.c.commit()
+             except Exception as error:
+                 node.c.rollback();status=409;reply={'error':str(error)}
+-                node.c.execute('INSERT INTO wire(path,body,status,reply) VALUES(?,?,?,?)',(self.path,js(b),status,js(reply)))
++                if authenticated:
++                    node.c.execute('INSERT INTO wire(path,body,status,reply) VALUES(?,?,?,?)',(self.path,js(b),status,js(reply)))
+             raw=js(reply).encode();self.send_response(status);self.send_header('Content-Type','application/json')
+             self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
+     server=HTTPServer(('127.0.0.1',0),Handler)
+     ready=dict(port=server.server_address[1],epoch=node.epoch,role=node.role,schema_sha=node.schema.digest,service_sha=node.service_sha,
++               controller_auth=node.cfg['controller_auth_file'],
+                protocol_files_sha=endpoint_code(Path(__file__).parent),result_protocol=node.rule['kind'],catalog_sha=node.catalog.digest,pid=os.getpid())
+     tmp=work/'READY.partial';tmp.write_text(js(ready)+'\n');tmp.replace(work/'READY.json')
+     try:
+diff --git a/r016/KOD/VALUE_ADAPTER_R013.py b/r016/KOD/VALUE_ADAPTER_R013.py
+index 903459e..d57df3a 100644
+--- a/r016/KOD/VALUE_ADAPTER_R013.py
++++ b/r016/KOD/VALUE_ADAPTER_R013.py
+@@ -2,6 +2,7 @@
+ import http.client
+ import json
+ from KERNEL_C6D import dg,js,sha,require
++from RUNTIME_C71 import auth_headers
+ from RUNTIME_C81 import Adapter as Base,DefiniteNoEffect
+ from VALUE_R013 import KIND,PARSER_SHA,observation,receipt_value,endpoint_code
+ 
+@@ -40,7 +41,7 @@ class Adapter(Base):
+         return proof
+ 
+     def remote_commit(self,ident,q,label,cert_sha,source_sha,lease):
+-        row=self.k.c.execute('SELECT source_id,payload FROM l_outbox WHERE id=?',(ident,)).fetchone()
++        row=self.k.c.execute('SELECT source_id,payload,revision,state FROM l_outbox WHERE id=?',(ident,)).fetchone()
+         require(row is not None and label=='ALLOW','R013_MISSING_VALUE_INTENT')
+         source,_,value=observation(self.k.c,row['source_id'])
+         require(source['receipt_sha']==source_sha and source['mode']=='PROSPECTIVE_VALIDATION'
+@@ -48,9 +49,14 @@ class Adapter(Base):
+         base=dict(id=ident,coord=q,label=label,cert_sha=cert_sha,source_sha=source_sha,lease=lease)
+         require(js(base)==row['payload'],'R013_PAYLOAD_BIND')
+         payload={**base,'value_source':source['id'],'client_value':value,'value_sha256':dg(value)}
++        if self.ready['TARGET'].get('controller_auth'):
++            dispatch=self.k.c.execute('SELECT payload_sha,revision FROM u_dispatch WHERE id=?',(ident,)).fetchone()
++            require(row['state']=='SENDING' and dispatch and dispatch['payload_sha']==dg(base) and
++                    dispatch['revision']==row['revision'],'R014_DURABLE_DISPATCH')
++            payload.update(class_id=self.catalog.owner(q),dispatch_revision=row['revision'])
+         conn=http.client.HTTPConnection('127.0.0.1',self.ready['TARGET']['port'],timeout=20)
+         try:
+-            conn.request('POST','/commit',js(payload).encode(),{'Content-Type':'application/json'})
++            conn.request('POST','/commit',js(payload).encode(),auth_headers(self.ready['TARGET'],'/commit',payload))
+             reply=conn.getresponse();data=json.loads(reply.read())
+             if reply.status==200:
+                 require(all(data.get(k)==payload[k] for k in ('value_source','client_value','value_sha256')),

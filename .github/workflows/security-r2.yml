@@ -1,0 +1,32 @@
+name: Verify R016 security variants
+"on": [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  security-variants:
+    name: R2 variants (${{ matrix.os }}, ${{ matrix.arch }})
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: ubuntu-24.04, arch: x64, python: "3.10.21"}
+          - {os: macos-26-intel, arch: x64, python: "3.12.10"}
+          - {os: macos-26, arch: arm64, python: "3.12.10"}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: ${{ matrix.python }}
+          architecture: ${{ matrix.arch }}
+      - name: Select native macOS acceptance Python
+        if: runner.os == 'macOS'
+        run: bash .github/scripts/setup_macos_python.sh ${{ matrix.python }}
+      - name: Verify native CPU architecture
+        run: python -I -B -S .github/scripts/check_runner.py ${{ matrix.arch }}
+      - name: Reconstruct and test both security variants
+        run: python -I -B -S security/r016-authenticated-workers-r2/verify_variants.py --work "$RUNNER_TEMP/p1-security-r2"

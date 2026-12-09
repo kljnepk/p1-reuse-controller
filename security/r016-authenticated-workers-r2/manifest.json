@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "variant": "r016-authenticated-workers-r2",
+  "revision": 2,
+  "parent_commit": "dc725eb24d165bb1ea75cc3fd500a24cacd5f93a",
+  "source_patch": "source.patch",
+  "source_patch_sha256": "17c36078bc252c599b4613c36b6124b478724572c9154218e6d630a1f1dc901c",
+  "files": [
+    {
+      "path": "r016/CI_GIT/run_ci.py",
+      "parent_sha256": "4570d71b98218104506ad03b0303c39a93b75023a6c910a754a27f781b4925a0",
+      "result_sha256": "1c81c210f7ee18d7865efc5e7386d91edbff93bc2fb51e43cc1fc305aef5c735"
+    },
+    {
+      "path": "r016/CI_GIT/worker_start.py",
+      "parent_sha256": "f6180ba2b51713a2858455b993e8d7cd35541b03bb23c37085191ef6938e187a",
+      "result_sha256": "ef84e7b21e2c6e3170cf36623f4873c9d7f2cef8ca30bc114a69381c8ec377c1"
+    },
+    {
+      "path": "r016/KLASY_R014/gates_r014.py",
+      "parent_sha256": "19d739df520177cecfa4a72fe2205b4d7b7deaa29f67be25a8f9279d97db29b5",
+      "result_sha256": "f1d016c995be6580976ba9dcd6cc76da3728f209bddd9ffa5f2cf9e413b49755"
+    },
+    {
+      "path": "r016/KOD/LOCAL_ENGINE_R014.py",
+      "parent_sha256": "152eb84de9a3de3feb2d3aeabe922a843f0e4cb6b289880bf8fa422d46001632",
+      "result_sha256": "67e7d711c1638de689a3c8c14e0a258e2d9c3f2e49b3f5bc7b00f8d67c0a7d03"
+    },
+    {
+      "path": "r016/KOD/RUNTIME_C71.py",
+      "parent_sha256": "c9eb50de7f602ed1d93a710e1a38446084839bd648560d3c4b1f2200fe949617",
+      "result_sha256": "f3d8509fefa879100e333de4144d0fcfc307ff5c1bed9faec38cbbe1cf1a06be"
+    },
+    {
+      "path": "r016/KOD/SERVICE_R014.py",
+      "parent_sha256": "e613a44d1a1b522663e4fb98e47bf03d5d070b17c3d15eb8996a24faa4b8c0f4",
+      "result_sha256": "74ed8dcbd34675fce9c039201236b91468203059061f593669811f9918536d9d"
+    },
+    {
+      "path": "r016/KOD/VALUE_ADAPTER_R013.py",
+      "parent_sha256": "20c4f727b55516d7895baebb5fa8f26641eda199889cdaa354b10ac9532f0305",
+      "result_sha256": "3eab3059d9868df010b7ed06a3a0717b6e757073bf8a58bebfe0f717ca0cfbb3"
+    }
+  ]
+}
