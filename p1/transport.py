@@ -5,7 +5,9 @@ import json
 from collections import Counter
 from contextlib import ExitStack, contextmanager
 from http.client import HTTPConnection
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from http.server import BaseHTTPRequestHandler
+from .http_deadline import BoundedThreadingHTTPServer
+import time
 from threading import Lock, Thread
 
 STAGES = ("normalize", "context", "prepare", "origin")
@@ -42,7 +44,7 @@ def serve_stage(transform):
         def log_message(self, *args):
             pass
 
-    return ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    return BoundedThreadingHTTPServer(("127.0.0.1", 0), Handler, request_timeout=1.25, idle_timeout=2.0, max_request_bytes=131072, max_workers=16)
 
 
 @contextmanager
@@ -83,6 +85,7 @@ class Workflow:
         self._clients = {stage: HTTPConnection("127.0.0.1", port, timeout=5)
                          for stage, port in ports.items()}
         self._locks = {stage: Lock() for stage in ports}
+        self._last_used = {stage: time.monotonic() for stage in ports}
 
     def close(self):
         for stage, lock in self._locks.items():
@@ -93,7 +96,7 @@ class Workflow:
         with self._locks[stage]:
             port = self.ports[stage]
             client = self._clients[stage]
-            if client.port != port:
+            if client.port != port or time.monotonic()-self._last_used[stage] >= 1.5:
                 client.close()
                 client = HTTPConnection("127.0.0.1", port, timeout=5)
                 self._clients[stage] = client
@@ -104,10 +107,12 @@ class Workflow:
                 if response.status != 200:
                     raise RuntimeError(f"{stage} returned HTTP {response.status}")
                 self.calls[stage] += 1
+                self._last_used[stage] = time.monotonic()
                 return json.loads(body)
             except BaseException:
                 # The stage may already have applied this POST. Leave the next request a fresh socket.
                 client.close()
+                self._last_used[stage] = time.monotonic()
                 raise
 
     def prepare(self, execution, request, context):

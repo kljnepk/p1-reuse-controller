@@ -39,6 +39,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--work', required=True, type=Path)
     parser.add_argument('--variant', choices=('r2', 'combined', 'both'), default='both')
+    parser.add_argument('--e1', action='store_true', help='run selected variants with the E1 HTTP launcher overlay')
     args = parser.parse_args()
     work = args.work.resolve()
     require(not work.exists() and work != ROOT and not work.is_relative_to(ROOT),
@@ -61,7 +62,7 @@ def main():
     patch = HERE / 'source.patch'
     require(sha(patch) == r2['source_patch_sha256'], 'R2 patch mismatch')
     work.mkdir(parents=True, exist_ok=False)
-    receipt = {'historical_parent': r2['parent_commit'], 'variants': {}}
+    receipt = {'historical_parent': r2['parent_commit'], 'e1_http_launcher': bool(args.e1), 'variants': {}}
     selected = ('r2', 'combined') if args.variant == 'both' else (args.variant,)
     with tempfile.TemporaryDirectory(prefix='p1-r2-variants-', dir=work) as tmp:
         for name in selected:
@@ -76,7 +77,8 @@ def main():
                 run(['git', 'apply', patch], cwd=dest)
                 expected = base | issue_changes | r2_changes
             n = check_tree(dest, expected)
-            result = subprocess.run([*PYTHON, str(HERE / 'tests/run_runtime_fixture.py'), str(dest),
+            fixture = HERE / ('tests/run_runtime_fixture_e1.py' if args.e1 else 'tests/run_runtime_fixture.py')
+            result = subprocess.run([*PYTHON, str(fixture), str(dest),
                                      str(HERE / 'tests/test_runtime.py')], cwd=ROOT, capture_output=True, text=True)
             (work / (name + '.log')).write_text(result.stdout + '\n' + result.stderr, encoding='utf-8')
             print(result.stdout, end='', flush=True)
