@@ -4,6 +4,7 @@
     ".gitattributes": "4b6f7d1f6542aca377e271156c7461e292917ded2eec63e596cd7875799c139a",
     ".github/scripts/check_runner.py": "4d2d8bc706f50179cf73f563be058dd0a5738d33cb845dd907311c969560d553",
     ".github/scripts/setup_macos_python.sh": "487f79e40606be4e7616f92fd18fc8bd1f394823e1bd48dfb7f2e19fdb353051",
+    ".github/workflows/physical-budget.yml": "5851b2d3d2924425d883bbc6c8e161b6f61453bab0623f9d0739e788837047a4",
     ".github/workflows/r016.yml": "2504124778fefa85dabacf6d9910222ff87c6c525769c792e2560c99f24e3872",
     ".github/workflows/security-r2.yml": "5f2e318763f1cdf9e14f71239c0ec08c4d398f9e5a465678e30414300b0485bb",
     ".github/workflows/verify.yml": "df40fcc6d91bc3ae3a6ec61ea8389b6dfc57f8eca444fae6f00ad08e4fc86f88",
@@ -1057,7 +1058,16 @@
     "variants/issue-01-idempotent-dispatch/sources/r016/KOD/CONTROLLER_C6L.py": "02f50314e09bc71de58d7c653126dd66b488b2f05a670d4a81064daa7268b80c",
     "variants/issue-01-idempotent-dispatch/sources/r016/KOD/JOINT_C6E.py": "a9af028b55761c89f5f3c1325b7353f9db37db8e8cd98f70869715ff24039c96",
     "variants/issue-01-idempotent-dispatch/sources/r016/KOD/VALUE_CONTROLLER_R013.py": "bcc876622b7c205a762f451808b33fd6b2c435855864c763f3f9a19a49c23882",
-    "variants/issue-01-idempotent-dispatch/sources/r016/KOD/VALUE_OUTCOME_R013.py": "4abb4ff05c5456f4c75012d19ebed42f23f37de62de82807303f2fbc6d117adf"
+    "variants/issue-01-idempotent-dispatch/sources/r016/KOD/VALUE_OUTCOME_R013.py": "4abb4ff05c5456f4c75012d19ebed42f23f37de62de82807303f2fbc6d117adf",
+    "variants/physical-operation-budget-r1/README.md": "1eb99be7eaebbce8edc34c2406a07644f9ee1d5006125334c7bc2ab1453671f9",
+    "variants/physical-operation-budget-r1/assemble.py": "6224f3d8afe0791ce39fa5f1b1414fdd2f6d78c911b6ae191a7ee9418b755bbd",
+    "variants/physical-operation-budget-r1/manifest.json": "6d18e72fc863573a94b8b288c5d72dc5c8cf4befa97496969d78f4546e5177c4",
+    "variants/physical-operation-budget-r1/run.py": "5c9ef57dd1c4f08c77a5199823d439a0d50de5601683a197feb4d5b352619ef6",
+    "variants/physical-operation-budget-r1/source.patch": "525abb11cd4328305c9b03c83c1af40d1843506bfdab5baa3a104a4dc1866fde",
+    "variants/physical-operation-budget-r1/tests/test_grants.py": "f5aa02e6ca32f81fa511fec7fb4a5be5991980a7c095222133790aaa0de1f196",
+    "variants/physical-operation-budget-r1/tests/test_ledger.py": "66beac611f43729fd40e1c6a87c16b1828135dc11ca51b3e4636faa9459e9ab5",
+    "variants/physical-operation-budget-r1/tests/test_node.py": "99fcc23dd2eb0fa7d79aea5720fb1d4683cb8f9fdcd3b19770bf9e3d0f85592b",
+    "variants/physical-operation-budget-r1/verify.py": "edf197340c0238cfa12e74ad76bbae69a9b8f92373d6d315f70f06f92e6cf6b2"
   },
   "format": 1
 }
