@@ -1,0 +1,483 @@
+--- a/r016/CI_GIT/run_ci.py
++++ b/r016/CI_GIT/run_ci.py
+@@ -107,6 +107,10 @@
+ def workers(code, work, schema, job, startup_attempts=2):
+     private=work/'PRIVATE'
+     private.mkdir(mode=0o700)
++    if os.environ.get('P1_TECH_001')=='1':
++        from P1_BUDGET_LEDGER import initialize
++        raw=os.environ.get('P1_TECH_001_CAP','unlimited')
++        initialize(private/'P1-BUDGET.sqlite',work,None if raw=='unlimited' else int(raw))
+     keys={r:secrets.token_hex(32) for r in ROLES}
+     tokens={r:secrets.token_hex(24) for r in ROLES}
+     protected='local_classes_r014' in schema
+--- a/r016/KLASY_R014/scope_trial.py
++++ b/r016/KLASY_R014/scope_trial.py
+@@ -19,6 +19,9 @@
+ 
+ def invoke(root,*args,code=CODE):
+     p=subprocess.run(cli(root,*args,code=code),capture_output=True,text=True)
++    from P1_BUDGET_PROTOCOL import is_stop, PhysicalBudgetStop
++    if is_stop(p):
++        raise PhysicalBudgetStop()
+     if p.returncode:
+         raise RuntimeError(p.stderr[-2200:])
+     rows=[s.split('=',1)[1] for s in p.stdout.splitlines() if s.startswith('C76_RESULT=')]
+--- a/r016/KOD/CONTROLLER_C81.py
++++ b/r016/KOD/CONTROLLER_C81.py
+@@ -318,8 +318,10 @@
+     args = parser.parse_args()
+     if (args.submit is None)!=(args.coord is None):
+         parser.error('--submit and --coord are required together')
+-    controller = Controller(args.code, args.work, args.fault)
++    from P1_BUDGET_PROTOCOL import PhysicalBudgetStop, emit_stop
++    controller = None
+     try:
++        controller = Controller(args.code, args.work, args.fault)
+         if args.submit is not None:
+             require(hasattr(controller,'submit'),'R014_SUBMIT_REQUIRES_LOCAL_CLASSES')
+             answer=controller.submit(args.submit,json.loads(args.coord))
+@@ -329,5 +331,9 @@
+         requested=args.read_result if args.read_result is not None else args.result
+         if requested is not None:
+             print('C76_RESULT=' + js(controller.result(requested)), flush=True)
++    except PhysicalBudgetStop:
++        emit_stop()
++        raise SystemExit(75) from None
+     finally:
+-        controller.close()
++        if controller is not None:
++            controller.close()
+--- a/r016/KOD/LOCAL_ENGINE_R014.py
++++ b/r016/KOD/LOCAL_ENGINE_R014.py
+@@ -11,7 +11,7 @@
+ from VALUE_OUTCOME_R013 import build,stored
+ from VALUE_R013 import observation
+ 
+-SERVICE_PIN='74ed8dcbd34675fce9c039201236b91468203059061f593669811f9918536d9d'
++SERVICE_PIN='79c62936880bc77f1ad1598acf4522ec93b23ce57bfb8e87554a43178376884a'
+ 
+ class Adapter(ParentAdapter):
+     service_file='SERVICE_R014.py'
+--- a/r016/KOD/LOCAL_ROUTER_R014.py
++++ b/r016/KOD/LOCAL_ROUTER_R014.py
+@@ -155,6 +155,9 @@
+         if self.fault:
+             cmd+=['--fault',self.fault]
+         proc=subprocess.run(cmd+list(args),capture_output=True,text=True,pass_fds=(lock.fileno(),))
++        from P1_BUDGET_PROTOCOL import is_stop, PhysicalBudgetStop
++        if is_stop(proc):
++            raise PhysicalBudgetStop()
+         if proc.returncode!=0:
+             raise RuntimeError('R014_CLASS_PROCESS '+here.name+' '+str(proc.returncode)+' '+proc.stderr[-2200:])
+         if args:
+--- /dev/null
++++ b/r016/KOD/P1_BUDGET_LEDGER.py
+@@ -0,0 +1,100 @@
++"""Conservative admission accounting for trusted local P1 worker groups.
++An admitted attempt stays charged even if its enclosing service transaction
++rolls back. This ledger never supplies a result, a certificate or authority.
++"""
++import sqlite3
++from contextlib import closing
++from pathlib import Path
++
++ROLES=('A','B','TARGET')
++class BudgetExhausted(ValueError):
++    pass
++
++def _connect(path):
++    if not Path(path).is_file() or Path(path).is_symlink():
++        raise ValueError('P1_BUDGET_LEDGER_MISSING')
++    db=sqlite3.connect(path,timeout=30,isolation_level=None)
++    db.execute('PRAGMA synchronous=FULL')
++    return db
++
++def initialize(path, run, cap):
++    path=Path(path)
++    if cap is not None and (type(cap) is not int or cap<0 or cap>2**63-1):
++        raise ValueError('P1_BUDGET_INVALID_CAP')
++    # Exclusive creation; never reset an existing ledger.
++    with path.open('xb'):
++        pass
++    path.chmod(0o600)
++    with closing(_connect(path)) as db:
++        db.executescript('''
++        CREATE TABLE settings(id INTEGER PRIMARY KEY CHECK(id=1),run TEXT NOT NULL,cap INTEGER CHECK(cap IS NULL OR cap>=0));
++        CREATE TABLE charges(seq INTEGER PRIMARY KEY AUTOINCREMENT,role TEXT NOT NULL CHECK(role IN ('A','B','TARGET')),scope TEXT NOT NULL,request_id TEXT NOT NULL,request_sha TEXT NOT NULL);
++        CREATE TABLE grants(seq INTEGER PRIMARY KEY AUTOINCREMENT,grant_id TEXT UNIQUE NOT NULL,previous_cap INTEGER NOT NULL,new_cap INTEGER NOT NULL CHECK(new_cap>previous_cap));
++        CREATE TRIGGER grants_no_update BEFORE UPDATE ON grants BEGIN SELECT RAISE(ABORT,'immutable'); END;
++        CREATE TRIGGER grants_no_delete BEFORE DELETE ON grants BEGIN SELECT RAISE(ABORT,'immutable'); END;
++        CREATE TRIGGER settings_no_update BEFORE UPDATE ON settings BEGIN SELECT RAISE(ABORT,'immutable'); END;
++        CREATE TRIGGER settings_no_delete BEFORE DELETE ON settings BEGIN SELECT RAISE(ABORT,'immutable'); END;
++        CREATE TRIGGER charges_no_update BEFORE UPDATE ON charges BEGIN SELECT RAISE(ABORT,'immutable'); END;
++        CREATE TRIGGER charges_no_delete BEFORE DELETE ON charges BEGIN SELECT RAISE(ABORT,'immutable'); END;
++        ''')
++        db.execute('INSERT INTO settings VALUES(1,?,?)',(str(Path(run).resolve()),cap))
++
++def check_binding(db,run):
++    row=db.execute('SELECT run,cap FROM settings WHERE id=1').fetchone()
++    if row is None or row[0]!=str(Path(run).resolve()):
++        raise ValueError('P1_BUDGET_WRONG_RUN')
++    grant_row=db.execute('SELECT new_cap FROM grants ORDER BY seq DESC LIMIT 1').fetchone()
++    return row[1] if grant_row is None else grant_row[0]
++
++def grant(path,run,grant_id,previous_cap,new_cap):
++    """Apply an explicit, monotonic, idempotent extension of a finite cap."""
++    if (type(grant_id) is not str or not grant_id or len(grant_id)>512 or
++        type(previous_cap) is not int or type(new_cap) is not int or
++        not 0<=previous_cap<new_cap<=2**63-1):
++        raise ValueError('P1_BUDGET_INVALID_GRANT')
++    with closing(_connect(path)) as db:
++        db.execute('BEGIN IMMEDIATE')
++        try:
++            cap=check_binding(db,run)
++            old=db.execute('SELECT seq,previous_cap,new_cap FROM grants WHERE grant_id=?',(grant_id,)).fetchone()
++            if old:
++                if old[1:]!=(previous_cap,new_cap):
++                    raise ValueError('P1_BUDGET_GRANT_CONFLICT')
++                db.commit()
++                return old[0]
++            if cap is None or cap!=previous_cap:
++                raise ValueError('P1_BUDGET_STALE_GRANT')
++            seq=db.execute('INSERT INTO grants(grant_id,previous_cap,new_cap) VALUES(?,?,?)',
++                           (grant_id,previous_cap,new_cap)).lastrowid
++            db.commit()
++            return seq
++        except BaseException:
++            db.rollback()
++            raise
++
++def reserve(path,run,role,scope,request_id,request_sha):
++    if role not in ROLES or not all(isinstance(s,str) and s for s in (scope,request_id,request_sha)) or len(request_sha)!=64 or any(c not in '0123456789abcdef' for c in request_sha):
++        raise ValueError('P1_BUDGET_BAD_REQUEST')
++    with closing(_connect(path)) as db:
++        db.execute('BEGIN IMMEDIATE')
++        try:
++            cap=check_binding(db,run)
++            count=db.execute('SELECT count(*) FROM charges').fetchone()[0]
++            if cap is not None and count>=cap:
++                raise BudgetExhausted('P1_PHYSICAL_BUDGET_EXHAUSTED')
++            seq=db.execute('INSERT INTO charges(role,scope,request_id,request_sha) VALUES(?,?,?,?)',(role,scope,request_id,request_sha)).lastrowid
++            db.commit()
++            return seq
++        except BaseException:
++            db.rollback()
++            raise
++
++def report(path,run):
++    with closing(_connect(path)) as db:
++        db.execute('BEGIN')
++        cap=check_binding(db,run)
++        roles=dict.fromkeys(ROLES,0)
++        roles.update(dict(db.execute('SELECT role,count(*) FROM charges GROUP BY role')))
++        out={'cap':cap,'charged':sum(roles.values()),'roles':roles,'integrity':db.execute('PRAGMA integrity_check').fetchone()[0]}
++        db.rollback()
++        return out
+--- /dev/null
++++ b/r016/KOD/P1_BUDGET_PROTOCOL.py
+@@ -0,0 +1,14 @@
++"""Structured local refusal. Exit 75 alone does not classify a failure."""
++import json
++MARKER='P1_CONTROL_STATUS='
++BODY={'status':'PAUSED_BUDGET','cause':'P1_PHYSICAL_BUDGET_EXHAUSTED'}
++class PhysicalBudgetStop(RuntimeError):
++    pass
++def emit_stop():
++    print(MARKER+json.dumps(BODY,sort_keys=True,separators=(',',':')),flush=True)
++def is_stop(proc):
++    if proc.returncode!=75 or proc.stderr.strip():return False
++    lines=[x[len(MARKER):] for x in proc.stdout.splitlines() if x.startswith(MARKER)]
++    if len(lines)!=1 or any(x.startswith('C76_RESULT=') for x in proc.stdout.splitlines()):return False
++    try:return json.loads(lines[0])==BODY
++    except (ValueError,TypeError):return False
+--- /dev/null
++++ b/r016/KOD/P1_BUDGET_SESSION.py
+@@ -0,0 +1,93 @@
++"""Controlled pause/retry for a live R014 worker group, with explicit budget grants.
++
++A pause is not a result or a certificate. No whole-group restart is supported here.
++A schedule is operator-approved input, not a permission to invent more budget.
++"""
++import json
++import os
++import sqlite3
++from contextlib import closing
++from pathlib import Path
++from P1_BUDGET_LEDGER import grant,report,ROLES
++
++MARKER='P1_PHYSICAL_BUDGET_EXHAUSTED'
++
++from P1_BUDGET_PROTOCOL import PhysicalBudgetStop
++
++def budget_error(error):
++    return isinstance(error,PhysicalBudgetStop)
++
++class StopBudget(Exception):
++    pass
++
++def validate_plan(plan):
++    if (not isinstance(plan,list) or not plan or
++        any(type(x) is not int or not 0<=x<=2**63-1 for x in plan) or
++        any(a>=b for a,b in zip(plan,plan[1:]))):
++        raise ValueError('P1_BUDGET_INVALID_PLAN')
++    return plan
++
++class BudgetSession:
++    def __init__(self,work,invoke,plan):
++        self.work=Path(work)
++        self.call=invoke
++        self.plan=validate_plan(plan)
++        self.ledger=self.work/'PRIVATE/P1-BUDGET.sqlite'
++        self.index=0
++        self.seq=0
++        self.log=self.work/'BUDGET_EVENTS.jsonl'
++        with self.log.open('xb') as f:
++            f.flush();os.fsync(f.fileno())
++        if report(self.ledger,self.work)['cap']!=self.plan[0]:
++            raise ValueError('P1_BUDGET_PLAN_BIND')
++
++    def event(self,kind,args,**detail):
++        self.seq+=1
++        raw=dict(seq=self.seq,event=kind,args=list(args),**report(self.ledger,self.work),**detail)
++        with self.log.open('a',encoding='utf-8') as f:
++            f.write(json.dumps(raw,sort_keys=True,ensure_ascii=False)+'\n')
++            f.flush();os.fsync(f.fileno())
++
++    def wires(self,after=None):
++        positions={};failures=[]
++        for role in ROLES:
++            path=self.work/f'LIVE_{role}/PHYSICAL.sqlite'
++            with closing(sqlite3.connect(path.resolve().as_uri()+'?mode=ro',uri=True)) as db:
++                positions[role]=db.execute('SELECT coalesce(max(seq),0) FROM wire').fetchone()[0]
++                if after is not None:
++                    for seq,p,status,reply in db.execute('SELECT seq,path,status,reply FROM wire WHERE seq>? AND status<>200 ORDER BY seq',(after[role],)):
++                        failures.append(dict(role=role,wire_seq=seq,path=p,status=status,reply=json.loads(reply)))
++        return positions,failures
++
++    def invoke(self,work,*args):
++        if Path(work).resolve()!=self.work.resolve():
++            raise ValueError('P1_BUDGET_WRONG_SESSION')
++        while True:
++            before,_=self.wires()
++            self.event('ATTEMPT',args)
++            try:
++                result=self.call(work,*args)
++            except RuntimeError as error:
++                _,failures=self.wires(before)
++                meter=report(self.ledger,self.work)
++                # Require a typed local refusal, a matching physical refusal
++                # and a reached cap. Do not mask an unrelated HTTP/local failure.
++                if (not failures or not all(f['path']=='/origin' and f['status']==409 and f['reply']=={'error':MARKER} for f in failures)
++                    or not budget_error(error)
++                    or meter['cap'] is None or meter['charged']!=meter['cap']):
++                    self.event('UNCLASSIFIED_FAILURE',args)
++                    raise
++                self.event('PAUSED_BUDGET',args,refusals=failures)
++                if self.index+1==len(self.plan):
++                    self.event('STOPPED_BUDGET',args)
++                    raise StopBudget('P1_BUDGET_PLAN_EXHAUSTED') from None
++                old=self.plan[self.index]
++                self.index+=1
++                new=self.plan[self.index]
++                grant(self.ledger,self.work,'plan:'+str(self.index),old,new)
++                self.event('GRANT',args,previous_cap=old,new_cap=new)
++                # Retrying the identical request uses existing durable router state
++                # and authenticated origin receipts; it cannot change the coordinates.
++                continue
++            self.event('COMPLETED_CALL',args)
++            return result
+--- /dev/null
++++ b/r016/KOD/P1_RESTART_SESSION.py
+@@ -0,0 +1,159 @@
++"""Controlled close/reopen of the same local R014 research session.
++No recovery after an unsealed interruption. No external effects guarantee.
++Private files and credentials remain in the original work directory.
++"""
++import fcntl,hashlib,json,os,secrets,sqlite3,subprocess,sys
++from contextlib import closing,ExitStack
++from pathlib import Path
++from P1_BUDGET_LEDGER import initialize,grant,report,ROLES
++from P1_BUDGET_PROTOCOL import PhysicalBudgetStop
++SEAL='RESTART-SEAL.json'
++LOCK='RESTART.lock'
++MAX=2**63-1
++
++def require(ok,msg):
++    if not ok:raise ValueError(msg)
++def read(p):return json.loads(Path(p).read_text())
++def write(p,x):
++    p=Path(p);tmp=p.with_name(p.name+'.partial')
++    with tmp.open('x') as f:
++        json.dump(x,f,sort_keys=True,indent=2);f.write('\n');f.flush();os.fsync(f.fileno())
++    os.replace(tmp,p)
++def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
++def inventory(work):
++    out={}
++    for p in work.rglob('*'):
++        require(not p.is_symlink(),'RESTART_SYMLINK')
++        if p.is_file():
++            n=p.relative_to(work).as_posix()
++            if n not in (SEAL,LOCK):out[n]=sha(p)
++    return out
++def rows(p,s,args=()):
++    with closing(sqlite3.connect(p.resolve().as_uri()+'?mode=ro',uri=True)) as c:return c.execute(s,args).fetchall()
++def meter(work):return report(work/'PRIVATE/P1-BUDGET.sqlite',work)
++def bindings(work):
++    result={}
++    for role in ROLES:
++        p=work/f'LIVE_{role}/PHYSICAL.sqlite'
++        require(rows(p,'PRAGMA integrity_check')==[('ok',)],'RESTART_PHYSICAL_INTEGRITY')
++        row=rows(p,'SELECT config,epoch,version FROM identity WHERE id=1')
++        require(len(row)==1,'RESTART_IDENTITY')
++        result[role]=dict(zip(('config','epoch','version'),row[0]))
++    return result
++
++def requests(q):
++    return [{'id':n,'coord':q(*args,**kw)} for n,args,kw in [
++        ('learn-long',(43,0),{'sign':1}),('learn-short',(43,1),{'sign':1}),
++        ('long-valid',(40,0),{'zeros':2}),('long-valid-repeat',(40,0),{'zeros':2}),
++        ('long-exception',(40,0),{'zeros':3}),('short-valid',(47,1),{'zeros':3}),
++        ('long-after',(40,0),{'zeros':4}),('short-after',(47,1),{'zeros':4}),('short-valid-repeat',(47,1),{'zeros':3})]]
++
++def prepare(work,cfg,job,reqs,cap):
++    private=work/'PRIVATE';private.mkdir(mode=0o700)
++    initialize(private/'P1-BUDGET.sqlite',work,cap)
++    keys={r:secrets.token_hex(32) for r in ROLES};tokens={r:secrets.token_hex(24) for r in ROLES}
++    ckeys={r:secrets.token_hex(32) for r in ROLES};dispatch=secrets.token_hex(32)
++    auth=private/'controller-auth.json';write(auth,dict(controller_keys=ckeys,dispatch_key=dispatch))
++    for r in ROLES:
++        c=dict(role=r,schema=cfg['schema'],key=keys[r],admin_token=tokens[r],git_spec=job,controller_key=ckeys[r],controller_auth_file=str(auth))
++        if r=='TARGET':c.update(dispatch_key=dispatch,upstream_keys={s:keys[s] for s in ROLES[:2]},peer_ready={s:str(work/f'LIVE_{s}/READY.json') for s in ROLES[:2]})
++        write(private/(r+'.json'),c);(work/f'LIVE_{r}').mkdir()
++    write(work/'PUBLIC_CONTRACT.json',cfg);write(work/'requests.json',reqs)
++
++def start(stack,base,work,role,segment,expected):
++    from worker_start import wait_ready,cleanup,stop
++    live=work/f'LIVE_{role}';conf=work/'PRIVATE'/f'{role}.json';cfg=read(conf)
++    if expected is not None:
++        old=read(live/'READY.json');require(old['epoch']==expected['epoch'],'RESTART_OLD_READY_IDENTITY')
++        # Never pass a stale READY to the readiness waiter.
++        (live/'READY.json').rename(live/f'READY-{segment-1:03d}.json')
++    rd,wr=os.pipe();proc=None;admitted=False
++    try:
++        launcher=base/'security/r016-authenticated-workers-r2/e1_http/local_service.py'
++        cmd=[sys.executable,'-u','-I','-B','-S',str(launcher),str(base/'r016/KOD'),str(live),str(conf),str(rd)]
++        with (live/f'worker-{segment:03d}.log').open('xb') as f:
++            proc=subprocess.Popen(cmd,stdout=f,stderr=subprocess.STDOUT,pass_fds=(rd,))
++        os.close(rd);rd=None
++        schema_hash=hashlib.sha256(json.dumps(cfg['schema'],sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest()
++        ready,reason,msg=wait_ready(proc,live/'READY.json',role,schema_hash,60)
++        require(ready is not None and ready['pid']==proc.pid and ready.get('controller_auth')==cfg['controller_auth_file'],'RESTART_READY '+str(reason))
++        if expected is not None:require(ready['epoch']==expected['epoch'],'RESTART_EPOCH_CHANGED')
++        stack.callback(cleanup,proc,wr);admitted=True
++        return ready,proc
++    finally:
++        if rd is not None:os.close(rd)
++        if not admitted:
++            if proc is not None:stop(proc)
++            os.close(wr)
++
++def audit_refusal(work,before):
++    refusals=[]
++    for role in ROLES:
++        p=work/f'LIVE_{role}/PHYSICAL.sqlite'
++        for seq,path,status,reply in rows(p,'SELECT seq,path,status,reply FROM wire WHERE seq>? AND status<>200',(before[role],)):
++            require(path=='/origin' and status==409 and json.loads(reply)=={'error':'P1_PHYSICAL_BUDGET_EXHAUSTED'},'RESTART_UNCLASSIFIED_FAILURE')
++            refusals.append(dict(role=role,wire_seq=seq))
++    m=meter(work);require(refusals and m['cap']==m['charged'],'RESTART_UNPROVEN_PAUSE')
++    return refusals
++
++def run(base,args):
++    base=Path(base).resolve();work=args.work.expanduser().resolve()
++    require(type(args.cap) is int and 0<=args.cap<=MAX,'RESTART_INVALID_CAP')
++    require(not work.is_relative_to(base.parent),'RESTART_WORK_INSIDE_SOURCE')
++    if not args.resume:
++        require(args.grant_id is None and args.previous_cap is None,'RESTART_UNEXPECTED_GRANT')
++        work.mkdir(mode=0o700,parents=True,exist_ok=False)
++    else:require(work.is_dir() and type(args.grant_id) is str and 0<len(args.grant_id)<=512 and type(args.previous_cap) is int,'RESTART_GRANT_REQUIRED')
++    with (work/LOCK).open('a+b') as lock:
++        try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
++        except BlockingIOError:raise ValueError('RESTART_SUPERVISOR_BUSY') from None
++        sys.path[:0]=[str(base/'r016/CI_GIT'),str(base/'r016/KLASY_R014'),str(base/'r016/KOD')]
++        os.environ['P1_E1_RUNTIME_ROOT']=str(base)
++        from design import case,q,encoded
++        from scope_trial import invoke
++        cfg,job,_=case('ordinary');reqs=requests(q)
++        install=sha(base.parent/'MANIFEST-SHA256.json')
++        old=None;segment=1
++        if args.resume:
++            require((work/SEAL).is_file() and not (work/SEAL).is_symlink(),'RESTART_UNSEALED')
++            old=read(work/SEAL)
++            require(old['status']=='PAUSED_BUDGET' and old['installation']==install,'RESTART_NOT_PAUSED_OR_CHANGED_SOURCE')
++            require(old['files']==inventory(work),'RESTART_CHANGED_STATE')
++            require(old['bindings']==bindings(work) and old['meter']==meter(work),'RESTART_BINDINGS_CHANGED')
++            require(read(work/'PUBLIC_CONTRACT.json')==cfg and read(work/'requests.json')==reqs,'RESTART_REQUEST_OR_CONFIG_CHANGED')
++            require(args.previous_cap==old['meter']['cap'] and args.cap>args.previous_cap,'RESTART_STALE_GRANT')
++            require(not rows(work/'PRIVATE/P1-BUDGET.sqlite','SELECT grant_id FROM grants WHERE grant_id=?',(args.grant_id,)),'RESTART_REPEATED_GRANT')
++            segment=old['segment']+1
++            # Consume seal before any mutation. A crash here is fail-closed, not a clean reopen.
++            (work/SEAL).unlink()
++            grant(work/'PRIVATE/P1-BUDGET.sqlite',work,args.grant_id,args.previous_cap,args.cap)
++        else:prepare(work,cfg,job,reqs,args.cap)
++        ready={};procs=[];results=[];refusals=[];status='COMPLETE'
++        with ExitStack() as stack:
++            for role in ROLES:
++                ready[role],proc=start(stack,base,work,role,segment,old['bindings'][role] if old else None);procs.append(proc)
++            if old:require(bindings(work)==old['bindings'],'RESTART_PHYSICAL_BINDING_CHANGED')
++            def call(*a):
++                before={r:rows(work/f'LIVE_{r}/PHYSICAL.sqlite','SELECT coalesce(max(seq),0) FROM wire')[0][0] for r in ROLES}
++                try:return invoke(work,*a)
++                except PhysicalBudgetStop:
++                    refusals.extend(audit_refusal(work,before));raise
++            try:
++                call()
++                for item in reqs:
++                    result=call('--submit',item['id'],'--coord',encoded(item['coord']))
++                    require(result==call('--read-result',item['id']),'RESTART_RESULT_READBACK')
++                    results.append(result)
++            except PhysicalBudgetStop:status='PAUSED_BUDGET'
++        require(all(p.poll() is not None for p in procs),'RESTART_WORKERS_NOT_CLOSED')
++        # Read back the authoritative public ledger after every clean stop.
++        pub=rows(work/'LOCAL_ROUTER.sqlite','SELECT response FROM requests ORDER BY seq')
++        saved=[json.loads(x[0]) for x in pub if x[0] is not None]
++        if status=='COMPLETE':require(saved==results and len(saved)==len(reqs),'RESTART_COMPLETE_READBACK')
++        write(work/'results.json',saved)
++        state=dict(status=status,segment=segment,installation=install,meter=meter(work),bindings=bindings(work),completed=len(saved),pending=len(pub)-len(saved),refusals=refusals,workers={r:{'pid':ready[r]['pid'],'port':ready[r]['port'],'epoch':ready[r]['epoch'],'exit':p.returncode} for r,p in zip(ROLES,procs)})
++        write(work/f'SEGMENT-{segment:03d}.json',state)
++        write(work/SEAL,{**state,'files':inventory(work)})
++        print('P1_RESTART_STATUS='+status,flush=True)
++        print(json.dumps({k:v for k,v in state.items() if k not in ('bindings','installation')},sort_keys=True),flush=True)
++        return 75 if status=='PAUSED_BUDGET' else 0
+--- a/r016/KOD/RUNTIME_C71.py
++++ b/r016/KOD/RUNTIME_C71.py
+@@ -50,6 +50,9 @@
+       {'error':'KERNEL_C6D_70_CHECKPOINT_VERSION_CONTEXT'},
+       {'error':'KERNEL_C6D_R005_FRESH_B_CONTEXT'}):
+    raise StaleReplayPlan(body,reply)
++  if r.status==409 and path=='/origin' and reply=={'error':'P1_PHYSICAL_BUDGET_EXHAUSTED'}:
++   from P1_BUDGET_PROTOCOL import PhysicalBudgetStop
++   raise PhysicalBudgetStop()
+   require(r.status==200,'70_HTTP_'+str(r.status)+'_'+str(reply));return reply
+  finally:c.close()
+ def current(work):return {r:call(json.loads((Path(work)/('LIVE_'+r)/'READY.json').read_text()),'/status',{}) for r in ('A','B')}
+--- a/r016/KOD/SERVICE_R014.py
++++ b/r016/KOD/SERVICE_R014.py
+@@ -26,6 +26,8 @@
+         job=cfg['git_spec'];self.rule=self.catalog.rule
+         require(application_id(job)==self.rule['application_sha256'] and job['profile']=='parser_value_R013','R014_PARSER_APPLICATION')
+         self.stages=ValueStages(job)
++        require(sha(Path(__file__).with_name('P1_BUDGET_LEDGER.py').read_bytes())=='5115dd33ac755147073ae2a18f00407d83a8b205231634c3593c840909fc8bdf','P1_BUDGET_MODULE_PIN')
++        self.budget_path=work.parent/'PRIVATE'/'P1-BUDGET.sqlite'
+         self.c=sqlite3.connect(work/'PHYSICAL.sqlite',isolation_level=None)
+         self.c.row_factory=sqlite3.Row
+         self.c.executescript('''
+@@ -120,6 +122,8 @@
+         if old:
+             require(old['request_sha']==dg(b),'R014_ORIGIN_CONFLICT')
+             return json.loads(old['receipt'])
++        from P1_BUDGET_LEDGER import reserve
++        reserve(self.budget_path,self.work.parent,self.role,scope,ident,dg(b))
+         base=dict(self.status(),id=ident,class_id=scope,coord=q,mode=b['mode'])
+         if self.role=='TARGET':
+             self.target(scope,b,base)

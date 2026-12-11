@@ -1,0 +1,61 @@
+{
+  "assets": {
+    "p1/http_deadline.py": "cd505fc08e717ddd46145b5d140ccb6f8e7da6474f2fa41248d14e54a7495be8",
+    "security/r016-authenticated-workers-r2/e1_http/local_service.py": "67572c6e7edc9d87f7e074db07144d8f8391569019c88c46fe1bf75282b838d4"
+  },
+  "files": {
+    "r016/CI_GIT/run_ci.py": {
+      "after": "849cd96a49caa043447a288195cdc20737e2a14fce48c101fadb759bb95345d3",
+      "before": "1c81c210f7ee18d7865efc5e7386d91edbff93bc2fb51e43cc1fc305aef5c735"
+    },
+    "r016/KLASY_R014/scope_trial.py": {
+      "after": "93694cca8a17a176277b2e88307641797845238b62ab170a186820332dfa2abd",
+      "before": "4846576642b56b3c6b921909997926b9d500fc359f4b7824922299ad020c5932"
+    },
+    "r016/KOD/CONTROLLER_C81.py": {
+      "after": "31d3a3b485acadec5118c39da3708167100f69be51a3173e6443935f3f65ed7e",
+      "before": "df9b8e60cad03c530776276fe83bbc09f858680319bb1feee120a0da7561209c"
+    },
+    "r016/KOD/LOCAL_ENGINE_R014.py": {
+      "after": "3d6981cd6d58a759df0c09f6d9f7b77261dd5deb4349f9bf4c0487b5dc534738",
+      "before": "67e7d711c1638de689a3c8c14e0a258e2d9c3f2e49b3f5bc7b00f8d67c0a7d03"
+    },
+    "r016/KOD/LOCAL_ROUTER_R014.py": {
+      "after": "a9ecd96b5f293a5fecb461d00a32afd741cd35466baedb541377a8380b83a225",
+      "before": "0106a5cfa9af46c2bb47fadc774ef27ae0d1c875a5e52d937007877c1ffb0f5b"
+    },
+    "r016/KOD/P1_BUDGET_LEDGER.py": {
+      "after": "5115dd33ac755147073ae2a18f00407d83a8b205231634c3593c840909fc8bdf",
+      "before": null
+    },
+    "r016/KOD/P1_BUDGET_PROTOCOL.py": {
+      "after": "8a80276006142b87d2f158d7428168ae61a820019735fe3ee9620a45cc11e2c1",
+      "before": null
+    },
+    "r016/KOD/P1_BUDGET_SESSION.py": {
+      "after": "74ef378b91435ae4d8679a45923beec59e3ca9baeb99ac1083f997aee39fd79a",
+      "before": null
+    },
+    "r016/KOD/P1_RESTART_SESSION.py": {
+      "after": "ec0f83adc6c8628e7d65e01844bee327ecbb34586498fdfd9ab9b1ee15e3cecc",
+      "before": null
+    },
+    "r016/KOD/RUNTIME_C71.py": {
+      "after": "340c49df030e48306a62c93bfa620b4550924ea77adf0cac5428dd32d45d945e",
+      "before": "f3d8509fefa879100e333de4144d0fcfc307ff5c1bed9faec38cbbe1cf1a06be"
+    },
+    "r016/KOD/SERVICE_R014.py": {
+      "after": "79c62936880bc77f1ad1598acf4522ec93b23ce57bfb8e87554a43178376884a",
+      "before": "74ed8dcbd34675fce9c039201236b91468203059061f593669811f9918536d9d"
+    }
+  },
+  "format": 1,
+  "historical_parent": "dc725eb24d165bb1ea75cc3fd500a24cacd5f93a",
+  "parent_count": 949,
+  "parent_map_sha256": "cc74f435d400d09f58fbbb8e59282754a70c40eac8a94b2f786f08b38bde5abe",
+  "reference_commit": "f764b8768d72c6e437c29987e42cdb79e80a0e2f",
+  "result_count": 953,
+  "result_map_sha256": "931fc3426814995754ba7381be7fe56bc8492b03334919a4eee4976adf688d91",
+  "source_patch_sha256": "525abb11cd4328305c9b03c83c1af40d1843506bfdab5baa3a104a4dc1866fde",
+  "variant": "physical-operation-budget-r1"
+}
