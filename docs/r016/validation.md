@@ -50,7 +50,9 @@ python3 -I -B -S reproduction/verify.py
 python3 -I -B -S reproduction/suite.py --suite all --jobs 2 --work ../p1-validation
 ```
 
-## Release preparation
+## Historical release preparation for v0.2.0
+
+These instructions document the original release. For the current checkout, see the [software license](../../LICENSE).
 
 The full R016 C81 research implementation is prepared for the proposed `0.2.0` release. It is distinct from the original compact demonstrator `v0.1.0`, which remains available under its historical tag. This metadata change does not create a Git tag or GitHub Release.
 
