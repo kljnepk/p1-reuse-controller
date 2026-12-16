@@ -30,4 +30,4 @@ python3 -I -B -S variants/physical-operation-budget-r1/verify.py --repository . 
 
 The gate checks the assembled source inventory, three reference runs (unlimited, live retry and six controlled restarts), operation identity and ledger projections, negative restart cases, typed refusal protocol, zero-cap behavior, concurrent admissions and grants, and receipt replay and rollback behavior. The reference regression checks existing semantics, not perfect application-level correctness. Public reference fixtures do not establish superiority over competing execution engines.
 
-The overlay is restricted to the exact combined R016 source inventory and two pinned public launcher assets. The parent and new-source hashes are in `manifest.json`. License and authorship are unchanged; see the repository root.
+The overlay is restricted to the exact combined R016 source inventory and two pinned public launcher assets. The parent and new-source hashes are in `manifest.json`. See the [license](../../LICENSE) and [copyright notice](../../NOTICE) for this distribution.

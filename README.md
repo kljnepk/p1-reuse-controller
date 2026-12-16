@@ -48,8 +48,8 @@ Piotr Wyszyński described P1 in Polish patent application P.457011, filed 16 Se
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE). Commercial use outside these terms requires a separate agreement.
+The covered software is free for noncommercial use under the [software license](LICENSE). Commercial use requires a separate paid agreement negotiated and signed with Piotr Wyszyński in advance. The software license grants no patent rights. Earlier distributions retain their original terms.
 
 ## Contact
 
-If you’d like to collaborate on P1, [open an issue](https://github.com/kljnepk/p1-reuse-controller/issues/new).
+For licensing or collaboration, [open an issue](https://github.com/kljnepk/p1-reuse-controller/issues/new). Keep confidential details out of public issues.
