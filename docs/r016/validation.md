@@ -41,19 +41,16 @@ With the same measurement program, four of eight original runs returned the expe
 3. Run all scientific and software profiles. Keep exit codes, measured counts, comparison results, environment versions and the SHA-256 of each portable result. Inspect the first wrong delivery separately from the final answer.
 4. Repeat on another supported operating system. Compare semantic receipts and exclude host timings from cross-machine equality. Document any divergent outcome, including a too-small execution budget or an undeclared file read.
 
-A local clone is sufficient before publication. Replace the source argument below with the path to the candidate.
+For an independent check, start from a clean clone and record the commit under test. To reproduce an archived release, check out its tag before running the verification commands.
 
 ```sh
-git clone --no-local --branch publication/r016-full-implementation /path/to/candidate p1-clean
+git clone https://github.com/kljnepk/p1-reuse-controller.git p1-clean
 cd p1-clean
+git rev-parse HEAD
 python3 -I -B -S reproduction/verify.py
 python3 -I -B -S reproduction/suite.py --suite all --jobs 2 --work ../p1-validation
 ```
 
-## Historical release preparation for v0.2.0
+## Release record
 
-These instructions document the original release. For the current checkout, see the [software license](../../LICENSE).
-
-The full R016 C81 research implementation is prepared for the proposed `0.2.0` release. It is distinct from the original compact demonstrator `v0.1.0`, which remains available under its historical tag. This metadata change does not create a Git tag or GitHub Release.
-
-After this metadata PR is merged and its CI passes, create `v0.2.0` from the exact reviewed `main` commit. Record the tag, commit, public manifest SHA-256 and exact archived files. Preserve the existing PolyForm Noncommercial license and authorship. Configure Zenodo for this repository only after separate publication approval. Add a DOI to citation metadata only after Zenodo or another DOI registration agency actually issues it. [GitHub guidance on archiving and citing software](https://docs.github.com/en/repositories/archiving-a-github-repository/referencing-and-citing-content)
+The [v0.2.0 release](https://github.com/kljnepk/p1-reuse-controller/releases/tag/v0.2.0) contains R016 and the compact demonstrator. Use the manifest and [license](https://github.com/kljnepk/p1-reuse-controller/blob/v0.2.0/LICENSE) from that tag for the archived version. This checkout has its own [manifest](../../provenance/public-sha256.json) and [software license](../../LICENSE).
