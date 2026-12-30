@@ -6,6 +6,8 @@ The old rule checked the balance and missed the credit available to VIP customer
 
 To try it, run `python3 -m p1 checkout` from the repository root with Python 3.10 or later. [See the call counts](#the-original-demonstrator) or [run the full R016 controller](docs/r016/guide.md). The two implementations use different SQL experiments and count costs differently.
 
+[Compare the two replay methods on a past incident](#replay-a-past-incident)
+
 | Implementation | Entry point | Start here |
 | --- | --- | --- |
 | Compact demonstrator from v0.1.0 | `python3 -m p1 checkout` | [Demonstrator method and reference experiments](docs/method.md) · [Transport update](CHANGELOG.md) |
@@ -49,6 +51,12 @@ python3 -m unittest discover -s tests -v
 ```
 
 [Method, baselines and scope](docs/method.md)
+
+## Replay a past incident
+
+Did a cached answer disagree with your decision service? [Email me](mailto:kolejnaepoka@proton.me) a brief, non-confidential description of the steps you repeat today and where you can save the inputs. Leave out customer data, logs and credentials.
+
+For a first test, we can recreate one incident offline with synthetic data and a read-only service that gives the same answer for the same inputs. We’ll run the same trials twice, once from the start and once from a compatible checkpoint. I’ll compare the inputs and results at the decision service for each trial, then count the calls to earlier services. If a trial differs, the first step is to find out why.
 
 ## Provenance
 
