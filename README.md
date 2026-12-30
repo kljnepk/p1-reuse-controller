@@ -1,13 +1,17 @@
 # P1 Reuse Controller
 
-A cached decision says `DENY`. The service says `ALLOW`. P1 tests which inputs a reuse rule overlooked and checks the revised rule against fresh decisions.
+In the checkout demo, a VIP customer wants to spend 60. The account holds 40 and the customer has 25 in available credit. The cache says `DENY`. The service says `ALLOW`.
 
-For a small example, start with [checkout](#the-original-demonstrator). For the full controller, use the R016 guide. The two SQL experiments use different controllers, protocols and cost accounting.
+The old rule checked the balance and missed the credit available to VIP customers. P1 suspends that rule, tests alternatives and checks the replacement against the service. In [18 trials](examples/checkout.json), starting from a saved checkpoint cut the number of HTTP calls from **72 to 18**. Both runs still made all 18 calls to the decision service.
+
+To try it, run `python3 -m p1 checkout` from the repository root with Python 3.10 or later. [See the call counts](#the-original-demonstrator) or [run the full R016 controller](docs/r016/guide.md). The two implementations use different SQL experiments and count costs differently.
 
 | Implementation | Entry point | Start here |
 | --- | --- | --- |
-| Full R016 research implementation | `r016/KOD/CONTROLLER_C81.py` | [Install, submit a request and reproduce the experiments](docs/r016/guide.md) |
 | Compact demonstrator from v0.1.0 | `python3 -m p1 checkout` | [Demonstrator method and reference experiments](docs/method.md) · [Transport update](CHANGELOG.md) |
+| Full R016 research implementation | `r016/KOD/CONTROLLER_C81.py` | [Install, submit a request and reproduce the experiments](docs/r016/guide.md) |
+
+## Run the full controller
 
 The commands below run the historical R016 research implementation. Use an isolated test environment. The [authenticated worker variant](security/r016-authenticated-workers-r2/README.md) requires a separate build.
 
@@ -22,9 +26,9 @@ python3 -I -B -S reproduction/r016/quickstart.py --work ../p1-first-run --exampl
 
 ## The original demonstrator
 
-P1 diagnoses incorrect cache reuse in multi-stage services. When an audit finds a wrong answer, P1 suspends the affected rule and tests replacements by varying selected inputs. If a read-only decision can be replayed from a checkpoint, these trials can skip the earlier service calls.
+The [checkout example](examples/checkout.json) uses four services. A full replay calls all four for each trial. In this example, P1 can resume just before the last service and repeat that step alone. The 18 trials gave the same inputs and results at the decision service in both runs.
 
-In the checkout experiment, both replay strategies made 18 decision-service calls and produced identical inputs and results at that service. Resuming from the checkpoint avoided 54 upstream HTTP calls across those 18 trials. The count excludes initialization and detection of the original error. [Recorded measurements](examples/checkout.json)
+The saving was **54 upstream HTTP calls** during diagnosis and validation. The count excludes setup and the call that caught the original error. The experiment counts requests. It does not measure elapsed time.
 
 ![HTTP calls across 18 checkout trials. Full replay made 18 decision calls and 54 upstream calls, for 72 total. Checkpoint replay made 18 decision calls and zero upstream calls.](docs/figures/checkout-replay.png)
 
